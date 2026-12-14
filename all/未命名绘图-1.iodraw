@@ -85,6 +85,11 @@
             <mxPoint x="420" y="1320" as="targetPoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="PBZsuQKM3VWEuGkKEzXC-28" value="模型调用与结果返回" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="PBZsuQKM3VWEuGkKEzXC-27">
+          <mxGeometry x="-0.0295" relative="1" as="geometry">
+            <mxPoint y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
