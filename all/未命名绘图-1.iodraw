@@ -196,12 +196,8 @@
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-32" value="" style="startArrow=none;endArrow=block;exitX=0;exitY=0.76;entryX=0.5;entryY=0;rounded=1;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="ZF0zs-BoJOvLOMtbcU0S-1" target="ZF0zs-BoJOvLOMtbcU0S-2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="ZF0zs-BoJOvLOMtbcU0S-33" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.01;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="ZF0zs-BoJOvLOMtbcU0S-1" target="ZF0zs-BoJOvLOMtbcU0S-3">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="248.07540056550422" y="385.1290322580645" />
-            </Array>
-          </mxGeometry>
+        <mxCell id="ZF0zs-BoJOvLOMtbcU0S-33" value="" style="startArrow=none;endArrow=block;exitX=0.01;exitY=1;entryX=0.5;entryY=0;rounded=0;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="ZF0zs-BoJOvLOMtbcU0S-1" target="ZF0zs-BoJOvLOMtbcU0S-3">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-34" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="ZF0zs-BoJOvLOMtbcU0S-1" target="ZF0zs-BoJOvLOMtbcU0S-4">
           <mxGeometry relative="1" as="geometry">
