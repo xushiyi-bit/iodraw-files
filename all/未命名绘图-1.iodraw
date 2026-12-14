@@ -371,7 +371,7 @@
           <mxGeometry x="1472" y="263" width="156" height="49" as="geometry" />
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-8" value="社区档案查询" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="100" y="433" width="157" height="49" as="geometry" />
+          <mxGeometry x="130" y="433" width="157" height="49" as="geometry" />
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-9" value="车辆与停车管理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="350" y="466" width="172" height="49" as="geometry" />
