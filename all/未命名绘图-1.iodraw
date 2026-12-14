@@ -405,14 +405,14 @@
             <Array as="points" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="hquFpyUdUvqAEhcEcbR4-19" value="身份与权限验证" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.83;entryX=0.5;entryY=-0.01;rounded=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-2" target="hquFpyUdUvqAEhcEcbR4-3">
+        <mxCell id="hquFpyUdUvqAEhcEcbR4-19" value="身份与权限验证" style="curved=0;startArrow=none;endArrow=block;exitX=0;exitY=0.83;entryX=0.5;entryY=-0.01;rounded=1;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-2" target="hquFpyUdUvqAEhcEcbR4-3">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="122" y="226" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="hquFpyUdUvqAEhcEcbR4-20" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.24;exitY=1;entryX=0.5;entryY=-0.01;rounded=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-2" target="hquFpyUdUvqAEhcEcbR4-4">
+        <mxCell id="hquFpyUdUvqAEhcEcbR4-20" value="" style="curved=0;startArrow=none;endArrow=block;exitX=0.24;exitY=1;entryX=0.5;entryY=-0.01;rounded=1;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-2" target="hquFpyUdUvqAEhcEcbR4-4">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="352" y="226" />
