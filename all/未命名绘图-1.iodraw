@@ -14,7 +14,7 @@
           <mxGeometry x="46" y="142" width="204" height="49" as="geometry" />
         </mxCell>
         <mxCell id="PBZsuQKM3VWEuGkKEzXC-4" value="数据存储层" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;" vertex="1" parent="1">
-          <mxGeometry x="-230" y="1230" width="189" height="258" as="geometry" />
+          <mxGeometry x="-219.5" y="1180" width="189" height="258" as="geometry" />
         </mxCell>
         <mxCell id="PBZsuQKM3VWEuGkKEzXC-5" value="MySQL 数据库" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=10;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="PBZsuQKM3VWEuGkKEzXC-4">
           <mxGeometry x="46" y="43" width="114" height="69" as="geometry" />
