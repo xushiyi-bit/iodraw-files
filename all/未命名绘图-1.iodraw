@@ -414,7 +414,7 @@
         <mxCell id="hquFpyUdUvqAEhcEcbR4-21" value="" style="startArrow=none;endArrow=block;exitX=1;exitY=0.99;entryX=0.5;entryY=-0.01;rounded=1;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-2" target="hquFpyUdUvqAEhcEcbR4-5">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="702" y="189" />
+              <mxPoint x="618" y="189" />
             </Array>
           </mxGeometry>
         </mxCell>
