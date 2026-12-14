@@ -419,7 +419,12 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-22" value="" style="startArrow=none;endArrow=block;exitX=1;exitY=0.72;entryX=0.5;entryY=-0.01;rounded=1;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-2" target="hquFpyUdUvqAEhcEcbR4-6">
-          <mxGeometry relative="1" as="geometry" />
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="560" y="180" />
+              <mxPoint x="1000" y="180" />
+            </Array>
+          </mxGeometry>
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-23" value="" style="startArrow=none;endArrow=block;exitX=1;exitY=0.61;entryX=0.5;entryY=-0.01;rounded=1;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-2" target="hquFpyUdUvqAEhcEcbR4-7">
           <mxGeometry relative="1" as="geometry" />
