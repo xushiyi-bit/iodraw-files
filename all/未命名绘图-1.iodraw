@@ -5,7 +5,7 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="PBZsuQKM3VWEuGkKEzXC-1" value="模型服务支撑" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;" vertex="1" parent="1">
-          <mxGeometry x="640" y="1180" width="279" height="217" as="geometry" />
+          <mxGeometry x="630" y="1180" width="279" height="217" as="geometry" />
         </mxCell>
         <mxCell id="PBZsuQKM3VWEuGkKEzXC-2" value="SeAFusion 融合模型" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="PBZsuQKM3VWEuGkKEzXC-1">
           <mxGeometry x="47" y="43" width="200" height="49" as="geometry" />
@@ -79,17 +79,6 @@
         </mxCell>
         <mxCell id="PBZsuQKM3VWEuGkKEzXC-24" value="数据读写" style="startArrow=block;endArrow=block;exitX=0;exitY=0.75;entryX=1;entryY=0.5;rounded=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="PBZsuQKM3VWEuGkKEzXC-7" target="PBZsuQKM3VWEuGkKEzXC-4">
           <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="PBZsuQKM3VWEuGkKEzXC-25" value="模型调用与结果返回" style="startArrow=block;endArrow=block;entryX=0;entryY=0.5;rounded=0;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" edge="1" parent="1" source="PBZsuQKM3VWEuGkKEzXC-7" target="PBZsuQKM3VWEuGkKEzXC-1">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="488" y="1281" />
-              <mxPoint x="488" y="1290" />
-              <mxPoint x="490" y="1290" />
-              <mxPoint x="490" y="1288" />
-            </Array>
-            <mxPoint x="110" y="1160" as="sourcePoint" />
-          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
