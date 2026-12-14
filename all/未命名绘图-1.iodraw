@@ -193,12 +193,8 @@
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-31" value="数据访问" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="697.8020735155513" y="886.5483870967741" width="92.32799245994346" height="45.83870967741935" as="geometry" />
         </mxCell>
-        <mxCell id="ZF0zs-BoJOvLOMtbcU0S-32" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.76;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="ZF0zs-BoJOvLOMtbcU0S-1" target="ZF0zs-BoJOvLOMtbcU0S-2">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="82.0339302544769" y="385.1290322580645" />
-            </Array>
-          </mxGeometry>
+        <mxCell id="ZF0zs-BoJOvLOMtbcU0S-32" value="" style="startArrow=none;endArrow=block;exitX=0;exitY=0.76;entryX=0.5;entryY=0;rounded=1;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="ZF0zs-BoJOvLOMtbcU0S-1" target="ZF0zs-BoJOvLOMtbcU0S-2">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-33" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.01;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="ZF0zs-BoJOvLOMtbcU0S-1" target="ZF0zs-BoJOvLOMtbcU0S-3">
           <mxGeometry relative="1" as="geometry">
