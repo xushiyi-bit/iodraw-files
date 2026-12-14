@@ -41,7 +41,7 @@
           <mxGeometry x="42.66309204647007" y="384.3125638406537" width="118.35567470956212" height="42.99387129724208" as="geometry" />
         </mxCell>
         <mxCell id="PBZsuQKM3VWEuGkKEzXC-13" value="接口层" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;" vertex="1" parent="1">
-          <mxGeometry x="570.0034673815907" y="343.4325842696629" width="176.15728328865058" height="277.26659856996935" as="geometry" />
+          <mxGeometry x="590.0034673815907" y="307.0025842696629" width="176.15728328865058" height="277.26659856996935" as="geometry" />
         </mxCell>
         <mxCell id="PBZsuQKM3VWEuGkKEzXC-14" value="FastAPI 接口服务" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="PBZsuQKM3VWEuGkKEzXC-13">
           <mxGeometry x="31.6532618409294" y="37.72931562819203" width="124.54870420017875" height="42.99387129724208" as="geometry" />
@@ -53,7 +53,7 @@
           <mxGeometry x="39.9106344950849" y="210.58222676200202" width="107.34584450402146" height="42.99387129724208" as="geometry" />
         </mxCell>
         <mxCell id="PBZsuQKM3VWEuGkKEzXC-17" value="表现层" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;" vertex="1" parent="1">
-          <mxGeometry x="50" y="300" width="172.02859696157284" height="364.1317671092952" as="geometry" />
+          <mxGeometry x="100" y="256.57" width="172.02859696157284" height="364.1317671092952" as="geometry" />
         </mxCell>
         <mxCell id="PBZsuQKM3VWEuGkKEzXC-18" value="社区管理界面" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="PBZsuQKM3VWEuGkKEzXC-17">
           <mxGeometry x="37.84629133154603" y="37.72931562819203" width="108.03395889186774" height="42.99387129724208" as="geometry" />
@@ -72,10 +72,8 @@
             <Array as="points" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="PBZsuQKM3VWEuGkKEzXC-23" value="业务调用与结果返回" style="curved=1;startArrow=block;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="PBZsuQKM3VWEuGkKEzXC-13" target="PBZsuQKM3VWEuGkKEzXC-7">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points" />
-          </mxGeometry>
+        <mxCell id="PBZsuQKM3VWEuGkKEzXC-23" value="业务调用与结果返回" style="startArrow=block;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="PBZsuQKM3VWEuGkKEzXC-13" target="PBZsuQKM3VWEuGkKEzXC-7">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="PBZsuQKM3VWEuGkKEzXC-24" value="数据读写" style="startArrow=block;endArrow=block;exitX=0;exitY=0.75;entryX=1;entryY=0.5;rounded=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="PBZsuQKM3VWEuGkKEzXC-7" target="PBZsuQKM3VWEuGkKEzXC-4">
           <mxGeometry x="0.0494" y="-10" relative="1" as="geometry">
