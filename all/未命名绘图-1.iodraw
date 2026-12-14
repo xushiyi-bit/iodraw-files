@@ -411,26 +411,18 @@
         <mxCell id="hquFpyUdUvqAEhcEcbR4-20" value="" style="startArrow=none;endArrow=block;exitX=0.24;exitY=1;entryX=0.5;entryY=-0.01;rounded=1;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-2" target="hquFpyUdUvqAEhcEcbR4-4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="hquFpyUdUvqAEhcEcbR4-21" value="" style="curved=0;startArrow=none;endArrow=block;exitX=1;exitY=0.99;entryX=0.5;entryY=-0.01;rounded=1;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-2" target="hquFpyUdUvqAEhcEcbR4-5">
+        <mxCell id="hquFpyUdUvqAEhcEcbR4-21" value="" style="startArrow=none;endArrow=block;exitX=1;exitY=0.99;entryX=0.5;entryY=-0.01;rounded=1;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-2" target="hquFpyUdUvqAEhcEcbR4-5">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="701" y="226" />
+              <mxPoint x="702" y="189" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="hquFpyUdUvqAEhcEcbR4-22" value="" style="curved=0;startArrow=none;endArrow=block;exitX=1;exitY=0.72;entryX=0.5;entryY=-0.01;rounded=1;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-2" target="hquFpyUdUvqAEhcEcbR4-6">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="999" y="226" />
-            </Array>
-          </mxGeometry>
+        <mxCell id="hquFpyUdUvqAEhcEcbR4-22" value="" style="startArrow=none;endArrow=block;exitX=1;exitY=0.72;entryX=0.5;entryY=-0.01;rounded=1;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-2" target="hquFpyUdUvqAEhcEcbR4-6">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="hquFpyUdUvqAEhcEcbR4-23" value="" style="curved=0;startArrow=none;endArrow=block;exitX=1;exitY=0.61;entryX=0.5;entryY=-0.01;rounded=1;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-2" target="hquFpyUdUvqAEhcEcbR4-7">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1550" y="226" />
-            </Array>
-          </mxGeometry>
+        <mxCell id="hquFpyUdUvqAEhcEcbR4-23" value="" style="startArrow=none;endArrow=block;exitX=1;exitY=0.61;entryX=0.5;entryY=-0.01;rounded=1;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-2" target="hquFpyUdUvqAEhcEcbR4-7">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-24" value="小区数据查询" style="curved=1;startArrow=none;endArrow=block;exitX=0.37;exitY=0.99;entryX=0.37;entryY=0;rounded=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-4" target="hquFpyUdUvqAEhcEcbR4-8">
           <mxGeometry relative="1" as="geometry">
