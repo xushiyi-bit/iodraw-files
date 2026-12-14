@@ -371,7 +371,7 @@
           <mxGeometry x="1472" y="263" width="156" height="49" as="geometry" />
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-8" value="社区档案查询" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="274" y="384" width="157" height="49" as="geometry" />
+          <mxGeometry x="273" y="384" width="157" height="49" as="geometry" />
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-9" value="车辆与停车管理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="480" y="384" width="172" height="49" as="geometry" />
@@ -405,19 +405,11 @@
             <Array as="points" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="hquFpyUdUvqAEhcEcbR4-19" value="身份与权限验证" style="curved=0;startArrow=none;endArrow=block;exitX=0;exitY=0.83;entryX=0.5;entryY=-0.01;rounded=1;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-2" target="hquFpyUdUvqAEhcEcbR4-3">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="122" y="226" />
-            </Array>
-          </mxGeometry>
+        <mxCell id="hquFpyUdUvqAEhcEcbR4-19" value="身份与权限验证" style="startArrow=none;endArrow=block;exitX=0;exitY=0.83;entryX=0.5;entryY=-0.01;rounded=1;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-2" target="hquFpyUdUvqAEhcEcbR4-3">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="hquFpyUdUvqAEhcEcbR4-20" value="" style="curved=0;startArrow=none;endArrow=block;exitX=0.24;exitY=1;entryX=0.5;entryY=-0.01;rounded=1;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-2" target="hquFpyUdUvqAEhcEcbR4-4">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="352" y="226" />
-            </Array>
-          </mxGeometry>
+        <mxCell id="hquFpyUdUvqAEhcEcbR4-20" value="" style="startArrow=none;endArrow=block;exitX=0.24;exitY=1;entryX=0.5;entryY=-0.01;rounded=1;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-2" target="hquFpyUdUvqAEhcEcbR4-4">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-21" value="" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.99;entryX=0.5;entryY=-0.01;rounded=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-2" target="hquFpyUdUvqAEhcEcbR4-5">
           <mxGeometry relative="1" as="geometry">
