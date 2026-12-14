@@ -101,112 +101,112 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-62" value="" style="group" vertex="1" connectable="0" parent="1">
-          <mxGeometry x="20" y="20" width="1061" height="775" as="geometry" />
+          <mxGeometry x="20" y="70" width="790" height="725" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-1" value="夜巡智融——智慧社区安防与双模态图像融合系统" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="401" width="260" height="66" as="geometry" />
+          <mxGeometry x="298.57681432610747" width="193.5909519321395" height="61.74193548387096" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-2" value="社区业务子系统" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry y="125" width="173" height="49" as="geometry" />
+          <mxGeometry y="116.93548387096773" width="128.8124410933082" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-3" value="图像融合子系统" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="223" y="125" width="172" height="49" as="geometry" />
+          <mxGeometry x="166.04147031102735" y="116.93548387096773" width="128.0678605089538" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-4" value="双眸 Agent 与&#xa;视觉记录子系统" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="445" y="116" width="172" height="66" as="geometry" />
+          <mxGeometry x="331.3383600377003" y="108.51612903225806" width="128.0678605089538" height="61.74193548387096" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-5" value="三维展示子系统" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="667" y="125" width="172" height="49" as="geometry" />
+          <mxGeometry x="496.63524976437327" y="116.93548387096773" width="128.0678605089538" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-6" value="公共支撑子系统" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="889" y="125" width="172" height="49" as="geometry" />
+          <mxGeometry x="661.9321394910461" y="116.93548387096773" width="128.0678605089538" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-7" value="社区档案管理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="8" y="233" width="157" height="49" as="geometry" />
+          <mxGeometry x="5.956644674835061" y="217.96774193548387" width="116.89915174363809" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-8" value="人员出入管理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="8" y="331" width="156" height="49" as="geometry" />
+          <mxGeometry x="5.956644674835061" y="309.64516129032256" width="116.1545711592837" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-9" value="车辆停车管理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="8" y="430" width="156" height="49" as="geometry" />
+          <mxGeometry x="5.956644674835061" y="402.258064516129" width="116.1545711592837" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-10" value="社区服务管理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="8" y="529" width="157" height="49" as="geometry" />
+          <mxGeometry x="5.956644674835061" y="494.87096774193543" width="116.89915174363809" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-11" value="设备管理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="24" y="627" width="124" height="49" as="geometry" />
+          <mxGeometry x="17.869934024505184" y="586.5483870967741" width="92.32799245994346" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-12" value="通知公告管理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="8" y="726" width="156" height="49" as="geometry" />
+          <mxGeometry x="5.956644674835061" y="679.1612903225806" width="116.1545711592837" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-13" value="图像上传" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="247" y="233" width="124" height="49" as="geometry" />
+          <mxGeometry x="183.91140433553252" y="217.96774193548387" width="92.32799245994346" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-14" value="图像校验" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="247" y="331" width="124" height="49" as="geometry" />
+          <mxGeometry x="183.91140433553252" y="309.64516129032256" width="92.32799245994346" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-15" value="图像融合处理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="231" y="430" width="156" height="49" as="geometry" />
+          <mxGeometry x="171.9981149858624" y="402.258064516129" width="116.1545711592837" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-16" value="融合任务管理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="231" y="529" width="156" height="49" as="geometry" />
+          <mxGeometry x="171.9981149858624" y="494.87096774193543" width="116.1545711592837" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-17" value="融合结果查看" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="231" y="627" width="156" height="49" as="geometry" />
+          <mxGeometry x="171.9981149858624" y="586.5483870967741" width="116.1545711592837" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-18" value="智能问答" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="469" y="233" width="124" height="49" as="geometry" />
+          <mxGeometry x="349.2082940622054" y="217.96774193548387" width="92.32799245994346" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-19" value="知识库管理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="461" y="331" width="140" height="49" as="geometry" />
+          <mxGeometry x="343.25164938737043" y="309.64516129032256" width="104.24128180961357" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-20" value="工具调用" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="469" y="430" width="124" height="49" as="geometry" />
+          <mxGeometry x="349.2082940622054" y="402.258064516129" width="92.32799245994346" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-21" value="会话管理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="469" y="529" width="124" height="49" as="geometry" />
+          <mxGeometry x="349.2082940622054" y="494.87096774193543" width="92.32799245994346" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-22" value="视觉记录管理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="453" y="627" width="156" height="49" as="geometry" />
+          <mxGeometry x="337.29500471253533" y="586.5483870967741" width="116.1545711592837" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-23" value="小区三维展示" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="675" y="233" width="156" height="49" as="geometry" />
+          <mxGeometry x="502.59189443920826" y="217.96774193548387" width="116.1545711592837" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-24" value="三维停车场" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="683" y="331" width="140" height="49" as="geometry" />
+          <mxGeometry x="508.54853911404336" y="309.64516129032256" width="104.24128180961357" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-25" value="空间定位" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="691" y="430" width="124" height="49" as="geometry" />
+          <mxGeometry x="514.5051837888784" y="402.258064516129" width="92.32799245994346" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-26" value="状态可视化" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="683" y="529" width="140" height="49" as="geometry" />
+          <mxGeometry x="508.54853911404336" y="494.87096774193543" width="104.24128180961357" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-27" value="身份认证" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="913" y="233" width="124" height="49" as="geometry" />
+          <mxGeometry x="679.8020735155513" y="217.96774193548387" width="92.32799245994346" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-28" value="权限管理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="912" y="331" width="125" height="49" as="geometry" />
+          <mxGeometry x="679.057492931197" y="309.64516129032256" width="93.07257304429783" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-29" value="用户管理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="913" y="430" width="124" height="49" as="geometry" />
+          <mxGeometry x="679.8020735155513" y="402.258064516129" width="92.32799245994346" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-30" value="日志管理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="913" y="529" width="124" height="49" as="geometry" />
+          <mxGeometry x="679.8020735155513" y="494.87096774193543" width="92.32799245994346" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-31" value="数据访问" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
-          <mxGeometry x="913" y="627" width="124" height="49" as="geometry" />
+          <mxGeometry x="679.8020735155513" y="586.5483870967741" width="92.32799245994346" height="45.83870967741935" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-32" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.76;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="ZF0zs-BoJOvLOMtbcU0S-62" source="ZF0zs-BoJOvLOMtbcU0S-1" target="ZF0zs-BoJOvLOMtbcU0S-2">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="86" y="91" />
+              <mxPoint x="64.0339302544769" y="85.12903225806453" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-33" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.01;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="ZF0zs-BoJOvLOMtbcU0S-62" source="ZF0zs-BoJOvLOMtbcU0S-1" target="ZF0zs-BoJOvLOMtbcU0S-3">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="309" y="91" />
+              <mxPoint x="230.07540056550422" y="85.12903225806453" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -218,14 +218,14 @@
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-35" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.99;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="ZF0zs-BoJOvLOMtbcU0S-62" source="ZF0zs-BoJOvLOMtbcU0S-1" target="ZF0zs-BoJOvLOMtbcU0S-5">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="753" y="91" />
+              <mxPoint x="560.6691800188502" y="85.12903225806453" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-36" value="" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.76;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="ZF0zs-BoJOvLOMtbcU0S-62" source="ZF0zs-BoJOvLOMtbcU0S-1" target="ZF0zs-BoJOvLOMtbcU0S-6">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="975" y="91" />
+              <mxPoint x="725.9660697455231" y="85.12903225806453" />
             </Array>
           </mxGeometry>
         </mxCell>
