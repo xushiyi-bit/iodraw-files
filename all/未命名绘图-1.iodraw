@@ -80,9 +80,9 @@
         <mxCell id="PBZsuQKM3VWEuGkKEzXC-24" value="数据读写" style="startArrow=block;endArrow=block;exitX=0;exitY=0.75;entryX=1;entryY=0.5;rounded=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="PBZsuQKM3VWEuGkKEzXC-7" target="PBZsuQKM3VWEuGkKEzXC-4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="PBZsuQKM3VWEuGkKEzXC-25" value="模型调用与结果返回" style="startArrow=block;endArrow=block;entryX=1;entryY=0.75;rounded=0;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="PBZsuQKM3VWEuGkKEzXC-7" target="PBZsuQKM3VWEuGkKEzXC-1">
+        <mxCell id="PBZsuQKM3VWEuGkKEzXC-25" value="模型调用与结果返回" style="startArrow=block;endArrow=block;entryX=1;entryY=0.75;rounded=0;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" edge="1" parent="1" source="PBZsuQKM3VWEuGkKEzXC-7" target="PBZsuQKM3VWEuGkKEzXC-1">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="490" y="1281" as="sourcePoint" />
+            <mxPoint x="110" y="1160" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
       </root>
