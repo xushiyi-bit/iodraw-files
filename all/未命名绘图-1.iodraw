@@ -386,7 +386,7 @@
           <mxGeometry x="1472" y="384" width="156" height="49" as="geometry" />
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-13" value="数据访问模块" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="700" y="525" width="156" height="49" as="geometry" />
+          <mxGeometry x="600" y="525" width="156" height="49" as="geometry" />
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-14" value="通义千问大模型服务" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1218" y="384" width="204" height="49" as="geometry" />
@@ -395,7 +395,7 @@
           <mxGeometry x="1333" y="515" width="200" height="49" as="geometry" />
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-16" value="MySQL 数据库" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=10;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="806" y="647" width="114" height="69" as="geometry" />
+          <mxGeometry x="620" y="640" width="114" height="69" as="geometry" />
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-17" value="本地文件存储" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=10;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="1583" y="505" width="111" height="69" as="geometry" />
