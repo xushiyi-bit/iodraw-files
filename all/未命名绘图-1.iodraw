@@ -96,12 +96,12 @@
     </mxGraphModel>
   </diagram>
   <diagram id="t3AdrAtOp8ZHR3wMcCA6" name="第 2 页">
-    <mxGraphModel dx="1371" dy="1040" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1477" dy="1120" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-62" value="" style="group" vertex="1" connectable="0" parent="1">
-          <mxGeometry x="20" y="70" width="790" height="725" as="geometry" />
+          <mxGeometry x="18" y="300" width="790" height="725" as="geometry" />
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-1" value="夜巡智融——智慧社区安防与双模态图像融合系统" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="ZF0zs-BoJOvLOMtbcU0S-62">
           <mxGeometry x="298.57681432610747" width="193.5909519321395" height="61.74193548387096" as="geometry" />
