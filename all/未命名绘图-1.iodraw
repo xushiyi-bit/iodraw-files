@@ -433,7 +433,7 @@
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="331" y="350" />
-              <mxPoint x="158" y="350" />
+              <mxPoint x="188" y="350" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -444,7 +444,7 @@
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="561" y="360" />
-              <mxPoint x="257" y="360" />
+              <mxPoint x="287" y="360" />
             </Array>
           </mxGeometry>
         </mxCell>
