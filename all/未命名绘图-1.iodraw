@@ -684,7 +684,7 @@
           <mxGeometry x="95" y="1130" width="88" height="75" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-21" value="人员编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="60" y="505" width="87" height="34" as="geometry" />
+          <mxGeometry x="139" y="340" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-22" value="姓名" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="197" y="505" width="55" height="34" as="geometry" />
@@ -855,7 +855,7 @@
           <mxGeometry x="148" y="120" width="55" height="34" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-79" value="" style="group" vertex="1" connectable="0" parent="1">
-          <mxGeometry x="130" y="50" width="255" height="249" as="geometry" />
+          <mxGeometry x="136" y="50" width="255" height="249" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-1" value="用户账号" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="mMygBMRdt1YH2d8A0YZL-79">
           <mxGeometry x="131" y="51.5" width="124" height="49" as="geometry" />
