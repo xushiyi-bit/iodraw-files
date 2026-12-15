@@ -525,7 +525,7 @@
           <mxGeometry x="-20" y="150" width="141" height="66" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-37" value="提示登录失败" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="460" y="450" width="123" height="36" as="geometry" />
+          <mxGeometry x="385" y="480" width="123" height="36" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-38" value="建立会话并发起业务请求" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="91" y="250" width="197" height="36" as="geometry" />
@@ -560,7 +560,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="PnrIqxR36WMZKFexsLV2-49" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=0.95;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-36" target="PnrIqxR36WMZKFexsLV2-38">
+        <mxCell id="PnrIqxR36WMZKFexsLV2-49" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=1;entryX=0.5;entryY=0;rounded=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-36" target="PnrIqxR36WMZKFexsLV2-38">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="190" y="190" />
@@ -576,6 +576,7 @@
         <mxCell id="PnrIqxR36WMZKFexsLV2-51" value="否" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0.5;entryY=-0.01;rounded=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-39" target="PnrIqxR36WMZKFexsLV2-37">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
+              <mxPoint x="300" y="410" />
               <mxPoint x="420" y="440" />
               <mxPoint x="310" y="468" />
             </Array>
@@ -584,7 +585,7 @@
         <mxCell id="PnrIqxR36WMZKFexsLV2-52" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=1;entryX=0.22;entryY=0;rounded=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-39" target="PnrIqxR36WMZKFexsLV2-40">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="270" y="563" />
+              <mxPoint x="60" y="520" />
             </Array>
           </mxGeometry>
         </mxCell>
