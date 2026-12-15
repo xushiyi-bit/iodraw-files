@@ -386,10 +386,15 @@
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="1180" y="454" />
-              <mxPoint x="1180" y="510" />
-              <mxPoint x="999" y="510" />
+              <mxPoint x="1180" y="560" />
+              <mxPoint x="999" y="560" />
               <mxPoint x="999" y="562" />
             </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hquFpyUdUvqAEhcEcbR4-42" value="任务记录" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="hquFpyUdUvqAEhcEcbR4-41">
+          <mxGeometry x="0.1918" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-12" value="融合任务管理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
