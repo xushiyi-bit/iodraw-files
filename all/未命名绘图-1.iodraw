@@ -666,7 +666,7 @@
           <mxGeometry x="811" y="1283" width="92" height="49" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-7" value="操作员授权" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="342" y="225" width="129" height="129" as="geometry" />
+          <mxGeometry x="342" y="225" width="98" height="85" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-8" value="居民绑定" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="1172" y="548" width="113" height="113" as="geometry" />
