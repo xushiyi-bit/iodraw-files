@@ -452,7 +452,7 @@
           <mxGeometry x="299.5" y="980" width="117" height="68" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-15" value="本地文件存储" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=10;strokeWidth=2;whiteSpace=wrap;" parent="1" vertex="1">
-          <mxGeometry x="610" y="910" width="106" height="65" as="geometry" />
+          <mxGeometry x="620" y="915" width="106" height="65" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-16" value="业务请求" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0.5;entryY=0.01;rounded=0;" parent="1" source="CC-kfMppnXdooXJ0Kllj-1" target="CC-kfMppnXdooXJ0Kllj-2" edge="1">
           <mxGeometry relative="1" as="geometry">
