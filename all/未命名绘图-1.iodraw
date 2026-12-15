@@ -548,16 +548,16 @@
           <mxGeometry x="71" y="496" width="164" height="70" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-41" value="数据访问范围合法？" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="341" y="806" width="172" height="64" as="geometry" />
+          <mxGeometry x="66.5" y="720" width="172" height="64" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-42" value="拒绝访问并返回提示" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="530" y="960" width="167" height="36" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-43" value="执行业务操作并按需记录日志" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="333" y="1026" width="227" height="36" as="geometry" />
+          <mxGeometry x="54" y="950" width="227" height="36" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-44" value="结束" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="310" y="1086" width="45" height="28" as="geometry" />
+          <mxGeometry x="140" y="1060" width="45" height="28" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-45" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.51;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-34" target="PnrIqxR36WMZKFexsLV2-35">
           <mxGeometry relative="1" as="geometry">
