@@ -516,36 +516,36 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="PnrIqxR36WMZKFexsLV2-65" value="" style="group" vertex="1" connectable="0" parent="1">
-          <mxGeometry x="39" y="20" width="438" height="748" as="geometry" />
+          <mxGeometry x="270" y="310" width="511" height="758" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-34" value="开始" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="PnrIqxR36WMZKFexsLV2-65">
-          <mxGeometry x="91" width="45" height="28" as="geometry" />
+          <mxGeometry x="106.16666666666667" width="52.5" height="28.37433155080214" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-35" value="输入用户名与密码" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="PnrIqxR36WMZKFexsLV2-65">
-          <mxGeometry x="40" y="52" width="147" height="28" as="geometry" />
+          <mxGeometry x="46.66666666666667" y="52.6951871657754" width="171.5" height="28.37433155080214" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-59" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;curved=0;" edge="1" parent="PnrIqxR36WMZKFexsLV2-65" source="PnrIqxR36WMZKFexsLV2-36" target="PnrIqxR36WMZKFexsLV2-37">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-36" value="身份验证通过？" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="PnrIqxR36WMZKFexsLV2-65">
-          <mxGeometry x="43" y="110" width="141" height="66" as="geometry" />
+          <mxGeometry x="50.16666666666667" y="111.47058823529413" width="164.5" height="66.88235294117648" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-60" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;curved=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="PnrIqxR36WMZKFexsLV2-65" source="PnrIqxR36WMZKFexsLV2-37" target="PnrIqxR36WMZKFexsLV2-35">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="431" y="391" />
-              <mxPoint x="431" y="66" />
+              <mxPoint x="502.83333333333337" y="396.22727272727275" />
+              <mxPoint x="502.83333333333337" y="66.88235294117648" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-37" value="提示登录失败" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="PnrIqxR36WMZKFexsLV2-65">
-          <mxGeometry x="262" y="373" width="123" height="36" as="geometry" />
+          <mxGeometry x="305.6666666666667" y="377.9866310160428" width="143.5" height="36.481283422459896" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-38" value="建立会话并发起业务请求" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="PnrIqxR36WMZKFexsLV2-65">
-          <mxGeometry x="15.5" y="230" width="197" height="36" as="geometry" />
+          <mxGeometry x="18.083333333333336" y="233.07486631016044" width="229.83333333333334" height="36.481283422459896" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-39" value="会话是否有效？" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="PnrIqxR36WMZKFexsLV2-65">
-          <mxGeometry x="43" y="310" width="142" height="63" as="geometry" />
+          <mxGeometry x="50.16666666666667" y="314.144385026738" width="165.66666666666669" height="63.842245989304814" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-62" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;curved=0;" edge="1" parent="PnrIqxR36WMZKFexsLV2-65" source="PnrIqxR36WMZKFexsLV2-40" target="PnrIqxR36WMZKFexsLV2-42">
           <mxGeometry relative="1" as="geometry" />
@@ -556,19 +556,19 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-40" value="是否具有操作权限？" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="PnrIqxR36WMZKFexsLV2-65">
-          <mxGeometry x="31.5" y="423" width="164" height="70" as="geometry" />
+          <mxGeometry x="36.75" y="428.6550802139038" width="191.33333333333334" height="70.93582887700535" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-41" value="数据访问范围合法？" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="PnrIqxR36WMZKFexsLV2-65">
-          <mxGeometry x="27.5" y="540" width="172" height="64" as="geometry" />
+          <mxGeometry x="32.083333333333336" y="547.2192513368984" width="200.66666666666669" height="64.85561497326204" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-42" value="拒绝访问并返回提示" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="PnrIqxR36WMZKFexsLV2-65">
-          <mxGeometry x="271" y="648" width="167" height="36" as="geometry" />
+          <mxGeometry x="316.1666666666667" y="656.6631016042782" width="194.83333333333334" height="36.481283422459896" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-43" value="执行业务操作并按需记录日志" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="PnrIqxR36WMZKFexsLV2-65">
-          <mxGeometry y="648" width="227" height="36" as="geometry" />
+          <mxGeometry y="656.6631016042782" width="264.83333333333337" height="36.481283422459896" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-44" value="结束" style="rounded=1;whiteSpace=wrap;arcSize=0;strokeWidth=2;" vertex="1" parent="PnrIqxR36WMZKFexsLV2-65">
-          <mxGeometry x="91.5" y="720" width="45" height="28" as="geometry" />
+          <mxGeometry x="106.75" y="729.6256684491979" width="52.5" height="28.37433155080214" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-45" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.51;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="PnrIqxR36WMZKFexsLV2-65" source="PnrIqxR36WMZKFexsLV2-34" target="PnrIqxR36WMZKFexsLV2-35">
           <mxGeometry relative="1" as="geometry">
@@ -606,10 +606,10 @@
         <mxCell id="PnrIqxR36WMZKFexsLV2-57" value="" style="startArrow=none;endArrow=block;exitX=0.5;exitY=1;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="PnrIqxR36WMZKFexsLV2-65" source="PnrIqxR36WMZKFexsLV2-43" target="PnrIqxR36WMZKFexsLV2-44">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="114" y="710" />
-              <mxPoint x="114" y="710" />
+              <mxPoint x="133" y="719.4919786096257" />
+              <mxPoint x="133" y="719.4919786096257" />
             </Array>
-            <mxPoint x="161" y="1020" as="targetPoint" />
+            <mxPoint x="187.83333333333334" y="1033.6363636363637" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
