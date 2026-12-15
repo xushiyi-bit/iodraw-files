@@ -345,7 +345,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="JTnq64i1YSAt7973o42p" name="第 3 页">
-    <mxGraphModel dx="738" dy="560" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1011" dy="766" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -454,12 +454,8 @@
         <mxCell id="hquFpyUdUvqAEhcEcbR4-28" value="业务数据读写" style="startArrow=none;endArrow=block;exitX=0.59;exitY=0.99;entryX=0.22;entryY=0.01;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-5" target="hquFpyUdUvqAEhcEcbR4-13">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="hquFpyUdUvqAEhcEcbR4-29" value="工具调用" style="curved=0;startArrow=none;endArrow=block;exitX=0.27;exitY=0.99;entryX=0.5;entryY=0;rounded=1;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-6" target="hquFpyUdUvqAEhcEcbR4-10">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="900" y="348" />
-            </Array>
-          </mxGeometry>
+        <mxCell id="hquFpyUdUvqAEhcEcbR4-29" value="工具调用" style="startArrow=none;endArrow=block;exitX=0.27;exitY=0.99;entryX=0.5;entryY=0;rounded=1;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-6" target="hquFpyUdUvqAEhcEcbR4-10">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-30" value="知识查询" style="curved=1;startArrow=none;endArrow=block;exitX=0.73;exitY=0.99;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-6" target="hquFpyUdUvqAEhcEcbR4-11">
           <mxGeometry relative="1" as="geometry">
@@ -475,12 +471,8 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="hquFpyUdUvqAEhcEcbR4-32" value="业务信息查询" style="curved=0;startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0.58;entryY=0.01;rounded=1;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-10" target="hquFpyUdUvqAEhcEcbR4-13">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="900" y="469" />
-            </Array>
-          </mxGeometry>
+        <mxCell id="hquFpyUdUvqAEhcEcbR4-32" value="业务信息查询" style="startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0.58;entryY=0.01;rounded=1;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-10" target="hquFpyUdUvqAEhcEcbR4-13">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-33" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=1;entryY=0.03;rounded=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-11" target="hquFpyUdUvqAEhcEcbR4-13">
           <mxGeometry relative="1" as="geometry">
