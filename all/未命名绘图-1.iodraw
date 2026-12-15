@@ -669,7 +669,7 @@
           <mxGeometry x="440" y="88.5" width="88" height="75" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-9" value="档案关联" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="427" y="299" width="88" height="75" as="geometry" />
+          <mxGeometry x="451" y="244.5" width="88" height="75" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-10" value="包含" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="985" y="855" width="88" height="75" as="geometry" />
