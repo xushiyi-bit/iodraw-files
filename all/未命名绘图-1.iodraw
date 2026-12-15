@@ -582,7 +582,7 @@
           <mxGeometry x="591" y="385" width="136" height="41" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-7" value="社区业务模块" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="20" y="385" width="136" height="41" as="geometry" />
+          <mxGeometry x="44" y="385" width="136" height="41" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-8" value="业务查询与知识检索" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="226" y="483" width="184" height="41" as="geometry" />
