@@ -588,7 +588,7 @@
           <mxGeometry x="204" y="520" width="184" height="41" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-9" value="融合任务管理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="540" y="500" width="136" height="41" as="geometry" />
+          <mxGeometry x="530" y="501" width="136" height="41" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-10" value="社区档案与停车管理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="-14" y="483" width="184" height="41" as="geometry" />
@@ -639,43 +639,25 @@
         <mxCell id="CC-kfMppnXdooXJ0Kllj-25" value="任务调度" style="startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0.5;entryY=-0.01;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;" edge="1" parent="1" source="CC-kfMppnXdooXJ0Kllj-6" target="CC-kfMppnXdooXJ0Kllj-9">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="CC-kfMppnXdooXJ0Kllj-26" value="融合推理" style="curved=1;startArrow=none;endArrow=block;exitX=0.1;exitY=0.98;entryX=0.47;entryY=0.01;rounded=0;" edge="1" parent="1" source="CC-kfMppnXdooXJ0Kllj-9" target="CC-kfMppnXdooXJ0Kllj-12">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="529" y="552" />
-            </Array>
-          </mxGeometry>
+        <mxCell id="CC-kfMppnXdooXJ0Kllj-26" value="融合推理" style="startArrow=none;endArrow=block;exitX=0.1;exitY=0.98;entryX=0.47;entryY=0.01;rounded=0;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="CC-kfMppnXdooXJ0Kllj-9" target="CC-kfMppnXdooXJ0Kllj-12">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="CC-kfMppnXdooXJ0Kllj-27" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.98;entryX=0;entryY=0.01;rounded=0;" edge="1" parent="1" source="CC-kfMppnXdooXJ0Kllj-10" target="CC-kfMppnXdooXJ0Kllj-13">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="112" y="552" />
-            </Array>
-          </mxGeometry>
+        <mxCell id="CC-kfMppnXdooXJ0Kllj-27" value="" style="startArrow=none;endArrow=block;exitX=0.5;exitY=0.98;entryX=0;entryY=0.01;rounded=0;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="CC-kfMppnXdooXJ0Kllj-10" target="CC-kfMppnXdooXJ0Kllj-13">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="CC-kfMppnXdooXJ0Kllj-28" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.98;entryX=0.5;entryY=0.01;rounded=0;" edge="1" parent="1" source="CC-kfMppnXdooXJ0Kllj-8" target="CC-kfMppnXdooXJ0Kllj-13">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points" />
-          </mxGeometry>
+        <mxCell id="CC-kfMppnXdooXJ0Kllj-28" value="" style="startArrow=none;endArrow=block;exitX=0.5;exitY=0.98;entryX=0.5;entryY=0.01;rounded=0;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="CC-kfMppnXdooXJ0Kllj-8" target="CC-kfMppnXdooXJ0Kllj-13">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="CC-kfMppnXdooXJ0Kllj-29" value="任务记录" style="curved=1;startArrow=none;endArrow=block;exitX=0.37;exitY=0.98;entryX=1;entryY=0.16;rounded=0;" edge="1" parent="1" source="CC-kfMppnXdooXJ0Kllj-9" target="CC-kfMppnXdooXJ0Kllj-13">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="617" y="552" />
-            </Array>
-          </mxGeometry>
+        <mxCell id="CC-kfMppnXdooXJ0Kllj-29" value="任务记录" style="startArrow=none;endArrow=block;exitX=0.37;exitY=0.98;entryX=1;entryY=0.16;rounded=0;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="CC-kfMppnXdooXJ0Kllj-9" target="CC-kfMppnXdooXJ0Kllj-13">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-30" value="数据读写" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="CC-kfMppnXdooXJ0Kllj-13" target="CC-kfMppnXdooXJ0Kllj-14">
           <mxGeometry relative="1" as="geometry">
             <Array as="points" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="CC-kfMppnXdooXJ0Kllj-31" value="图像存取" style="curved=1;startArrow=none;endArrow=block;exitX=0.65;exitY=0.98;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="CC-kfMppnXdooXJ0Kllj-9" target="CC-kfMppnXdooXJ0Kllj-15">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="708" y="552" />
-            </Array>
-          </mxGeometry>
+        <mxCell id="CC-kfMppnXdooXJ0Kllj-31" value="图像存取" style="startArrow=none;endArrow=block;exitX=0.65;exitY=0.98;entryX=0.5;entryY=0;rounded=0;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="CC-kfMppnXdooXJ0Kllj-9" target="CC-kfMppnXdooXJ0Kllj-15">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
