@@ -671,6 +671,9 @@
         <mxCell id="mMygBMRdt1YH2d8A0YZL-91" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="mMygBMRdt1YH2d8A0YZL-5" target="mMygBMRdt1YH2d8A0YZL-28">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="mMygBMRdt1YH2d8A0YZL-92" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="mMygBMRdt1YH2d8A0YZL-5" target="mMygBMRdt1YH2d8A0YZL-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-5" value="居住记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="261" y="620" width="124" height="49" as="geometry" />
         </mxCell>
