@@ -382,6 +382,9 @@
         <mxCell id="hquFpyUdUvqAEhcEcbR4-11" value="知识库检索" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="860" y="440" width="140" height="49" as="geometry" />
         </mxCell>
+        <mxCell id="hquFpyUdUvqAEhcEcbR4-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-12" target="hquFpyUdUvqAEhcEcbR4-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-12" value="融合任务管理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1241" y="417" width="156" height="49" as="geometry" />
         </mxCell>
