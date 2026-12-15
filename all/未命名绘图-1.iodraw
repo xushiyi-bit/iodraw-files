@@ -368,7 +368,7 @@
           <mxGeometry x="780" y="270" width="175" height="49" as="geometry" />
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-7" value="图像融合模块" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1472" y="263" width="156" height="49" as="geometry" />
+          <mxGeometry x="1241" y="270" width="156" height="49" as="geometry" />
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-8" value="社区档案查询" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="130" y="433" width="157" height="49" as="geometry" />
@@ -383,7 +383,7 @@
           <mxGeometry x="860" y="440" width="140" height="49" as="geometry" />
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-12" value="融合任务管理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1472" y="384" width="156" height="49" as="geometry" />
+          <mxGeometry x="1241" y="417" width="156" height="49" as="geometry" />
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-13" value="数据访问模块" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="600" y="525" width="156" height="49" as="geometry" />
