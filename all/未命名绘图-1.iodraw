@@ -145,6 +145,18 @@
         <mxCell id="seNldYr6I-RcRQOExlZg-4" value="" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fillStyle=auto;fillColor=none;" vertex="1" parent="1">
           <mxGeometry x="8.2" y="440" width="151.8" height="610" as="geometry" />
         </mxCell>
+        <mxCell id="seNldYr6I-RcRQOExlZg-5" value="" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fillStyle=auto;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="172.17999999999998" y="440" width="151.8" height="610" as="geometry" />
+        </mxCell>
+        <mxCell id="seNldYr6I-RcRQOExlZg-6" value="" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fillStyle=auto;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="337.46999999999997" y="440" width="151.8" height="610" as="geometry" />
+        </mxCell>
+        <mxCell id="seNldYr6I-RcRQOExlZg-7" value="" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fillStyle=auto;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="502.77" y="450" width="151.8" height="610" as="geometry" />
+        </mxCell>
+        <mxCell id="seNldYr6I-RcRQOExlZg-8" value="" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fillStyle=auto;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="668.07" y="450" width="151.8" height="610" as="geometry" />
+        </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-1" value="夜巡智融——智慧社区安防与双模态图像融合系统" style="whiteSpace=wrap;strokeWidth=2;" parent="1" vertex="1">
           <mxGeometry x="316.57681432610747" y="300" width="193.5909519321395" height="61.74193548387096" as="geometry" />
         </mxCell>
@@ -362,18 +374,6 @@
           <mxGeometry relative="1" as="geometry">
             <Array as="points" />
           </mxGeometry>
-        </mxCell>
-        <mxCell id="seNldYr6I-RcRQOExlZg-5" value="" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fillStyle=auto;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="18.2" y="450" width="151.8" height="610" as="geometry" />
-        </mxCell>
-        <mxCell id="seNldYr6I-RcRQOExlZg-6" value="" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fillStyle=auto;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="337.46999999999997" y="440" width="151.8" height="610" as="geometry" />
-        </mxCell>
-        <mxCell id="seNldYr6I-RcRQOExlZg-7" value="" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fillStyle=auto;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="502.77" y="450" width="151.8" height="610" as="geometry" />
-        </mxCell>
-        <mxCell id="seNldYr6I-RcRQOExlZg-8" value="" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fillStyle=auto;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="668.07" y="450" width="151.8" height="610" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
