@@ -579,7 +579,7 @@
           <mxGeometry x="216" y="385" width="160" height="41" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-6" value="图像融合模块" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="591" y="385" width="136" height="41" as="geometry" />
+          <mxGeometry x="530" y="385" width="136" height="41" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-7" value="社区业务模块" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="10" y="385" width="136" height="41" as="geometry" />
@@ -588,7 +588,7 @@
           <mxGeometry x="204" y="520" width="184" height="41" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-9" value="融合任务管理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="591" y="483" width="136" height="41" as="geometry" />
+          <mxGeometry x="540" y="500" width="136" height="41" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-10" value="社区档案与停车管理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="-14" y="483" width="184" height="41" as="geometry" />
