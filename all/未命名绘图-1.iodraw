@@ -839,7 +839,7 @@
         <mxCell id="mMygBMRdt1YH2d8A0YZL-109" value="" style="group" vertex="1" connectable="0" parent="1">
           <mxGeometry x="730" y="538" width="87" height="143" as="geometry" />
         </mxCell>
-        <mxCell id="mMygBMRdt1YH2d8A0YZL-31" value="房屋编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="mMygBMRdt1YH2d8A0YZL-109">
+        <mxCell id="mMygBMRdt1YH2d8A0YZL-31" value="房屋编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fontStyle=4" vertex="1" parent="mMygBMRdt1YH2d8A0YZL-109">
           <mxGeometry width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-32" value="单元号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="mMygBMRdt1YH2d8A0YZL-109">
