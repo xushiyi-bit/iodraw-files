@@ -389,7 +389,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="t5WLRNIRa-TuXzrwjPSQ" name="3-3">
-    <mxGraphModel dx="1540" dy="536" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2111" dy="965" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -440,10 +440,10 @@
           <mxGeometry x="72" y="729" width="184" height="41" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-11" value="通义千问服务" style="whiteSpace=wrap;strokeWidth=2;" parent="1" vertex="1">
-          <mxGeometry x="438" y="720" width="137" height="41" as="geometry" />
+          <mxGeometry x="416.5" y="710" width="137" height="41" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-12" value="SeAFusion 模型" style="whiteSpace=wrap;strokeWidth=2;" parent="1" vertex="1">
-          <mxGeometry x="470" y="980" width="156" height="41" as="geometry" />
+          <mxGeometry x="464" y="993.5" width="156" height="41" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-13" value="数据访问模块" style="whiteSpace=wrap;strokeWidth=2;" parent="1" vertex="1">
           <mxGeometry x="289.5" y="892" width="137" height="41" as="geometry" />
