@@ -680,18 +680,6 @@
         <mxCell id="mMygBMRdt1YH2d8A0YZL-107" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="mMygBMRdt1YH2d8A0YZL-5" target="mMygBMRdt1YH2d8A0YZL-13">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="mMygBMRdt1YH2d8A0YZL-104" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="mMygBMRdt1YH2d8A0YZL-6" target="mMygBMRdt1YH2d8A0YZL-32">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="mMygBMRdt1YH2d8A0YZL-105" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="mMygBMRdt1YH2d8A0YZL-6" target="mMygBMRdt1YH2d8A0YZL-31">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="mMygBMRdt1YH2d8A0YZL-106" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="mMygBMRdt1YH2d8A0YZL-6" target="mMygBMRdt1YH2d8A0YZL-33">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="mMygBMRdt1YH2d8A0YZL-6" value="房屋" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="596" y="585" width="92" height="49" as="geometry" />
-        </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-7" value="操作员授权" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="440" y="88.5" width="88" height="75" as="geometry" />
         </mxCell>
@@ -806,18 +794,6 @@
         <mxCell id="mMygBMRdt1YH2d8A0YZL-96" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="mMygBMRdt1YH2d8A0YZL-2" target="mMygBMRdt1YH2d8A0YZL-10">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="mMygBMRdt1YH2d8A0YZL-109" value="" style="group" vertex="1" connectable="0" parent="1">
-          <mxGeometry x="730" y="538" width="87" height="143" as="geometry" />
-        </mxCell>
-        <mxCell id="mMygBMRdt1YH2d8A0YZL-31" value="房屋编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fontStyle=4" vertex="1" parent="mMygBMRdt1YH2d8A0YZL-109">
-          <mxGeometry width="87" height="34" as="geometry" />
-        </mxCell>
-        <mxCell id="mMygBMRdt1YH2d8A0YZL-32" value="单元号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="mMygBMRdt1YH2d8A0YZL-109">
-          <mxGeometry y="54.5" width="71" height="34" as="geometry" />
-        </mxCell>
-        <mxCell id="mMygBMRdt1YH2d8A0YZL-33" value="房号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="mMygBMRdt1YH2d8A0YZL-109">
-          <mxGeometry y="109" width="55" height="34" as="geometry" />
-        </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-110" value="" style="group" vertex="1" connectable="0" parent="1">
           <mxGeometry x="730" y="278.5" width="87" height="165.5" as="geometry" />
         </mxCell>
@@ -862,6 +838,33 @@
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-30" value="结束时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="mMygBMRdt1YH2d8A0YZL-115">
           <mxGeometry x="127" y="140" width="87" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="mMygBMRdt1YH2d8A0YZL-116" value="" style="group" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="596" y="538" width="221" height="143" as="geometry" />
+        </mxCell>
+        <mxCell id="mMygBMRdt1YH2d8A0YZL-104" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="mMygBMRdt1YH2d8A0YZL-116" source="mMygBMRdt1YH2d8A0YZL-6" target="mMygBMRdt1YH2d8A0YZL-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mMygBMRdt1YH2d8A0YZL-105" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="mMygBMRdt1YH2d8A0YZL-116" source="mMygBMRdt1YH2d8A0YZL-6" target="mMygBMRdt1YH2d8A0YZL-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mMygBMRdt1YH2d8A0YZL-106" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="mMygBMRdt1YH2d8A0YZL-116" source="mMygBMRdt1YH2d8A0YZL-6" target="mMygBMRdt1YH2d8A0YZL-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mMygBMRdt1YH2d8A0YZL-6" value="房屋" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="mMygBMRdt1YH2d8A0YZL-116">
+          <mxGeometry y="47" width="92" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="mMygBMRdt1YH2d8A0YZL-109" value="" style="group" vertex="1" connectable="0" parent="mMygBMRdt1YH2d8A0YZL-116">
+          <mxGeometry x="134" width="87" height="143" as="geometry" />
+        </mxCell>
+        <mxCell id="mMygBMRdt1YH2d8A0YZL-31" value="房屋编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fontStyle=4" vertex="1" parent="mMygBMRdt1YH2d8A0YZL-109">
+          <mxGeometry width="87" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="mMygBMRdt1YH2d8A0YZL-32" value="单元号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="mMygBMRdt1YH2d8A0YZL-109">
+          <mxGeometry y="54.5" width="71" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="mMygBMRdt1YH2d8A0YZL-33" value="房号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="mMygBMRdt1YH2d8A0YZL-109">
+          <mxGeometry y="109" width="55" height="34" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
