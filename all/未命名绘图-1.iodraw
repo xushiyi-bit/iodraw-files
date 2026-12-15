@@ -542,7 +542,7 @@
           <mxGeometry x="54" y="270" width="197" height="36" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-39" value="会话是否有效？" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="104" y="397" width="142" height="63" as="geometry" />
+          <mxGeometry x="82" y="350" width="142" height="63" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-40" value="是否具有操作权限？" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="120" y="570" width="164" height="70" as="geometry" />
@@ -585,10 +585,11 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-52" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=1;entryX=0.22;entryY=0;rounded=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-39" target="PnrIqxR36WMZKFexsLV2-40">
-          <mxGeometry relative="1" as="geometry">
+          <mxGeometry x="-0.2077" y="19" relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="60" y="520" />
             </Array>
+            <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-53" value="否" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.92;entryX=0.46;entryY=0;rounded=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-40" target="PnrIqxR36WMZKFexsLV2-42">
