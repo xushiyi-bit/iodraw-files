@@ -799,6 +799,11 @@
         <mxCell id="mMygBMRdt1YH2d8A0YZL-82" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="mMygBMRdt1YH2d8A0YZL-8" target="mMygBMRdt1YH2d8A0YZL-3">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="mMygBMRdt1YH2d8A0YZL-130" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="mMygBMRdt1YH2d8A0YZL-82">
+          <mxGeometry x="0.0907" y="-1" relative="1" as="geometry">
+            <mxPoint x="-10" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-8" value="居民绑定" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="279" y="204" width="88" height="75" as="geometry" />
         </mxCell>
