@@ -897,7 +897,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-78" value="" style="group" vertex="1" connectable="0" parent="1">
-          <mxGeometry x="700" y="50" width="235" height="154" as="geometry" />
+          <mxGeometry x="595" y="50" width="235" height="154" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-71" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;endArrow=none;endFill=0;" edge="1" parent="mMygBMRdt1YH2d8A0YZL-78" source="mMygBMRdt1YH2d8A0YZL-2" target="mMygBMRdt1YH2d8A0YZL-18">
           <mxGeometry relative="1" as="geometry" />
