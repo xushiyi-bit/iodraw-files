@@ -545,19 +545,19 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="5SLVEUyV-n0fE7Wr2xR1-9" value="业务逻辑层" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;" vertex="1" parent="1">
-          <mxGeometry x="20" y="318" width="810" height="87" as="geometry" />
+          <mxGeometry x="40" y="318" width="790" height="87" as="geometry" />
         </mxCell>
         <mxCell id="5SLVEUyV-n0fE7Wr2xR1-10" value="社区业务管理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="5SLVEUyV-n0fE7Wr2xR1-9">
-          <mxGeometry x="39.036144578313255" y="29" width="134.67469879518072" height="44" as="geometry" />
+          <mxGeometry x="38.07228915662651" y="29" width="131.34939759036143" height="44" as="geometry" />
         </mxCell>
         <mxCell id="5SLVEUyV-n0fE7Wr2xR1-11" value="图像融合处理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="5SLVEUyV-n0fE7Wr2xR1-9">
-          <mxGeometry x="235.19277108433735" y="29" width="134.67469879518072" height="44" as="geometry" />
+          <mxGeometry x="229.3855421686747" y="29" width="131.34939759036143" height="44" as="geometry" />
         </mxCell>
         <mxCell id="5SLVEUyV-n0fE7Wr2xR1-12" value="双眸 Agent 服务" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="5SLVEUyV-n0fE7Wr2xR1-9">
-          <mxGeometry x="431.34939759036143" y="29" width="158.0963855421687" height="44" as="geometry" />
+          <mxGeometry x="420.69879518072287" y="29" width="154.19277108433735" height="44" as="geometry" />
         </mxCell>
         <mxCell id="5SLVEUyV-n0fE7Wr2xR1-13" value="三维数据服务" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="5SLVEUyV-n0fE7Wr2xR1-9">
-          <mxGeometry x="650.9277108433735" y="29" width="135.65060240963857" height="44" as="geometry" />
+          <mxGeometry x="634.8554216867469" y="29" width="132.30120481927713" height="44" as="geometry" />
         </mxCell>
         <mxCell id="5SLVEUyV-n0fE7Wr2xR1-14" value="" style="curved=1;startArrow=none;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" edge="1" visible="0" parent="5SLVEUyV-n0fE7Wr2xR1-9" source="5SLVEUyV-n0fE7Wr2xR1-10" target="5SLVEUyV-n0fE7Wr2xR1-11">
           <mxGeometry relative="1" as="geometry">
@@ -597,19 +597,19 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="5SLVEUyV-n0fE7Wr2xR1-23" value="表现层" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;" vertex="1" parent="1">
-          <mxGeometry x="32" y="20" width="806" height="87" as="geometry" />
+          <mxGeometry x="32" y="20" width="798" height="87" as="geometry" />
         </mxCell>
         <mxCell id="5SLVEUyV-n0fE7Wr2xR1-24" value="社区管理界面" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="5SLVEUyV-n0fE7Wr2xR1-23">
-          <mxGeometry x="40" y="29" width="138" height="44" as="geometry" />
+          <mxGeometry x="39.602977667493796" y="29" width="136.6302729528536" height="44" as="geometry" />
         </mxCell>
         <mxCell id="5SLVEUyV-n0fE7Wr2xR1-25" value="图像融合界面" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="5SLVEUyV-n0fE7Wr2xR1-23">
-          <mxGeometry x="241" y="29" width="138" height="44" as="geometry" />
+          <mxGeometry x="238.60794044665013" y="29" width="136.6302729528536" height="44" as="geometry" />
         </mxCell>
         <mxCell id="5SLVEUyV-n0fE7Wr2xR1-26" value="智能助手界面" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="5SLVEUyV-n0fE7Wr2xR1-23">
-          <mxGeometry x="442" y="29" width="139" height="44" as="geometry" />
+          <mxGeometry x="437.61290322580646" y="29" width="137.62034739454094" height="44" as="geometry" />
         </mxCell>
         <mxCell id="5SLVEUyV-n0fE7Wr2xR1-27" value="三维展示界面" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="5SLVEUyV-n0fE7Wr2xR1-23">
-          <mxGeometry x="644" y="29" width="138" height="44" as="geometry" />
+          <mxGeometry x="637.6079404466501" y="29" width="136.6302729528536" height="44" as="geometry" />
         </mxCell>
         <mxCell id="5SLVEUyV-n0fE7Wr2xR1-28" value="" style="curved=1;startArrow=none;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" edge="1" visible="0" parent="5SLVEUyV-n0fE7Wr2xR1-23" source="5SLVEUyV-n0fE7Wr2xR1-24" target="5SLVEUyV-n0fE7Wr2xR1-25">
           <mxGeometry relative="1" as="geometry">
