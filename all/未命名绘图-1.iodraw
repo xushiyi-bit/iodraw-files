@@ -758,13 +758,8 @@
         <mxCell id="mMygBMRdt1YH2d8A0YZL-32" value="单元号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="738" y="627.5" width="71" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="mMygBMRdt1YH2d8A0YZL-103" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="mMygBMRdt1YH2d8A0YZL-33">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="820" y="740" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-33" value="房号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1039" y="747" width="55" height="34" as="geometry" />
+          <mxGeometry x="746" y="710" width="55" height="34" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-78" value="" style="group" vertex="1" connectable="0" parent="1">
           <mxGeometry x="576" y="50" width="235" height="154" as="geometry" />
