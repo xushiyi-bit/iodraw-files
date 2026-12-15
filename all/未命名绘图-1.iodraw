@@ -500,8 +500,7 @@
         <mxCell id="CC-kfMppnXdooXJ0Kllj-27" value="" style="startArrow=none;endArrow=block;exitX=0.5;exitY=0.98;entryX=0;entryY=0.01;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;" parent="1" source="CC-kfMppnXdooXJ0Kllj-10" target="CC-kfMppnXdooXJ0Kllj-13" edge="1">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="160" y="770" />
-              <mxPoint x="160" y="850" />
+              <mxPoint x="164" y="850" />
               <mxPoint x="290" y="850" />
             </Array>
           </mxGeometry>
