@@ -711,7 +711,7 @@
           <mxGeometry x="598" y="440" width="88" height="75" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-12" value="拥有" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="281" y="430" width="88" height="75" as="geometry" />
+          <mxGeometry x="279" y="430" width="88" height="75" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-108" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="mMygBMRdt1YH2d8A0YZL-13" target="mMygBMRdt1YH2d8A0YZL-6">
           <mxGeometry relative="1" as="geometry" />
@@ -831,7 +831,7 @@
           <mxGeometry y="131.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-115" value="" style="group" vertex="1" connectable="0" parent="1">
-          <mxGeometry x="151" y="522.5" width="244" height="174" as="geometry" />
+          <mxGeometry x="141" y="522.5" width="244" height="174" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-90" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=0.916;entryY=0.919;entryDx=0;entryDy=0;endArrow=none;endFill=0;entryPerimeter=0;" edge="1" parent="mMygBMRdt1YH2d8A0YZL-115" source="mMygBMRdt1YH2d8A0YZL-5" target="mMygBMRdt1YH2d8A0YZL-27">
           <mxGeometry relative="1" as="geometry" />
