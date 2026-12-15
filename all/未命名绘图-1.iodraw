@@ -266,11 +266,10 @@
             <Array as="points" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="ZF0zs-BoJOvLOMtbcU0S-35" value="" style="startArrow=none;endArrow=block;exitX=0.99;exitY=1;entryX=0.5;entryY=0;rounded=1;edgeStyle=orthogonalEdgeStyle;" parent="1" source="ZF0zs-BoJOvLOMtbcU0S-1" target="ZF0zs-BoJOvLOMtbcU0S-5" edge="1">
+        <mxCell id="ZF0zs-BoJOvLOMtbcU0S-35" value="" style="startArrow=none;endArrow=block;exitX=0.75;exitY=1;entryX=0.5;entryY=0;rounded=1;edgeStyle=orthogonalEdgeStyle;exitDx=0;exitDy=0;" parent="1" source="ZF0zs-BoJOvLOMtbcU0S-1" target="ZF0zs-BoJOvLOMtbcU0S-5" edge="1">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="508" y="370" />
-              <mxPoint x="579" y="370" />
+              <mxPoint x="579" y="362" />
             </Array>
           </mxGeometry>
         </mxCell>
