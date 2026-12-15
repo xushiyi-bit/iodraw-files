@@ -684,7 +684,7 @@
           <mxGeometry x="1188" y="1130" width="88" height="75" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-12" value="拥有" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="276" y="470" width="88" height="75" as="geometry" />
+          <mxGeometry x="277" y="460" width="88" height="75" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-13" value="对应" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="95" y="1130" width="88" height="75" as="geometry" />
