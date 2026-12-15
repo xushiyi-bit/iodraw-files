@@ -687,13 +687,13 @@
           <mxGeometry x="95" y="1130" width="88" height="75" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-14" value="账号编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fontStyle=4" vertex="1" parent="1">
-          <mxGeometry x="141" y="40" width="87" height="34" as="geometry" />
+          <mxGeometry x="141" y="50" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-15" value="用户名" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="154" y="115" width="71" height="34" as="geometry" />
+          <mxGeometry x="152" y="115" width="71" height="34" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-16" value="角色" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="162" y="190" width="55" height="34" as="geometry" />
+          <mxGeometry x="162" y="170" width="55" height="34" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-17" value="小区编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="850" y="40" width="87" height="34" as="geometry" />
