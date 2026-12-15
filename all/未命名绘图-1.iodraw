@@ -885,7 +885,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-20" value="核验时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="130" y="244.5" width="87" height="34" as="geometry" />
+          <mxGeometry x="135" y="244.5" width="87" height="34" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
