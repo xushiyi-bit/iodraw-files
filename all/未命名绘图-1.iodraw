@@ -138,12 +138,17 @@
     </mxGraphModel>
   </diagram>
   <diagram id="t3AdrAtOp8ZHR3wMcCA6" name="3-2">
-    <mxGraphModel dx="963" dy="724" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1790" dy="724" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-1" value="夜巡智融——智慧社区安防与双模态图像融合系统" style="whiteSpace=wrap;strokeWidth=2;" parent="1" vertex="1">
           <mxGeometry x="316.57681432610747" y="300" width="193.5909519321395" height="61.74193548387096" as="geometry" />
+        </mxCell>
+        <mxCell id="seNldYr6I-RcRQOExlZg-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="ZF0zs-BoJOvLOMtbcU0S-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="10" y="890" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-2" value="社区业务子系统" style="whiteSpace=wrap;strokeWidth=2;" parent="1" vertex="1">
           <mxGeometry x="18" y="416.93548387096774" width="128.8124410933082" height="45.83870967741935" as="geometry" />
@@ -384,9 +389,6 @@
           <mxGeometry relative="1" as="geometry">
             <Array as="points" />
           </mxGeometry>
-        </mxCell>
-        <mxCell id="seNldYr6I-RcRQOExlZg-2" value="" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_1;align=left;pointerEvents=1;" vertex="1" parent="1">
-          <mxGeometry x="390" y="650" width="50" height="100" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
