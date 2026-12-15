@@ -521,6 +521,9 @@
         <mxCell id="PnrIqxR36WMZKFexsLV2-35" value="输入用户名与密码" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="79" y="72" width="147" height="28" as="geometry" />
         </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-59" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-36" target="PnrIqxR36WMZKFexsLV2-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-36" value="身份验证通过？" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="-20" y="150" width="141" height="66" as="geometry" />
         </mxCell>
