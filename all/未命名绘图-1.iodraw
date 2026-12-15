@@ -686,11 +686,14 @@
         <mxCell id="mMygBMRdt1YH2d8A0YZL-13" value="对应" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="95" y="1130" width="88" height="75" as="geometry" />
         </mxCell>
+        <mxCell id="mMygBMRdt1YH2d8A0YZL-83" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="mMygBMRdt1YH2d8A0YZL-21" target="mMygBMRdt1YH2d8A0YZL-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-21" value="人员编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="135" y="319.5" width="87" height="34" as="geometry" />
+          <mxGeometry x="139" y="319.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-22" value="姓名" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="167" y="370" width="55" height="34" as="geometry" />
+          <mxGeometry x="171" y="370" width="55" height="34" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-23" value="联系电话" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="139" y="420" width="87" height="34" as="geometry" />
