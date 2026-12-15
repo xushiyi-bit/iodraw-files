@@ -551,13 +551,13 @@
           <mxGeometry x="67" y="620" width="172" height="64" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-42" value="拒绝访问并返回提示" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="530" y="960" width="167" height="36" as="geometry" />
+          <mxGeometry x="320" y="720" width="167" height="36" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-43" value="执行业务操作并按需记录日志" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="39" y="740" width="227" height="36" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-44" value="结束" style="rounded=1;whiteSpace=wrap;arcSize=0;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="130.5" y="860" width="45" height="28" as="geometry" />
+          <mxGeometry x="130" y="840" width="45" height="28" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-45" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.51;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-34" target="PnrIqxR36WMZKFexsLV2-35">
           <mxGeometry relative="1" as="geometry">
@@ -595,10 +595,8 @@
         <mxCell id="PnrIqxR36WMZKFexsLV2-57" value="" style="startArrow=none;endArrow=block;exitX=0.5;exitY=1;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-43" target="PnrIqxR36WMZKFexsLV2-44">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="153" y="820" />
-              <mxPoint x="200" y="820" />
-              <mxPoint x="200" y="840" />
-              <mxPoint x="153" y="840" />
+              <mxPoint x="153" y="830" />
+              <mxPoint x="153" y="830" />
             </Array>
             <mxPoint x="200" y="1040" as="targetPoint" />
           </mxGeometry>
