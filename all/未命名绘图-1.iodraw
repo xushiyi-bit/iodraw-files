@@ -160,9 +160,6 @@
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-6" value="公共支撑子系统" style="whiteSpace=wrap;strokeWidth=2;" parent="1" vertex="1">
           <mxGeometry x="679.9321394910461" y="416.93548387096774" width="128.0678605089538" height="45.83870967741935" as="geometry" />
         </mxCell>
-        <mxCell id="-QEP6uL5WRy8EHpzKYl0-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="ZF0zs-BoJOvLOMtbcU0S-7" target="ZF0zs-BoJOvLOMtbcU0S-8">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-7" value="社区档案管理" style="whiteSpace=wrap;strokeWidth=2;" parent="1" vertex="1">
           <mxGeometry x="23.95664467483506" y="517.9677419354839" width="116.89915174363809" height="45.83870967741935" as="geometry" />
         </mxCell>
@@ -529,6 +526,11 @@
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-59" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;curved=0;" parent="PnrIqxR36WMZKFexsLV2-65" source="PnrIqxR36WMZKFexsLV2-36" target="PnrIqxR36WMZKFexsLV2-37" edge="1">
           <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Do_fI-dgOk1j7OH8Ap6b-1" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="PnrIqxR36WMZKFexsLV2-59">
+          <mxGeometry x="-0.4602" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-36" value="身份验证通过？" style="rhombus;strokeWidth=2;whiteSpace=wrap;" parent="PnrIqxR36WMZKFexsLV2-65" vertex="1">
           <mxGeometry x="50.16666666666667" y="111.47058823529413" width="164.5" height="66.88235294117648" as="geometry" />
