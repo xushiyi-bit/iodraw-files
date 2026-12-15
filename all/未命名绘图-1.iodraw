@@ -651,7 +651,7 @@
           <mxGeometry x="267" y="101.5" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-2" value="小区" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="623" y="426" width="92" height="49" as="geometry" />
+          <mxGeometry x="700" y="101.5" width="92" height="49" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-3" value="人员" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="238" y="734" width="92" height="49" as="geometry" />
