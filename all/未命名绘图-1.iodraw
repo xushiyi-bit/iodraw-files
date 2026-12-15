@@ -389,7 +389,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="t5WLRNIRa-TuXzrwjPSQ" name="3-3">
-    <mxGraphModel dx="963" dy="724" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1790" dy="724" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -408,7 +408,7 @@
           <mxGeometry x="218" y="480" width="185" height="41" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-4" value="三维展示模块" style="whiteSpace=wrap;strokeWidth=2;" parent="1" vertex="1">
-          <mxGeometry x="82" y="560" width="136" height="41" as="geometry" />
+          <mxGeometry x="-70" y="604" width="136" height="41" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-5" value="双眸 Agent 模块" style="whiteSpace=wrap;strokeWidth=2;" parent="1" vertex="1">
           <mxGeometry x="278" y="585" width="160" height="41" as="geometry" />
