@@ -551,7 +551,7 @@
           <mxGeometry x="341" y="806" width="172" height="64" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-42" value="拒绝访问并返回提示" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="134" y="1026" width="167" height="36" as="geometry" />
+          <mxGeometry x="530" y="960" width="167" height="36" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-43" value="执行业务操作并按需记录日志" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="333" y="1026" width="227" height="36" as="geometry" />
@@ -583,13 +583,10 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="PnrIqxR36WMZKFexsLV2-53" value="否" style="startArrow=none;endArrow=block;exitX=0;exitY=0.92;entryX=0.46;entryY=0;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-40" target="PnrIqxR36WMZKFexsLV2-42">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-54" value="是" style="startArrow=none;endArrow=block;exitX=0.93;exitY=1;entryX=0.5;entryY=0;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-40" target="PnrIqxR36WMZKFexsLV2-41">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="PnrIqxR36WMZKFexsLV2-55" value="否" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.98;entryX=0.74;entryY=0;rounded=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-41" target="PnrIqxR36WMZKFexsLV2-42">
+        <mxCell id="PnrIqxR36WMZKFexsLV2-55" value="否" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=1;entryX=0.74;entryY=0;rounded=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-41" target="PnrIqxR36WMZKFexsLV2-42">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="312" y="1002" />
