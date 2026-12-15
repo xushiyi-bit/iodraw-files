@@ -425,6 +425,9 @@
         <mxCell id="CC-kfMppnXdooXJ0Kllj-8" value="业务查询与知识检索" style="whiteSpace=wrap;strokeWidth=2;" parent="1" vertex="1">
           <mxGeometry x="266" y="780" width="184" height="41" as="geometry" />
         </mxCell>
+        <mxCell id="Bff0XuhIVF-jUsXcEDrq-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="CC-kfMppnXdooXJ0Kllj-9" target="CC-kfMppnXdooXJ0Kllj-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-9" value="融合任务管理" style="whiteSpace=wrap;strokeWidth=2;" parent="1" vertex="1">
           <mxGeometry x="580" y="770" width="136" height="41" as="geometry" />
         </mxCell>
@@ -435,7 +438,7 @@
           <mxGeometry x="438" y="720" width="137" height="41" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-12" value="SeAFusion 模型" style="whiteSpace=wrap;strokeWidth=2;" parent="1" vertex="1">
-          <mxGeometry x="552" y="980" width="156" height="41" as="geometry" />
+          <mxGeometry x="500" y="960" width="156" height="41" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-13" value="数据访问模块" style="whiteSpace=wrap;strokeWidth=2;" parent="1" vertex="1">
           <mxGeometry x="289.5" y="892" width="137" height="41" as="geometry" />
