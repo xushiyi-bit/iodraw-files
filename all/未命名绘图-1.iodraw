@@ -597,10 +597,10 @@
           <mxGeometry x="432" y="483" width="137" height="41" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-12" value="SeAFusion 模型" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="466" y="592" width="156" height="41" as="geometry" />
+          <mxGeometry x="480" y="630" width="156" height="41" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-13" value="数据访问模块" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="250" y="592" width="137" height="41" as="geometry" />
+          <mxGeometry x="249" y="620" width="137" height="41" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-14" value="MySQL 数据库" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=10;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="259" y="702" width="117" height="68" as="geometry" />
