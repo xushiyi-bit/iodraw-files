@@ -746,18 +746,6 @@
         <mxCell id="mMygBMRdt1YH2d8A0YZL-33" value="房号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="951" y="1382" width="55" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="mMygBMRdt1YH2d8A0YZL-43" value="1" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.83;entryX=0.99;entryY=0.42;rounded=0;" edge="1" parent="1" source="mMygBMRdt1YH2d8A0YZL-8" target="mMygBMRdt1YH2d8A0YZL-3">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1087" y="697" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="mMygBMRdt1YH2d8A0YZL-44" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="mMygBMRdt1YH2d8A0YZL-8" target="mMygBMRdt1YH2d8A0YZL-20">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-46" value="m" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.49;entryY=-0.01;rounded=0;" edge="1" parent="1" source="mMygBMRdt1YH2d8A0YZL-9" target="mMygBMRdt1YH2d8A0YZL-3">
           <mxGeometry relative="1" as="geometry">
             <Array as="points" />
