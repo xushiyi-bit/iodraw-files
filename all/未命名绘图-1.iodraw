@@ -699,10 +699,10 @@
           <mxGeometry x="850" y="40" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-18" value="小区名称" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="910" y="273" width="87" height="34" as="geometry" />
+          <mxGeometry x="850" y="109" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-19" value="地址" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1048" y="273" width="55" height="34" as="geometry" />
+          <mxGeometry x="863" y="190" width="55" height="34" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-20" value="核验时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1185" y="741" width="87" height="34" as="geometry" />
