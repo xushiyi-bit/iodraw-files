@@ -360,7 +360,7 @@
             <Array as="points" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="seNldYr6I-RcRQOExlZg-4" value="" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+        <mxCell id="seNldYr6I-RcRQOExlZg-4" value="" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fillStyle=zigzag-line;" vertex="1" parent="1">
           <mxGeometry x="8.2" y="440" width="151.8" height="610" as="geometry" />
         </mxCell>
       </root>
