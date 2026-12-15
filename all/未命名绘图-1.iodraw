@@ -510,7 +510,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="uevltY6Xu4-ox0wMTqCO" name="第 4 页">
-    <mxGraphModel dx="960" dy="728" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1200" dy="910" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -545,19 +545,19 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="5SLVEUyV-n0fE7Wr2xR1-9" value="业务逻辑层" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;" vertex="1" parent="1">
-          <mxGeometry x="20" y="318" width="830" height="87" as="geometry" />
+          <mxGeometry x="20" y="318" width="810" height="87" as="geometry" />
         </mxCell>
         <mxCell id="5SLVEUyV-n0fE7Wr2xR1-10" value="社区业务管理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="5SLVEUyV-n0fE7Wr2xR1-9">
-          <mxGeometry x="40" y="29" width="138" height="44" as="geometry" />
+          <mxGeometry x="39.036144578313255" y="29" width="134.67469879518072" height="44" as="geometry" />
         </mxCell>
         <mxCell id="5SLVEUyV-n0fE7Wr2xR1-11" value="图像融合处理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="5SLVEUyV-n0fE7Wr2xR1-9">
-          <mxGeometry x="241" y="29" width="138" height="44" as="geometry" />
+          <mxGeometry x="235.19277108433735" y="29" width="134.67469879518072" height="44" as="geometry" />
         </mxCell>
         <mxCell id="5SLVEUyV-n0fE7Wr2xR1-12" value="双眸 Agent 服务" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="5SLVEUyV-n0fE7Wr2xR1-9">
-          <mxGeometry x="442" y="29" width="162" height="44" as="geometry" />
+          <mxGeometry x="431.34939759036143" y="29" width="158.0963855421687" height="44" as="geometry" />
         </mxCell>
         <mxCell id="5SLVEUyV-n0fE7Wr2xR1-13" value="三维数据服务" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="5SLVEUyV-n0fE7Wr2xR1-9">
-          <mxGeometry x="667" y="29" width="139" height="44" as="geometry" />
+          <mxGeometry x="650.9277108433735" y="29" width="135.65060240963857" height="44" as="geometry" />
         </mxCell>
         <mxCell id="5SLVEUyV-n0fE7Wr2xR1-14" value="" style="curved=1;startArrow=none;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" edge="1" visible="0" parent="5SLVEUyV-n0fE7Wr2xR1-9" source="5SLVEUyV-n0fE7Wr2xR1-10" target="5SLVEUyV-n0fE7Wr2xR1-11">
           <mxGeometry relative="1" as="geometry">
