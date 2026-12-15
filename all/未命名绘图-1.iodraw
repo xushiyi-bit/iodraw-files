@@ -160,6 +160,9 @@
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-6" value="公共支撑子系统" style="whiteSpace=wrap;strokeWidth=2;" parent="1" vertex="1">
           <mxGeometry x="679.9321394910461" y="416.93548387096774" width="128.0678605089538" height="45.83870967741935" as="geometry" />
         </mxCell>
+        <mxCell id="-QEP6uL5WRy8EHpzKYl0-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="ZF0zs-BoJOvLOMtbcU0S-7" target="ZF0zs-BoJOvLOMtbcU0S-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-7" value="社区档案管理" style="whiteSpace=wrap;strokeWidth=2;" parent="1" vertex="1">
           <mxGeometry x="23.95664467483506" y="517.9677419354839" width="116.89915174363809" height="45.83870967741935" as="geometry" />
         </mxCell>
