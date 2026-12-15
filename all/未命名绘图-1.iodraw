@@ -722,7 +722,7 @@
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-125" value="n" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="mMygBMRdt1YH2d8A0YZL-102">
           <mxGeometry x="0.4182" y="1" relative="1" as="geometry">
-            <mxPoint as="offset" />
+            <mxPoint x="5" y="-2" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-11" value="包含" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
