@@ -345,7 +345,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="JTnq64i1YSAt7973o42p" name="第 3 页">
-    <mxGraphModel dx="533" dy="404" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="711" dy="539" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -380,7 +380,7 @@
           <mxGeometry x="697" y="390" width="156" height="49" as="geometry" />
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-11" value="知识库检索" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1028" y="384" width="140" height="49" as="geometry" />
+          <mxGeometry x="860" y="390" width="140" height="49" as="geometry" />
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-12" value="融合任务管理" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1472" y="384" width="156" height="49" as="geometry" />
@@ -457,7 +457,7 @@
         <mxCell id="hquFpyUdUvqAEhcEcbR4-29" value="工具调用" style="startArrow=none;endArrow=block;exitX=0.27;exitY=0.99;entryX=0.5;entryY=0;rounded=1;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-6" target="hquFpyUdUvqAEhcEcbR4-10">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="hquFpyUdUvqAEhcEcbR4-30" value="知识查询" style="startArrow=none;endArrow=block;exitX=0.73;exitY=0.99;entryX=0.5;entryY=0;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-6" target="hquFpyUdUvqAEhcEcbR4-11">
+        <mxCell id="hquFpyUdUvqAEhcEcbR4-30" value="知识查询" style="startArrow=none;endArrow=block;exitX=0.874;exitY=1.016;entryX=0.5;entryY=0;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-6" target="hquFpyUdUvqAEhcEcbR4-11">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-31" value="模型请求" style="startArrow=none;endArrow=block;exitX=1;exitY=0.83;entryX=0.5;entryY=0;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-6" target="hquFpyUdUvqAEhcEcbR4-14">
