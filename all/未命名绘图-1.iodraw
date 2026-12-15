@@ -750,7 +750,7 @@
           <mxGeometry x="151" y="515" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-28" value="关系类型" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="151" y="716" width="87" height="34" as="geometry" />
+          <mxGeometry x="135" y="630" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-29" value="开始时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="371" y="515" width="87" height="34" as="geometry" />
