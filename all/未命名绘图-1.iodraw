@@ -478,7 +478,12 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-36" value="任务记录" style="startArrow=none;endArrow=block;exitX=0;exitY=0.75;entryX=1;entryY=0.31;rounded=1;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;curved=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-12" target="hquFpyUdUvqAEhcEcbR4-13">
-          <mxGeometry relative="1" as="geometry" />
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1120" y="454" />
+              <mxPoint x="1120" y="540" />
+            </Array>
+          </mxGeometry>
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-37" value="图像读写" style="startArrow=none;endArrow=block;exitX=0.73;exitY=0.99;entryX=0.5;entryY=0;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-12" target="hquFpyUdUvqAEhcEcbR4-17">
           <mxGeometry relative="1" as="geometry" />
