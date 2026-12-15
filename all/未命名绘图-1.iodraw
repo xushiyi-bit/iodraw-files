@@ -767,15 +767,6 @@
         <mxCell id="mMygBMRdt1YH2d8A0YZL-30" value="结束时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="369" y="716" width="87" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="mMygBMRdt1YH2d8A0YZL-31" value="房屋编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="730" y="573" width="87" height="34" as="geometry" />
-        </mxCell>
-        <mxCell id="mMygBMRdt1YH2d8A0YZL-32" value="单元号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="730" y="627.5" width="71" height="34" as="geometry" />
-        </mxCell>
-        <mxCell id="mMygBMRdt1YH2d8A0YZL-33" value="房号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="730" y="682" width="55" height="34" as="geometry" />
-        </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-78" value="" style="group" vertex="1" connectable="0" parent="1">
           <mxGeometry x="576" y="50" width="235" height="154" as="geometry" />
         </mxCell>
@@ -853,6 +844,18 @@
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-96" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="mMygBMRdt1YH2d8A0YZL-2" target="mMygBMRdt1YH2d8A0YZL-10">
           <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mMygBMRdt1YH2d8A0YZL-109" value="" style="group" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="730" y="573" width="87" height="143" as="geometry" />
+        </mxCell>
+        <mxCell id="mMygBMRdt1YH2d8A0YZL-31" value="房屋编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="mMygBMRdt1YH2d8A0YZL-109">
+          <mxGeometry width="87" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="mMygBMRdt1YH2d8A0YZL-32" value="单元号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="mMygBMRdt1YH2d8A0YZL-109">
+          <mxGeometry y="54.5" width="71" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="mMygBMRdt1YH2d8A0YZL-33" value="房号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="mMygBMRdt1YH2d8A0YZL-109">
+          <mxGeometry y="109" width="55" height="34" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
