@@ -457,56 +457,31 @@
         <mxCell id="hquFpyUdUvqAEhcEcbR4-29" value="工具调用" style="startArrow=none;endArrow=block;exitX=0.27;exitY=0.99;entryX=0.5;entryY=0;rounded=1;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-6" target="hquFpyUdUvqAEhcEcbR4-10">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="hquFpyUdUvqAEhcEcbR4-30" value="知识查询" style="curved=1;startArrow=none;endArrow=block;exitX=0.73;exitY=0.99;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-6" target="hquFpyUdUvqAEhcEcbR4-11">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1098" y="348" />
-            </Array>
-          </mxGeometry>
+        <mxCell id="hquFpyUdUvqAEhcEcbR4-30" value="知识查询" style="startArrow=none;endArrow=block;exitX=0.73;exitY=0.99;entryX=0.5;entryY=0;rounded=0;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-6" target="hquFpyUdUvqAEhcEcbR4-11">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="hquFpyUdUvqAEhcEcbR4-31" value="模型请求" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.83;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-6" target="hquFpyUdUvqAEhcEcbR4-14">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1320" y="348" />
-            </Array>
-          </mxGeometry>
+        <mxCell id="hquFpyUdUvqAEhcEcbR4-31" value="模型请求" style="startArrow=none;endArrow=block;exitX=1;exitY=0.83;entryX=0.5;entryY=0;rounded=0;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-6" target="hquFpyUdUvqAEhcEcbR4-14">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-32" value="业务信息查询" style="startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0.58;entryY=0.01;rounded=1;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-10" target="hquFpyUdUvqAEhcEcbR4-13">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="hquFpyUdUvqAEhcEcbR4-33" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=1;entryY=0.03;rounded=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-11" target="hquFpyUdUvqAEhcEcbR4-13">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1098" y="469" />
-            </Array>
-          </mxGeometry>
+        <mxCell id="hquFpyUdUvqAEhcEcbR4-33" value="" style="startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=1;entryY=0.03;rounded=0;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-11" target="hquFpyUdUvqAEhcEcbR4-13">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="hquFpyUdUvqAEhcEcbR4-34" value="任务调度" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-7" target="hquFpyUdUvqAEhcEcbR4-12">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points" />
-          </mxGeometry>
+        <mxCell id="hquFpyUdUvqAEhcEcbR4-34" value="任务调度" style="startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0.5;entryY=0;rounded=0;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-7" target="hquFpyUdUvqAEhcEcbR4-12">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="hquFpyUdUvqAEhcEcbR4-35" value="融合推理" style="curved=1;startArrow=none;endArrow=block;exitX=0.25;exitY=1;entryX=0.34;entryY=0.01;rounded=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-12" target="hquFpyUdUvqAEhcEcbR4-15">
+        <mxCell id="hquFpyUdUvqAEhcEcbR4-35" value="融合推理" style="startArrow=none;endArrow=block;exitX=0.25;exitY=1;entryX=0.34;entryY=0.01;rounded=0;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-12" target="hquFpyUdUvqAEhcEcbR4-15">
           <mxGeometry x="-0.2467" y="17" relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1337" y="469" />
-            </Array>
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="hquFpyUdUvqAEhcEcbR4-36" value="任务记录" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.75;entryX=1;entryY=0.31;rounded=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-12" target="hquFpyUdUvqAEhcEcbR4-13">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1440" y="469" />
-            </Array>
-          </mxGeometry>
+        <mxCell id="hquFpyUdUvqAEhcEcbR4-36" value="任务记录" style="startArrow=none;endArrow=block;exitX=0;exitY=0.75;entryX=1;entryY=0.31;rounded=0;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-12" target="hquFpyUdUvqAEhcEcbR4-13">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="hquFpyUdUvqAEhcEcbR4-37" value="图像读写" style="curved=1;startArrow=none;endArrow=block;exitX=0.73;exitY=0.99;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-12" target="hquFpyUdUvqAEhcEcbR4-17">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1639" y="469" />
-            </Array>
-          </mxGeometry>
+        <mxCell id="hquFpyUdUvqAEhcEcbR4-37" value="图像读写" style="startArrow=none;endArrow=block;exitX=0.73;exitY=0.99;entryX=0.5;entryY=0;rounded=0;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-12" target="hquFpyUdUvqAEhcEcbR4-17">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-38" value="" style="startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0;entryY=0.75;rounded=1;edgeStyle=orthogonalEdgeStyle;entryDx=0;entryDy=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-8" target="hquFpyUdUvqAEhcEcbR4-13">
           <mxGeometry relative="1" as="geometry" />
