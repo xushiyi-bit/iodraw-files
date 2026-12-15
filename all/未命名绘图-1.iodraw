@@ -597,7 +597,7 @@
           <mxGeometry x="376" y="460" width="137" height="41" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-12" value="SeAFusion 模型" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="480" y="630" width="156" height="41" as="geometry" />
+          <mxGeometry x="490" y="620" width="156" height="41" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-13" value="数据访问模块" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="249" y="620" width="137" height="41" as="geometry" />
@@ -639,7 +639,7 @@
         <mxCell id="CC-kfMppnXdooXJ0Kllj-25" value="任务调度" style="startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0.5;entryY=-0.01;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;" edge="1" parent="1" source="CC-kfMppnXdooXJ0Kllj-6" target="CC-kfMppnXdooXJ0Kllj-9">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="CC-kfMppnXdooXJ0Kllj-26" value="融合推理" style="startArrow=none;endArrow=block;exitX=0.1;exitY=0.98;entryX=0.47;entryY=0.01;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;" edge="1" parent="1" source="CC-kfMppnXdooXJ0Kllj-9" target="CC-kfMppnXdooXJ0Kllj-12">
+        <mxCell id="CC-kfMppnXdooXJ0Kllj-26" value="融合推理" style="startArrow=none;endArrow=block;exitX=0.25;exitY=1;entryX=0.47;entryY=0.01;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="CC-kfMppnXdooXJ0Kllj-9" target="CC-kfMppnXdooXJ0Kllj-12">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-27" value="" style="startArrow=none;endArrow=block;exitX=0.5;exitY=0.98;entryX=0;entryY=0.01;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;" edge="1" parent="1" source="CC-kfMppnXdooXJ0Kllj-10" target="CC-kfMppnXdooXJ0Kllj-13">
@@ -649,7 +649,12 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-29" value="任务记录" style="startArrow=none;endArrow=block;exitX=0;exitY=0.75;entryX=0.75;entryY=0;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;entryDx=0;entryDy=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="CC-kfMppnXdooXJ0Kllj-9" target="CC-kfMppnXdooXJ0Kllj-13">
-          <mxGeometry relative="1" as="geometry" />
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="530" y="580" />
+              <mxPoint x="352" y="580" />
+            </Array>
+          </mxGeometry>
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-30" value="数据读写" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="CC-kfMppnXdooXJ0Kllj-13" target="CC-kfMppnXdooXJ0Kllj-14">
           <mxGeometry relative="1" as="geometry">
