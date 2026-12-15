@@ -443,7 +443,7 @@
           <mxGeometry x="438" y="720" width="137" height="41" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-12" value="SeAFusion 模型" style="whiteSpace=wrap;strokeWidth=2;" parent="1" vertex="1">
-          <mxGeometry x="500" y="960" width="156" height="41" as="geometry" />
+          <mxGeometry x="470" y="980" width="156" height="41" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-13" value="数据访问模块" style="whiteSpace=wrap;strokeWidth=2;" parent="1" vertex="1">
           <mxGeometry x="289.5" y="892" width="137" height="41" as="geometry" />
@@ -452,7 +452,7 @@
           <mxGeometry x="299.5" y="980" width="117" height="68" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-15" value="本地文件存储" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=10;strokeWidth=2;whiteSpace=wrap;" parent="1" vertex="1">
-          <mxGeometry x="672" y="880" width="106" height="65" as="geometry" />
+          <mxGeometry x="650" y="915" width="106" height="65" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-16" value="业务请求" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0.5;entryY=0.01;rounded=0;" parent="1" source="CC-kfMppnXdooXJ0Kllj-1" target="CC-kfMppnXdooXJ0Kllj-2" edge="1">
           <mxGeometry relative="1" as="geometry">
