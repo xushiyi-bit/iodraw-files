@@ -1,4 +1,4 @@
-<mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" version="24.7.17" pages="3">
+<mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" version="24.7.17" pages="4">
   <diagram id="uevltY6Xu4-ox0wMTqCO" name="3-1">
     <mxGraphModel dx="1371" dy="1040" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
@@ -506,6 +506,176 @@
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-31" value="图像存取" style="startArrow=none;endArrow=block;exitX=0.65;exitY=0.98;entryX=0.5;entryY=0;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;" edge="1" parent="CC-kfMppnXdooXJ0Kllj-33" source="CC-kfMppnXdooXJ0Kllj-9" target="CC-kfMppnXdooXJ0Kllj-15">
           <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="5wiGXHgvOyBg25oQVGr0" name="第 4 页">
+    <mxGraphModel dx="960" dy="728" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="PnrIqxR36WMZKFexsLV2-1" value="开始" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="232" y="20" width="48" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-2" value="输入用户名与密码" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="181" y="78" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-3" value="身份验证通过？" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="20" y="136" width="145" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-4" value="提示登录失败" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="27" y="333" width="131" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-5" value="建立用户会话" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="186" y="333" width="130" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-6" value="发起业务请求" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="186" y="401" width="130" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-7" value="会话是否有效？" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="178" y="469" width="146" height="146" as="geometry" />
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-8" value="提示重新登录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="180" y="735" width="130" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-9" value="是否具有操作权限？" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="338" y="667" width="176" height="176" as="geometry" />
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-10" value="是否符合数据访问范围？" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="393" y="894" width="206" height="206" as="geometry" />
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-11" value="拒绝访问并返回提示" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="248" y="1152" width="175" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-12" value="执行业务操作" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="451" y="1152" width="130" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-13" value="按需记录操作日志" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="436" y="1220" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-14" value="返回业务处理结果" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="441" y="1288" width="151" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-15" value="结束" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="402" y="1346" width="48" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-16" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-1" target="PnrIqxR36WMZKFexsLV2-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-17" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.94;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-2" target="PnrIqxR36WMZKFexsLV2-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="93" y="122" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-18" value="否" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-3" target="PnrIqxR36WMZKFexsLV2-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-19" value="" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.27;entryX=1;entryY=0.94;rounded=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-4" target="PnrIqxR36WMZKFexsLV2-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="421" y="307" />
+              <mxPoint x="421" y="122" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-20" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.81;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-3" target="PnrIqxR36WMZKFexsLV2-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="251" y="307" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-21" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-5" target="PnrIqxR36WMZKFexsLV2-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-22" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-6" target="PnrIqxR36WMZKFexsLV2-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-23" value="否" style="curved=1;startArrow=none;endArrow=block;exitX=0.18;exitY=1;entryX=0.42;entryY=-0.01;rounded=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-7" target="PnrIqxR36WMZKFexsLV2-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="187" y="641" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-24" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.76;exitY=-0.01;entryX=1;entryY=0.89;rounded=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-8" target="PnrIqxR36WMZKFexsLV2-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="441" y="641" />
+              <mxPoint x="441" y="122" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-25" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.92;entryX=0.24;entryY=0;rounded=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-7" target="PnrIqxR36WMZKFexsLV2-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="368" y="641" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-26" value="否" style="curved=1;startArrow=none;endArrow=block;exitX=0.04;exitY=1;entryX=0.46;entryY=0;rounded=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-9" target="PnrIqxR36WMZKFexsLV2-11">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="321" y="868" />
+              <mxPoint x="321" y="1126" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-27" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=0.81;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-9" target="PnrIqxR36WMZKFexsLV2-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="496" y="868" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-28" value="否" style="curved=1;startArrow=none;endArrow=block;exitX=0.15;exitY=1;entryX=0.67;entryY=0;rounded=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-10" target="PnrIqxR36WMZKFexsLV2-11">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="406" y="1126" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-29" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=0.58;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-10" target="PnrIqxR36WMZKFexsLV2-12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="516" y="1126" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-30" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-12" target="PnrIqxR36WMZKFexsLV2-13">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-31" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-13" target="PnrIqxR36WMZKFexsLV2-14">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-32" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.99;entryY=0.24;rounded=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-14" target="PnrIqxR36WMZKFexsLV2-15">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="516" y="1332" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PnrIqxR36WMZKFexsLV2-33" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0;entryY=0.24;rounded=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-11" target="PnrIqxR36WMZKFexsLV2-15">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="335" y="1332" />
+            </Array>
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
