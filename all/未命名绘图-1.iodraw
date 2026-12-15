@@ -454,7 +454,7 @@
         <mxCell id="hquFpyUdUvqAEhcEcbR4-28" value="业务数据读写" style="startArrow=none;endArrow=block;exitX=0.59;exitY=0.99;entryX=0.22;entryY=0.01;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-5" target="hquFpyUdUvqAEhcEcbR4-13">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="hquFpyUdUvqAEhcEcbR4-29" value="工具调用" style="curved=1;startArrow=none;endArrow=block;exitX=0.27;exitY=0.99;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-6" target="hquFpyUdUvqAEhcEcbR4-10">
+        <mxCell id="hquFpyUdUvqAEhcEcbR4-29" value="工具调用" style="curved=0;startArrow=none;endArrow=block;exitX=0.27;exitY=0.99;entryX=0.5;entryY=0;rounded=1;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-6" target="hquFpyUdUvqAEhcEcbR4-10">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="900" y="348" />
@@ -475,7 +475,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="hquFpyUdUvqAEhcEcbR4-32" value="业务信息查询" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0.58;entryY=0.01;rounded=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-10" target="hquFpyUdUvqAEhcEcbR4-13">
+        <mxCell id="hquFpyUdUvqAEhcEcbR4-32" value="业务信息查询" style="curved=0;startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0.58;entryY=0.01;rounded=1;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-10" target="hquFpyUdUvqAEhcEcbR4-13">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="900" y="469" />
