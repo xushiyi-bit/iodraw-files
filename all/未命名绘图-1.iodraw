@@ -643,7 +643,12 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-27" value="" style="startArrow=none;endArrow=block;exitX=0.5;exitY=0.98;entryX=0;entryY=0.01;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;" edge="1" parent="1" source="CC-kfMppnXdooXJ0Kllj-10" target="CC-kfMppnXdooXJ0Kllj-13">
-          <mxGeometry relative="1" as="geometry" />
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="78" y="590" />
+              <mxPoint x="228" y="590" />
+            </Array>
+          </mxGeometry>
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-28" value="" style="startArrow=none;endArrow=block;exitX=0.5;exitY=0.98;entryX=0.5;entryY=0.01;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;" edge="1" parent="1" source="CC-kfMppnXdooXJ0Kllj-8" target="CC-kfMppnXdooXJ0Kllj-13">
           <mxGeometry relative="1" as="geometry" />
@@ -651,8 +656,8 @@
         <mxCell id="CC-kfMppnXdooXJ0Kllj-29" value="任务记录" style="startArrow=none;endArrow=block;exitX=0;exitY=0.75;entryX=0.75;entryY=0;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;entryDx=0;entryDy=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="CC-kfMppnXdooXJ0Kllj-9" target="CC-kfMppnXdooXJ0Kllj-13">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="530" y="580" />
-              <mxPoint x="330" y="580" />
+              <mxPoint x="530" y="590" />
+              <mxPoint x="330" y="590" />
             </Array>
           </mxGeometry>
         </mxCell>
