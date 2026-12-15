@@ -720,7 +720,7 @@
           <mxGeometry x="730" y="265" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-25" value="楼栋编码" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="710" y="317.25" width="87" height="34" as="geometry" />
+          <mxGeometry x="730" y="326" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-26" value="启用状态" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1139" y="518" width="87" height="34" as="geometry" />
