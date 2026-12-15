@@ -389,7 +389,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="t5WLRNIRa-TuXzrwjPSQ" name="3-3">
-    <mxGraphModel dx="1491" dy="499" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1960" dy="852" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -403,6 +403,9 @@
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="357" y="610" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="Bff0XuhIVF-jUsXcEDrq-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="CC-kfMppnXdooXJ0Kllj-3" target="CC-kfMppnXdooXJ0Kllj-7">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-3" value="身份认证与权限校验" style="whiteSpace=wrap;strokeWidth=2;" parent="1" vertex="1">
           <mxGeometry x="218" y="480" width="185" height="41" as="geometry" />
@@ -464,7 +467,12 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-21" value="三维数据查询" style="startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.25;entryY=1;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;entryDx=0;entryDy=0;" parent="1" source="CC-kfMppnXdooXJ0Kllj-4" target="CC-kfMppnXdooXJ0Kllj-7" edge="1">
-          <mxGeometry relative="1" as="geometry" />
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-2" y="650" />
+              <mxPoint x="130" y="650" />
+            </Array>
+          </mxGeometry>
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-22" value="业务调用" style="startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0.5;entryY=-0.01;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;" parent="1" source="CC-kfMppnXdooXJ0Kllj-7" target="CC-kfMppnXdooXJ0Kllj-10" edge="1">
           <mxGeometry relative="1" as="geometry" />
