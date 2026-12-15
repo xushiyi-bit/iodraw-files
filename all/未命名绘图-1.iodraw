@@ -389,7 +389,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="t5WLRNIRa-TuXzrwjPSQ" name="3-3">
-    <mxGraphModel dx="2111" dy="965" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1515" dy="517" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -417,7 +417,7 @@
           <mxGeometry x="278" y="585" width="160" height="41" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-6" value="图像融合模块" style="whiteSpace=wrap;strokeWidth=2;" parent="1" vertex="1">
-          <mxGeometry x="580" y="585" width="136" height="41" as="geometry" />
+          <mxGeometry x="560" y="585" width="136" height="41" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-7" value="社区业务模块" style="whiteSpace=wrap;strokeWidth=2;" parent="1" vertex="1">
           <mxGeometry x="96" y="585" width="136" height="41" as="geometry" />
@@ -426,7 +426,12 @@
           <mxGeometry x="266" y="780" width="184" height="41" as="geometry" />
         </mxCell>
         <mxCell id="Bff0XuhIVF-jUsXcEDrq-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;curved=0;" edge="1" parent="1" source="CC-kfMppnXdooXJ0Kllj-9" target="CC-kfMppnXdooXJ0Kllj-13">
-          <mxGeometry relative="1" as="geometry" />
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="594" y="850" />
+              <mxPoint x="392" y="850" />
+            </Array>
+          </mxGeometry>
         </mxCell>
         <mxCell id="Bff0XuhIVF-jUsXcEDrq-3" value="任务记录" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="Bff0XuhIVF-jUsXcEDrq-2">
           <mxGeometry x="0.0209" y="2" relative="1" as="geometry">
@@ -434,7 +439,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-9" value="融合任务管理" style="whiteSpace=wrap;strokeWidth=2;" parent="1" vertex="1">
-          <mxGeometry x="580" y="780" width="136" height="41" as="geometry" />
+          <mxGeometry x="560" y="780" width="136" height="41" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-10" value="社区档案与停车管理" style="whiteSpace=wrap;strokeWidth=2;" parent="1" vertex="1">
           <mxGeometry x="72" y="729" width="184" height="41" as="geometry" />
