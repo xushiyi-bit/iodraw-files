@@ -145,9 +145,10 @@
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-1" value="夜巡智融——智慧社区安防与双模态图像融合系统" style="whiteSpace=wrap;strokeWidth=2;" parent="1" vertex="1">
           <mxGeometry x="316.57681432610747" y="300" width="193.5909519321395" height="61.74193548387096" as="geometry" />
         </mxCell>
-        <mxCell id="seNldYr6I-RcRQOExlZg-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="ZF0zs-BoJOvLOMtbcU0S-2">
+        <mxCell id="seNldYr6I-RcRQOExlZg-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="10" y="890" as="targetPoint" />
+            <mxPoint x="-34.48335532516484" y="947.8206451612903" as="targetPoint" />
+            <mxPoint x="23.960000000000093" y="408.5141935483871" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="ZF0zs-BoJOvLOMtbcU0S-2" value="社区业务子系统" style="whiteSpace=wrap;strokeWidth=2;" parent="1" vertex="1">
