@@ -389,7 +389,7 @@
           <mxGeometry x="600" y="525" width="156" height="49" as="geometry" />
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-14" value="通义千问大模型服务" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1218" y="384" width="204" height="49" as="geometry" />
+          <mxGeometry x="1020" y="350" width="204" height="49" as="geometry" />
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-15" value="SeAFusion 融合模型" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1333" y="515" width="200" height="49" as="geometry" />
