@@ -394,7 +394,7 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="CC-kfMppnXdooXJ0Kllj-33" value="" style="group" parent="1" vertex="1" connectable="0">
-          <mxGeometry x="48" y="280" width="730" height="768" as="geometry" />
+          <mxGeometry x="48" y="240" width="730" height="768" as="geometry" />
         </mxCell>
         <mxCell id="CC-kfMppnXdooXJ0Kllj-1" value="前端交互界面" style="whiteSpace=wrap;strokeWidth=2;" parent="CC-kfMppnXdooXJ0Kllj-33" vertex="1">
           <mxGeometry x="194" width="136" height="41" as="geometry" />
