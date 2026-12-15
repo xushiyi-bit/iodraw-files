@@ -398,7 +398,7 @@
           <mxGeometry x="620" y="640" width="114" height="69" as="geometry" />
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-17" value="本地文件存储" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=10;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="1583" y="505" width="111" height="69" as="geometry" />
+          <mxGeometry x="1310" y="540" width="111" height="69" as="geometry" />
         </mxCell>
         <mxCell id="hquFpyUdUvqAEhcEcbR4-18" value="业务请求" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0.5;entryY=0.01;rounded=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-1" target="hquFpyUdUvqAEhcEcbR4-2">
           <mxGeometry relative="1" as="geometry">
@@ -472,7 +472,7 @@
         <mxCell id="hquFpyUdUvqAEhcEcbR4-34" value="任务调度" style="startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0.5;entryY=0;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-7" target="hquFpyUdUvqAEhcEcbR4-12">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="hquFpyUdUvqAEhcEcbR4-35" value="融合推理" style="startArrow=none;endArrow=block;exitX=0.25;exitY=1;entryX=0.34;entryY=0.01;rounded=1;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;curved=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-12" target="hquFpyUdUvqAEhcEcbR4-15">
+        <mxCell id="hquFpyUdUvqAEhcEcbR4-35" value="融合推理" style="startArrow=none;endArrow=block;exitX=0.25;exitY=1;entryX=0.75;entryY=0;rounded=1;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;curved=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="hquFpyUdUvqAEhcEcbR4-12" target="hquFpyUdUvqAEhcEcbR4-15">
           <mxGeometry x="-0.2467" y="17" relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
