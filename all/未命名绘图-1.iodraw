@@ -528,7 +528,7 @@
           <mxGeometry x="91" y="655" width="123" height="36" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-38" value="建立会话并发起业务请求" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="77" y="313" width="197" height="36" as="geometry" />
+          <mxGeometry x="91" y="250" width="197" height="36" as="geometry" />
         </mxCell>
         <mxCell id="PnrIqxR36WMZKFexsLV2-39" value="会话是否有效？" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="104" y="397" width="142" height="63" as="geometry" />
@@ -579,6 +579,7 @@
         <mxCell id="PnrIqxR36WMZKFexsLV2-49" value="是" style="curved=1;startArrow=none;endArrow=block;exitX=0.95;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="PnrIqxR36WMZKFexsLV2-36" target="PnrIqxR36WMZKFexsLV2-38">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
+              <mxPoint x="190" y="190" />
               <mxPoint x="175" y="289" />
             </Array>
           </mxGeometry>
