@@ -643,7 +643,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="JjjDYDaQvqvDs8a8r3jw" name="第 5 页">
-    <mxGraphModel dx="927" dy="852" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="525" dy="483" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -666,7 +666,7 @@
           <mxGeometry x="811" y="1283" width="92" height="49" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-7" value="操作员授权" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="451" y="88.5" width="88" height="75" as="geometry" />
+          <mxGeometry x="440" y="89.5" width="88" height="75" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-9" value="档案关联" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="227" y="548" width="88" height="75" as="geometry" />
@@ -888,7 +888,7 @@
           <mxGeometry x="148" y="120" width="55" height="34" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-79" value="" style="group" vertex="1" connectable="0" parent="1">
-          <mxGeometry x="136" y="50" width="255" height="249" as="geometry" />
+          <mxGeometry x="130" y="50" width="255" height="249" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-1" value="用户账号" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="mMygBMRdt1YH2d8A0YZL-79">
           <mxGeometry x="131" y="51.5" width="124" height="49" as="geometry" />
