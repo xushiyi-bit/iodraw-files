@@ -840,7 +840,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-86" value="" style="group" vertex="1" connectable="0" parent="1">
-          <mxGeometry x="135" y="317.25" width="87" height="134.5" as="geometry" />
+          <mxGeometry x="135" y="287.25" width="87" height="134.5" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-21" value="人员编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="mMygBMRdt1YH2d8A0YZL-86">
           <mxGeometry width="87" height="34" as="geometry" />
