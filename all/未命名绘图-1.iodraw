@@ -689,6 +689,9 @@
         <mxCell id="mMygBMRdt1YH2d8A0YZL-14" value="账号编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fontStyle=4" vertex="1" parent="1">
           <mxGeometry x="141" y="50" width="87" height="34" as="geometry" />
         </mxCell>
+        <mxCell id="mMygBMRdt1YH2d8A0YZL-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="mMygBMRdt1YH2d8A0YZL-15" target="mMygBMRdt1YH2d8A0YZL-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-15" value="用户名" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="152" y="110" width="71" height="34" as="geometry" />
         </mxCell>
