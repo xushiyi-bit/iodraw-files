@@ -979,6 +979,9 @@
         <mxCell id="Yzz-Q93Cw2rehVJwU7f0-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="qfr9t5Q07HK14C82g8oh-6" target="qfr9t5Q07HK14C82g8oh-34">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="Yzz-Q93Cw2rehVJwU7f0-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="qfr9t5Q07HK14C82g8oh-6" target="qfr9t5Q07HK14C82g8oh-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-6" value="人员出入记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="722" y="765" width="156" height="49" as="geometry" />
         </mxCell>
@@ -1002,6 +1005,9 @@
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-13" value="登记" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="290" y="555" width="81" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="Yzz-Q93Cw2rehVJwU7f0-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="qfr9t5Q07HK14C82g8oh-14" target="qfr9t5Q07HK14C82g8oh-5">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-14" value="发生于" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="772.5" y="894" width="55" height="50" as="geometry" />
