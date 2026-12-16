@@ -989,7 +989,7 @@
           <mxGeometry x="722" y="765" width="156" height="49" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-7" value="访客在场记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="875" y="368" width="156" height="49" as="geometry" />
+          <mxGeometry x="804" y="502" width="156" height="49" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-8" value="作为访客" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="450" y="300" width="80" height="60" as="geometry" />
