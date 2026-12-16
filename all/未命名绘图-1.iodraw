@@ -1094,10 +1094,10 @@
           <mxGeometry x="979" y="426" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-38" value="入场时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="662" y="492" width="87" height="34" as="geometry" />
+          <mxGeometry x="659" y="492" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-39" value="离场时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="665" y="566" width="87" height="34" as="geometry" />
+          <mxGeometry x="659" y="566" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-45" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0.18;entryY=-0.01;rounded=0;" edge="1" parent="1" source="qfr9t5Q07HK14C82g8oh-24" target="qfr9t5Q07HK14C82g8oh-3">
           <mxGeometry relative="1" as="geometry">
