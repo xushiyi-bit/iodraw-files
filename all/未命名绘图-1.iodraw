@@ -1076,7 +1076,7 @@
           <mxGeometry x="887" y="977.5" width="103" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-33" value="记录编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="590" y="790" width="87" height="34" as="geometry" />
+          <mxGeometry x="585" y="820" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-34" value="通行方向" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="672" y="850.5" width="87" height="34" as="geometry" />
