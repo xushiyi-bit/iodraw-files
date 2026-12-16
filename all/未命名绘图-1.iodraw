@@ -1145,16 +1145,16 @@
           <mxGeometry x="510" y="706.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-37" value="预约编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="500" y="382" width="87" height="34" as="geometry" />
+          <mxGeometry x="488" y="382" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-38" value="入场时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="242" y="433.5" width="87" height="34" as="geometry" />
+          <mxGeometry x="250" y="410" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="IGG4tN0WZkLI6cNCAFfL-26" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="qfr9t5Q07HK14C82g8oh-39" target="qfr9t5Q07HK14C82g8oh-7">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-39" value="离场时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="244" y="484" width="87" height="34" as="geometry" />
+          <mxGeometry x="250" y="499" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-45" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0.18;entryY=-0.01;rounded=0;" edge="1" parent="1" source="qfr9t5Q07HK14C82g8oh-24" target="qfr9t5Q07HK14C82g8oh-3">
           <mxGeometry relative="1" as="geometry">
