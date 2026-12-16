@@ -965,7 +965,7 @@
           <mxGeometry x="836" y="426" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-5" value="出入口" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="746" y="980" width="108" height="49" as="geometry" />
+          <mxGeometry x="746" y="970" width="108" height="49" as="geometry" />
         </mxCell>
         <mxCell id="Yzz-Q93Cw2rehVJwU7f0-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="qfr9t5Q07HK14C82g8oh-6" target="qfr9t5Q07HK14C82g8oh-14">
           <mxGeometry relative="1" as="geometry" />
@@ -1058,7 +1058,7 @@
           <mxGeometry x="1218" y="579" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-30" value="出入口编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="628" y="1080" width="103" height="34" as="geometry" />
+          <mxGeometry x="609" y="977.5" width="103" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-31" value="出入口名称" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="781" y="1080" width="103" height="34" as="geometry" />
