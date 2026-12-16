@@ -943,8 +943,11 @@
         <mxCell id="qfr9t5Q07HK14C82g8oh-1" value="人员" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="368" y="551" width="92" height="49" as="geometry" />
         </mxCell>
+        <mxCell id="IGG4tN0WZkLI6cNCAFfL-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="qfr9t5Q07HK14C82g8oh-2" target="qfr9t5Q07HK14C82g8oh-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-2" value="用户账号" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1094" y="560" width="124" height="49" as="geometry" />
+          <mxGeometry x="1021" y="560" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-3" value="房屋" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1037" y="-196" width="92" height="49" as="geometry" />
@@ -1091,7 +1094,7 @@
           <mxGeometry x="940" y="816.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-37" value="预约编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="979" y="426" width="87" height="34" as="geometry" />
+          <mxGeometry x="1010" y="458" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-38" value="入场时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="659" y="492" width="87" height="34" as="geometry" />
