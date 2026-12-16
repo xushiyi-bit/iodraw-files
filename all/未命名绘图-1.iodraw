@@ -1088,7 +1088,7 @@
           <mxGeometry x="979" y="426" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-38" value="入场时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="700" y="450" width="87" height="34" as="geometry" />
+          <mxGeometry x="662" y="468" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-39" value="离场时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="665" y="566" width="87" height="34" as="geometry" />
