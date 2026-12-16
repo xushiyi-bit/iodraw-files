@@ -959,7 +959,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-2" value="用户账号" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="591" y="491.5" width="124" height="49" as="geometry" />
+          <mxGeometry x="578" y="495" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="IGG4tN0WZkLI6cNCAFfL-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="qfr9t5Q07HK14C82g8oh-3" target="qfr9t5Q07HK14C82g8oh-11">
           <mxGeometry relative="1" as="geometry" />
@@ -1053,7 +1053,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-10" value="创建" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="589" y="230" width="80" height="60" as="geometry" />
+          <mxGeometry x="570" y="240" width="80" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-11" value="到访" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="420" y="160" width="80" height="60" as="geometry" />
