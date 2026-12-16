@@ -1048,8 +1048,7 @@
         <mxCell id="IGG4tN0WZkLI6cNCAFfL-28" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;curved=0;" edge="1" parent="1" source="qfr9t5Q07HK14C82g8oh-10" target="qfr9t5Q07HK14C82g8oh-2">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="684" y="270" />
-              <mxPoint x="684" y="495" />
+              <mxPoint x="671" y="270" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -1114,10 +1113,10 @@
           <mxGeometry x="8" y="530" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-22" value="账号编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="740" y="484" width="87" height="34" as="geometry" />
+          <mxGeometry x="690" y="442.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-23" value="用户名" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="740" y="539" width="71" height="34" as="geometry" />
+          <mxGeometry x="690" y="570" width="71" height="34" as="geometry" />
         </mxCell>
         <mxCell id="IGG4tN0WZkLI6cNCAFfL-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" edge="1" parent="1" source="qfr9t5Q07HK14C82g8oh-24" target="qfr9t5Q07HK14C82g8oh-3">
           <mxGeometry relative="1" as="geometry" />
