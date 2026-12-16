@@ -1116,7 +1116,7 @@
           <mxGeometry x="1116" y="-280" width="55" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-26" value="预约编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="88" y="170" width="87" height="34" as="geometry" />
+          <mxGeometry x="75" y="190" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-27" value="计划到访时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="350" y="170" width="119" height="34" as="geometry" />
