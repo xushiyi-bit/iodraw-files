@@ -998,7 +998,7 @@
           <mxGeometry x="1043" y="-51" width="80" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-12" value="通行" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="115" y="120" width="85" height="81" as="geometry" />
+          <mxGeometry x="115" y="120" width="85" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-13" value="登记" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="1048" y="735.5" width="60" height="60" as="geometry" />
