@@ -968,7 +968,7 @@
           <mxGeometry x="1411" y="426" width="108" height="49" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-6" value="人员出入记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="790" y="730" width="156" height="49" as="geometry" />
+          <mxGeometry x="753" y="700" width="156" height="49" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-7" value="访客在场记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="-69" y="752.5" width="156" height="49" as="geometry" />
@@ -1058,7 +1058,7 @@
           <mxGeometry x="890" y="862" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-36" value="通行结果" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1027" y="862" width="87" height="34" as="geometry" />
+          <mxGeometry x="956" y="810" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-37" value="预约编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="-104" y="850.5" width="87" height="34" as="geometry" />
