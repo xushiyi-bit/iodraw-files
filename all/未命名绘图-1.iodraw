@@ -1067,10 +1067,10 @@
           <mxGeometry x="322" y="531.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-20" value="姓名" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="352" y="577" width="55" height="34" as="geometry" />
+          <mxGeometry x="354" y="577" width="55" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-21" value="联系电话" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="320" y="638.5" width="87" height="34" as="geometry" />
+          <mxGeometry x="330" y="638.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-22" value="账号编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1171" y="585" width="87" height="34" as="geometry" />
