@@ -1119,10 +1119,10 @@
           <mxGeometry x="75" y="190" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-27" value="计划到访时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="350" y="170" width="119" height="34" as="geometry" />
+          <mxGeometry x="103" y="136" width="119" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-28" value="计划离开时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="520" y="170" width="119" height="34" as="geometry" />
+          <mxGeometry x="496" y="136" width="119" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-29" value="预约状态" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="689" y="170" width="87" height="34" as="geometry" />
