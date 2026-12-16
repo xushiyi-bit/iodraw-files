@@ -995,7 +995,7 @@
           <mxGeometry x="290" y="555" width="81" height="81" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-14" value="发生于" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="773" y="910" width="55" height="50" as="geometry" />
+          <mxGeometry x="772.5" y="894" width="55" height="50" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-15" value="关联" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="487" y="556" width="81" height="81" as="geometry" />
