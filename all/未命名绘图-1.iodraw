@@ -943,8 +943,7 @@
         <mxCell id="IGG4tN0WZkLI6cNCAFfL-16" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;endArrow=none;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="qfr9t5Q07HK14C82g8oh-1" target="qfr9t5Q07HK14C82g8oh-12">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="506" y="650" />
-              <mxPoint x="504" y="650" />
+              <mxPoint x="506" y="790" />
               <mxPoint x="504" y="790" />
             </Array>
           </mxGeometry>
