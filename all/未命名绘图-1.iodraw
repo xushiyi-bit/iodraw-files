@@ -1025,10 +1025,10 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-17" value="入场" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="761" y="630" width="79" height="60" as="geometry" />
+          <mxGeometry x="761" y="640" width="79" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-18" value="离场" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="881" y="630" width="79" height="60" as="geometry" />
+          <mxGeometry x="881" y="640" width="79" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-19" value="人员编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="250" y="513" width="87" height="34" as="geometry" />
