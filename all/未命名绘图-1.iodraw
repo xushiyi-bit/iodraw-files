@@ -1070,7 +1070,7 @@
           <mxGeometry x="609" y="977.5" width="103" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-31" value="出入口名称" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="733" y="1070" width="103" height="34" as="geometry" />
+          <mxGeometry x="749" y="1050" width="103" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-32" value="出入口类型" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="887" y="977.5" width="103" height="34" as="geometry" />
