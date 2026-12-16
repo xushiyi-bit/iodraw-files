@@ -843,7 +843,7 @@
         <mxCell id="mMygBMRdt1YH2d8A0YZL-110" value="" style="group" vertex="1" connectable="0" parent="1">
           <mxGeometry x="667" y="658.5" width="87" height="165.5" as="geometry" />
         </mxCell>
-        <mxCell id="mMygBMRdt1YH2d8A0YZL-24" value="楼栋编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fontStyle=4" vertex="1" parent="mMygBMRdt1YH2d8A0YZL-110">
+        <mxCell id="mMygBMRdt1YH2d8A0YZL-24" value="楼栋编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fontStyle=4;fontSize=14;" vertex="1" parent="mMygBMRdt1YH2d8A0YZL-110">
           <mxGeometry width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-25" value="楼栋编码" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="mMygBMRdt1YH2d8A0YZL-110">
@@ -1007,7 +1007,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-14" value="发生于" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="772.5" y="884.5" width="55" height="50" as="geometry" />
+          <mxGeometry x="772.5" y="884.5" width="60" height="50" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-15" value="关联" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="487" y="556" width="81" height="81" as="geometry" />
