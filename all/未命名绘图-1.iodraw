@@ -1069,7 +1069,7 @@
         </mxCell>
         <mxCell id="IGG4tN0WZkLI6cNCAFfL-45" value="n" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="IGG4tN0WZkLI6cNCAFfL-20">
           <mxGeometry x="0.6229" relative="1" as="geometry">
-            <mxPoint as="offset" />
+            <mxPoint x="-2" y="-10" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-8" value="作为访客" style="rhombus;strokeWidth=2;whiteSpace=wrap;fontSize=14;" vertex="1" parent="1">
@@ -1092,7 +1092,7 @@
         </mxCell>
         <mxCell id="IGG4tN0WZkLI6cNCAFfL-46" value="n" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="IGG4tN0WZkLI6cNCAFfL-19">
           <mxGeometry x="0.7768" y="2" relative="1" as="geometry">
-            <mxPoint as="offset" />
+            <mxPoint x="-5" y="6" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-9" value="作为被访人" style="rhombus;strokeWidth=2;whiteSpace=wrap;fontSize=14;" vertex="1" parent="1">
