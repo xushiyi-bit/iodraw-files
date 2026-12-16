@@ -1016,7 +1016,7 @@
           <mxGeometry x="759" y="884.5" width="80" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-15" value="关联" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="565" y="566" width="80" height="60" as="geometry" />
+          <mxGeometry x="565" y="594" width="80" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-16" value="对应" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="920" y="370" width="79" height="60" as="geometry" />
