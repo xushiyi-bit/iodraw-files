@@ -936,7 +936,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="4x541iGNfbCRE21SEL0A" name="第 6 页">
-    <mxGraphModel dx="1812" dy="2074" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1577" dy="1859" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1001,7 +1001,7 @@
           <mxGeometry x="115" y="120" width="81" height="81" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-13" value="登记" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="1048" y="735.5" width="81" height="81" as="geometry" />
+          <mxGeometry x="1048" y="735.5" width="60" height="60" as="geometry" />
         </mxCell>
         <mxCell id="Yzz-Q93Cw2rehVJwU7f0-8" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="qfr9t5Q07HK14C82g8oh-14" target="qfr9t5Q07HK14C82g8oh-5">
           <mxGeometry relative="1" as="geometry" />
