@@ -1130,8 +1130,10 @@
         <mxCell id="IGG4tN0WZkLI6cNCAFfL-8" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.873;entryY=0.971;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;" edge="1" parent="1" source="qfr9t5Q07HK14C82g8oh-18" target="qfr9t5Q07HK14C82g8oh-7">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="IGG4tN0WZkLI6cNCAFfL-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.874;entryY=1.02;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="qfr9t5Q07HK14C82g8oh-16" target="qfr9t5Q07HK14C82g8oh-4">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="IGG4tN0WZkLI6cNCAFfL-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="qfr9t5Q07HK14C82g8oh-16" target="qfr9t5Q07HK14C82g8oh-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="878" y="380" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
