@@ -1036,7 +1036,7 @@
         <mxCell id="qfr9t5Q07HK14C82g8oh-9" value="作为被访人" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="585" y="420" width="80" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="IGG4tN0WZkLI6cNCAFfL-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="qfr9t5Q07HK14C82g8oh-10" target="qfr9t5Q07HK14C82g8oh-2">
+        <mxCell id="IGG4tN0WZkLI6cNCAFfL-28" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;curved=0;" edge="1" parent="1" source="qfr9t5Q07HK14C82g8oh-10" target="qfr9t5Q07HK14C82g8oh-2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-10" value="创建" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
@@ -1100,10 +1100,10 @@
           <mxGeometry x="348" y="640" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-22" value="账号编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1171" y="585" width="87" height="34" as="geometry" />
+          <mxGeometry x="1141.5" y="594" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-23" value="用户名" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1171" y="640" width="71" height="34" as="geometry" />
+          <mxGeometry x="1141.5" y="649" width="71" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-24" value="房屋编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="979" y="-280" width="87" height="34" as="geometry" />
