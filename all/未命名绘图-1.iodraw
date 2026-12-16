@@ -744,7 +744,7 @@
           <mxGeometry x="537" y="810" width="90" height="75" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-12" value="拥有" style="rhombus;strokeWidth=2;whiteSpace=wrap;fontSize=15;" vertex="1" parent="1">
-          <mxGeometry x="216" y="810" width="90" height="75" as="geometry" />
+          <mxGeometry x="215" y="810.5" width="90" height="75" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-108" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="mMygBMRdt1YH2d8A0YZL-13" target="mMygBMRdt1YH2d8A0YZL-6">
           <mxGeometry relative="1" as="geometry" />
@@ -791,7 +791,7 @@
         <mxCell id="mMygBMRdt1YH2d8A0YZL-69" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="mMygBMRdt1YH2d8A0YZL-14" target="mMygBMRdt1YH2d8A0YZL-1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="mMygBMRdt1YH2d8A0YZL-14" value="账号编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fontStyle=4" vertex="1" parent="1">
+        <mxCell id="mMygBMRdt1YH2d8A0YZL-14" value="账号编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fontStyle=4;fontSize=14;" vertex="1" parent="1">
           <mxGeometry x="72" y="430" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-68" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="mMygBMRdt1YH2d8A0YZL-15" target="mMygBMRdt1YH2d8A0YZL-1">
@@ -875,7 +875,7 @@
         <mxCell id="mMygBMRdt1YH2d8A0YZL-5" value="居住记录" style="whiteSpace=wrap;strokeWidth=2;fontStyle=1;fontSize=19;" vertex="1" parent="1">
           <mxGeometry x="198" y="950" width="124" height="49" as="geometry" />
         </mxCell>
-        <mxCell id="mMygBMRdt1YH2d8A0YZL-27" value="记录编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fontStyle=4" vertex="1" parent="1">
+        <mxCell id="mMygBMRdt1YH2d8A0YZL-27" value="记录编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fontStyle=4;fontSize=14;" vertex="1" parent="1">
           <mxGeometry x="78" y="895" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-28" value="关系类型" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
@@ -902,7 +902,7 @@
         <mxCell id="mMygBMRdt1YH2d8A0YZL-109" value="" style="group" vertex="1" connectable="0" parent="1">
           <mxGeometry x="669" y="903" width="87" height="143" as="geometry" />
         </mxCell>
-        <mxCell id="mMygBMRdt1YH2d8A0YZL-31" value="房屋编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fontStyle=4" vertex="1" parent="mMygBMRdt1YH2d8A0YZL-109">
+        <mxCell id="mMygBMRdt1YH2d8A0YZL-31" value="房屋编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fontStyle=4;fontSize=14;" vertex="1" parent="mMygBMRdt1YH2d8A0YZL-109">
           <mxGeometry width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-32" value="单元号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="mMygBMRdt1YH2d8A0YZL-109">
@@ -923,7 +923,7 @@
         <mxCell id="mMygBMRdt1YH2d8A0YZL-2" value="小区" style="whiteSpace=wrap;strokeWidth=2;fontStyle=1;fontSize=19;" vertex="1" parent="1">
           <mxGeometry x="513" y="481.5" width="92" height="49" as="geometry" />
         </mxCell>
-        <mxCell id="mMygBMRdt1YH2d8A0YZL-17" value="小区编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fontStyle=4" vertex="1" parent="1">
+        <mxCell id="mMygBMRdt1YH2d8A0YZL-17" value="小区编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fontStyle=4;fontSize=14;" vertex="1" parent="1">
           <mxGeometry x="661" y="430" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="mMygBMRdt1YH2d8A0YZL-18" value="小区名称" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
