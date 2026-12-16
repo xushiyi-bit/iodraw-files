@@ -1047,7 +1047,7 @@
           <mxGeometry x="529" y="230" width="80" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-11" value="到访" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="1043" y="-51" width="80" height="60" as="geometry" />
+          <mxGeometry x="351" y="90" width="80" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-12" value="通行" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="120" y="649.5" width="85" height="60" as="geometry" />
