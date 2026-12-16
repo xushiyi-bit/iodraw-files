@@ -989,7 +989,7 @@
           <mxGeometry x="722" y="765" width="156" height="49" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-7" value="访客在场记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="783.5" y="526" width="156" height="49" as="geometry" />
+          <mxGeometry x="783.5" y="543.5" width="156" height="49" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-8" value="作为访客" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="450" y="300" width="80" height="60" as="geometry" />
@@ -1094,7 +1094,7 @@
           <mxGeometry x="979" y="426" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-38" value="入场时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="662" y="468" width="87" height="34" as="geometry" />
+          <mxGeometry x="662" y="492" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-39" value="离场时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="665" y="566" width="87" height="34" as="geometry" />
