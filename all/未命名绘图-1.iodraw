@@ -1036,10 +1036,10 @@
         <mxCell id="qfr9t5Q07HK14C82g8oh-8" value="作为访客" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="220" y="250" width="80" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="IGG4tN0WZkLI6cNCAFfL-17" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;curved=0;endArrow=none;endFill=0;" edge="1" parent="1" source="qfr9t5Q07HK14C82g8oh-9" target="qfr9t5Q07HK14C82g8oh-1">
+        <mxCell id="IGG4tN0WZkLI6cNCAFfL-17" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;curved=0;endArrow=none;endFill=0;" edge="1" parent="1" source="qfr9t5Q07HK14C82g8oh-9" target="qfr9t5Q07HK14C82g8oh-1">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="229" y="350" />
+              <mxPoint x="260" y="479" />
             </Array>
           </mxGeometry>
         </mxCell>
