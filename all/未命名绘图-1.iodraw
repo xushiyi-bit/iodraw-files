@@ -989,7 +989,7 @@
           <mxGeometry x="722" y="765" width="156" height="49" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-7" value="访客在场记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="770" y="511" width="156" height="49" as="geometry" />
+          <mxGeometry x="783.5" y="526" width="156" height="49" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-8" value="作为访客" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="450" y="300" width="80" height="60" as="geometry" />
@@ -1024,7 +1024,7 @@
         <mxCell id="IGG4tN0WZkLI6cNCAFfL-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="qfr9t5Q07HK14C82g8oh-17" target="qfr9t5Q07HK14C82g8oh-6">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="IGG4tN0WZkLI6cNCAFfL-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="qfr9t5Q07HK14C82g8oh-17" target="qfr9t5Q07HK14C82g8oh-7">
+        <mxCell id="IGG4tN0WZkLI6cNCAFfL-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.116;entryY=0.968;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="qfr9t5Q07HK14C82g8oh-17" target="qfr9t5Q07HK14C82g8oh-7">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-17" value="入场" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
