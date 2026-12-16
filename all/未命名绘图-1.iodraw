@@ -1109,16 +1109,16 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-19" value="人员编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="50" y="433" width="87" height="34" as="geometry" />
+          <mxGeometry x="90" y="473" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="IGG4tN0WZkLI6cNCAFfL-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="qfr9t5Q07HK14C82g8oh-20" target="qfr9t5Q07HK14C82g8oh-1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-20" value="姓名" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="82" y="486.5" width="55" height="34" as="geometry" />
+          <mxGeometry x="122" y="526.5" width="55" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-21" value="联系电话" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="58" y="540" width="87" height="34" as="geometry" />
+          <mxGeometry x="98" y="580" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-22" value="账号编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="715" y="452.5" width="87" height="34" as="geometry" />
