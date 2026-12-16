@@ -995,7 +995,7 @@
           <mxGeometry x="366" y="-67" width="80" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-9" value="作为被访人" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="557" y="-75" width="80" height="60" as="geometry" />
+          <mxGeometry x="485" y="360" width="80" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qfr9t5Q07HK14C82g8oh-10" value="创建" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="852" y="-51" width="80" height="60" as="geometry" />
