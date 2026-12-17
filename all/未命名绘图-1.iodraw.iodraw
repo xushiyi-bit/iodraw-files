@@ -1436,7 +1436,7 @@
           <mxGeometry x="1520" y="130" width="55" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-26" value="小区编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="2026" y="120" width="87" height="34" as="geometry" />
+          <mxGeometry x="1790" y="30" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-27" value="小区名称" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="2264" y="120" width="87" height="34" as="geometry" />
