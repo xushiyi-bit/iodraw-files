@@ -1341,7 +1341,7 @@
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-171" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=#BAC8D3;fontColor=#000000;fillColor=#09555B;" vertex="1" connectable="0" parent="00HsrrJPGPno6p5iz2iF-109">
           <mxGeometry x="-0.6883" y="2" relative="1" as="geometry">
-            <mxPoint as="offset" />
+            <mxPoint x="-8" y="-1" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-1" value="人员" style="whiteSpace=wrap;strokeWidth=2;fontStyle=1;fontSize=19;" vertex="1" parent="1">
@@ -1462,6 +1462,11 @@
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-110" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;endArrow=none;endFill=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;curved=0;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-10" target="00HsrrJPGPno6p5iz2iF-3">
           <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="00HsrrJPGPno6p5iz2iF-172" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=#BAC8D3;fontColor=#EEEEEE;fillColor=#09555B;" vertex="1" connectable="0" parent="00HsrrJPGPno6p5iz2iF-110">
+          <mxGeometry x="0.3211" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-10" value="拥有" style="rhombus;strokeWidth=2;whiteSpace=wrap;fontSize=18;" vertex="1" parent="1">
           <mxGeometry x="1606" y="146.5" width="80" height="60" as="geometry" />
