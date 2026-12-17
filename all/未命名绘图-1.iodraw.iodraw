@@ -1374,7 +1374,7 @@
           <mxGeometry x="1600" y="290" width="92" height="49" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-4" value="车位" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="2160" y="230" width="92" height="49" as="geometry" />
+          <mxGeometry x="2119" y="262.5" width="92" height="49" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-125" value="" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-5" target="00HsrrJPGPno6p5iz2iF-13">
           <mxGeometry relative="1" as="geometry" />
