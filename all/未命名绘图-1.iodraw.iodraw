@@ -1386,8 +1386,18 @@
         <mxCell id="00HsrrJPGPno6p5iz2iF-131" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;endArrow=none;endFill=0;labelBackgroundColor=none;fontColor=default;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-3" target="00HsrrJPGPno6p5iz2iF-16">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="00HsrrJPGPno6p5iz2iF-176" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="00HsrrJPGPno6p5iz2iF-131">
+          <mxGeometry x="-0.1124" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-150" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;endArrow=none;endFill=0;labelBackgroundColor=none;fontColor=default;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-3" target="00HsrrJPGPno6p5iz2iF-21">
           <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="00HsrrJPGPno6p5iz2iF-177" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="00HsrrJPGPno6p5iz2iF-150">
+          <mxGeometry x="-0.8713" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-3" value="车辆" style="whiteSpace=wrap;strokeWidth=2;fontStyle=1;fontSize=19;labelBackgroundColor=none;" vertex="1" parent="1">
           <mxGeometry x="1600" y="290" width="92" height="49" as="geometry" />
@@ -1685,7 +1695,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="00HsrrJPGPno6p5iz2iF-175" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="00HsrrJPGPno6p5iz2iF-126">
+        <mxCell id="00HsrrJPGPno6p5iz2iF-175" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="00HsrrJPGPno6p5iz2iF-126">
           <mxGeometry x="-0.4669" y="-1" relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
