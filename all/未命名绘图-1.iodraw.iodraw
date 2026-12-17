@@ -1367,7 +1367,7 @@
           <mxGeometry x="2066" y="1235" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-10" value="拥有" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="1606" y="225" width="81" height="60" as="geometry" />
+          <mxGeometry x="1611" y="200" width="70" height="60" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-11" value="档案关联" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="503" y="500" width="113" height="113" as="geometry" />
