@@ -1374,7 +1374,7 @@
           <mxGeometry x="1600" y="290" width="92" height="49" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-4" value="车位" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="2381" y="763" width="92" height="49" as="geometry" />
+          <mxGeometry x="2160" y="230" width="92" height="49" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-125" value="" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-5" target="00HsrrJPGPno6p5iz2iF-13">
           <mxGeometry relative="1" as="geometry" />
@@ -1427,7 +1427,7 @@
           <mxGeometry x="1728.5" y="-19.5" width="70" height="60" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-12" value="设置" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="2130" y="-14.5" width="70" height="60" as="geometry" />
+          <mxGeometry x="2130" y="-19.5" width="70" height="60" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-124" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-13" target="00HsrrJPGPno6p5iz2iF-2">
           <mxGeometry relative="1" as="geometry" />
