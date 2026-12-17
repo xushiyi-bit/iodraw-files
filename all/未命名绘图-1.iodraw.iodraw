@@ -1373,6 +1373,12 @@
         <mxCell id="00HsrrJPGPno6p5iz2iF-125" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-5" target="00HsrrJPGPno6p5iz2iF-13">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="00HsrrJPGPno6p5iz2iF-128" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-5" target="00HsrrJPGPno6p5iz2iF-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="00HsrrJPGPno6p5iz2iF-129" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-5" target="00HsrrJPGPno6p5iz2iF-36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-5" value="停车授权" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1821" y="170" width="124" height="49" as="geometry" />
         </mxCell>
