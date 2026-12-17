@@ -1349,7 +1349,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-2" value="小区" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1874.5" y="-26" width="92" height="49" as="geometry" />
+          <mxGeometry x="1874.5" y="-37.5" width="92" height="49" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-115" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-3" target="00HsrrJPGPno6p5iz2iF-19">
           <mxGeometry relative="1" as="geometry" />
@@ -1358,8 +1358,8 @@
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="1740" y="180" as="targetPoint" />
             <Array as="points">
-              <mxPoint x="1682" y="150" />
-              <mxPoint x="1764" y="150" />
+              <mxPoint x="1682" y="110" />
+              <mxPoint x="1764" y="110" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -1382,7 +1382,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-5" value="停车授权" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1858.5" y="140" width="124" height="49" as="geometry" />
+          <mxGeometry x="1858.5" y="128.5" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-6" value="访客车位预约" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1842.5" y="331" width="156" height="49" as="geometry" />
@@ -1404,11 +1404,11 @@
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-120" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-11" target="00HsrrJPGPno6p5iz2iF-2">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="1811.5" y="-1.5" as="sourcePoint" />
+            <mxPoint x="1811.5" y="-13" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-11" value="档案关联" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="1728.5" y="-31.5" width="70" height="60" as="geometry" />
+          <mxGeometry x="1728.5" y="-43" width="70" height="60" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-12" value="设置" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="397" y="807" width="81" height="81" as="geometry" />
@@ -1417,15 +1417,15 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-13" value="适用" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="1885.5" y="52.5" width="70" height="60" as="geometry" />
+          <mxGeometry x="1885.5" y="41" width="70" height="60" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-127" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-14" target="00HsrrJPGPno6p5iz2iF-5">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="1817.5" y="164.5" as="sourcePoint" />
+            <mxPoint x="1817.5" y="153" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-14" value="获授" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="1724" y="134.5" width="70" height="60" as="geometry" />
+          <mxGeometry x="1724" y="123" width="70" height="60" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-15" value="指定" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="20" y="1082" width="81" height="81" as="geometry" />
@@ -1467,10 +1467,10 @@
           <mxGeometry x="1520" y="48.5" width="55" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-26" value="小区编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1827.5" y="-90" width="87" height="34" as="geometry" />
+          <mxGeometry x="1827.5" y="-101.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-27" value="小区名称" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1944.5" y="-90" width="87" height="34" as="geometry" />
+          <mxGeometry x="1944.5" y="-101.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-113" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-28" target="00HsrrJPGPno6p5iz2iF-3">
           <mxGeometry relative="1" as="geometry" />
@@ -1506,13 +1506,13 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-35" value="授权编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1798.5" y="81.5" width="87" height="34" as="geometry" />
+          <mxGeometry x="1798.5" y="70" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-36" value="授权类型" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1955.5" y="81.5" width="87" height="34" as="geometry" />
+          <mxGeometry x="1955.5" y="70" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-37" value="授权状态" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1877" y="210" width="87" height="34" as="geometry" />
+          <mxGeometry x="1877" y="198.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-38" value="预留编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1740" y="550.5" width="87" height="34" as="geometry" />
