@@ -1411,6 +1411,9 @@
         <mxCell id="00HsrrJPGPno6p5iz2iF-13" value="适用" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="1848" y="82.25" width="70" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="00HsrrJPGPno6p5iz2iF-127" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-14" target="00HsrrJPGPno6p5iz2iF-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-14" value="获授" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="1710" y="164.5" width="70" height="60" as="geometry" />
         </mxCell>
@@ -1676,7 +1679,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="00HsrrJPGPno6p5iz2iF-126" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.456;entryY=0.875;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-3" target="00HsrrJPGPno6p5iz2iF-14">
+        <mxCell id="00HsrrJPGPno6p5iz2iF-126" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-3" target="00HsrrJPGPno6p5iz2iF-14">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
