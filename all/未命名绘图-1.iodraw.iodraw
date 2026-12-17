@@ -1427,7 +1427,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-28" value="车辆编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1488" y="250" width="87" height="34" as="geometry" />
+          <mxGeometry x="1482" y="256" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-112" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-29" target="00HsrrJPGPno6p5iz2iF-3">
           <mxGeometry relative="1" as="geometry" />
@@ -1439,7 +1439,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-30" value="车辆类型" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1482" y="350" width="87" height="34" as="geometry" />
+          <mxGeometry x="1482" y="339" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-31" value="车位编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="151" y="1105" width="87" height="34" as="geometry" />
