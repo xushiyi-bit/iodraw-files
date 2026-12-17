@@ -1386,7 +1386,7 @@
           <mxGeometry x="1821" y="170" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-6" value="访客车位预约" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1980" y="405.5" width="156" height="49" as="geometry" />
+          <mxGeometry x="1838" y="290" width="156" height="49" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-7" value="访客预约" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1097" y="1510" width="124" height="49" as="geometry" />
@@ -1430,7 +1430,7 @@
           <mxGeometry x="20" y="1082" width="81" height="81" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-16" value="对应" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="1757" y="297.5" width="70" height="60" as="geometry" />
+          <mxGeometry x="1733" y="284.5" width="70" height="60" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-17" value="预留" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="478" y="840" width="81" height="81" as="geometry" />
