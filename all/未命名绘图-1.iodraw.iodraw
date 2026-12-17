@@ -1516,10 +1516,10 @@
           <mxGeometry x="1877" y="198.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-38" value="预留编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1803" y="240" width="87" height="34" as="geometry" />
+          <mxGeometry x="1810" y="240" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-39" value="预留状态" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1877" y="550.5" width="87" height="34" as="geometry" />
+          <mxGeometry x="1940" y="240" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-40" value="开始时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="2014" y="550.5" width="87" height="34" as="geometry" />
