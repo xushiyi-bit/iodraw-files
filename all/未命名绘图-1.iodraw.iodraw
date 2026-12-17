@@ -1416,7 +1416,7 @@
           <mxGeometry x="1568" y="686.5" width="156" height="49" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-9" value="停车记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="2068" y="678" width="124" height="49" as="geometry" />
+          <mxGeometry x="2066" y="686.5" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-110" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;endArrow=none;endFill=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;curved=0;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-10" target="00HsrrJPGPno6p5iz2iF-3">
           <mxGeometry relative="1" as="geometry" />
@@ -1490,6 +1490,9 @@
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-20" value="占用" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="2130" y="470.5" width="70" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="00HsrrJPGPno6p5iz2iF-153" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;strokeColor=#0B4D6A;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-21" target="00HsrrJPGPno6p5iz2iF-9">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-21" value="产生" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="1788.5" y="618" width="70" height="60" as="geometry" />
