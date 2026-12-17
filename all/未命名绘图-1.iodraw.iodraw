@@ -1490,10 +1490,10 @@
           <mxGeometry x="1474" y="551" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-45" value="通行方向" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1648" y="701" width="87" height="34" as="geometry" />
+          <mxGeometry x="1520" y="630" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-46" value="通行时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1785" y="701" width="87" height="34" as="geometry" />
+          <mxGeometry x="1646" y="630" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-47" value="通行结果" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1922" y="701" width="87" height="34" as="geometry" />
