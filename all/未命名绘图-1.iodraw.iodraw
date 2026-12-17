@@ -1522,10 +1522,10 @@
           <mxGeometry x="1940" y="240" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-40" value="开始时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="2014" y="550.5" width="87" height="34" as="geometry" />
+          <mxGeometry x="1755.5" y="400" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-41" value="结束时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="2152" y="550.5" width="87" height="34" as="geometry" />
+          <mxGeometry x="1982.5" y="410" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-42" value="预约编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="978" y="1608" width="87" height="34" as="geometry" />
