@@ -1376,6 +1376,9 @@
         <mxCell id="00HsrrJPGPno6p5iz2iF-3" value="车辆" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1600" y="290" width="92" height="49" as="geometry" />
         </mxCell>
+        <mxCell id="00HsrrJPGPno6p5iz2iF-154" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=#0B4D6A;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-4" target="00HsrrJPGPno6p5iz2iF-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-4" value="车位" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="2119" y="262.5" width="92" height="49" as="geometry" />
         </mxCell>
@@ -1487,6 +1490,9 @@
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-19" value="通行" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="1611" y="457.5" width="70" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="00HsrrJPGPno6p5iz2iF-155" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;strokeColor=#0B4D6A;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-20" target="00HsrrJPGPno6p5iz2iF-9">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-20" value="占用" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="2130" y="470.5" width="70" height="60" as="geometry" />
