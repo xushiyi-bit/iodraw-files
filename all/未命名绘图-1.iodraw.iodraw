@@ -1412,7 +1412,7 @@
           <mxGeometry x="1546" y="1082" width="81" height="81" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-17" value="预留" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="668" y="1082" width="81" height="81" as="geometry" />
+          <mxGeometry x="531" y="1190" width="81" height="81" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-18" value="关联" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="1119" y="1356" width="81" height="81" as="geometry" />
@@ -1424,7 +1424,7 @@
           <mxGeometry x="1611" y="380" width="70" height="60" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-20" value="占用" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="805" y="1082" width="81" height="81" as="geometry" />
+          <mxGeometry x="668" y="1190" width="81" height="81" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-21" value="产生" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="2260" y="1081.5" width="81" height="81" as="geometry" />
