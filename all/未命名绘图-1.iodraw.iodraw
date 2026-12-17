@@ -1424,7 +1424,7 @@
           <mxGeometry x="1017" y="540" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-28" value="车辆编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1175" y="540" width="87" height="34" as="geometry" />
+          <mxGeometry x="1488" y="250" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-29" value="车牌号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1312" y="540" width="71" height="34" as="geometry" />
