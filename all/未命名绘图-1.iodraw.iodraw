@@ -1455,8 +1455,11 @@
         <mxCell id="00HsrrJPGPno6p5iz2iF-16" value="对应" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="1733" y="326" width="70" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="00HsrrJPGPno6p5iz2iF-146" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-17" target="00HsrrJPGPno6p5iz2iF-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-17" value="预留" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="2468" y="643" width="70" height="60" as="geometry" />
+          <mxGeometry x="2042.5" y="325.5" width="70" height="60" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-140" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-18" target="00HsrrJPGPno6p5iz2iF-7">
           <mxGeometry relative="1" as="geometry" />
