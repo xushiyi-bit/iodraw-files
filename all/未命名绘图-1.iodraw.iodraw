@@ -1515,11 +1515,13 @@
         <mxCell id="00HsrrJPGPno6p5iz2iF-21" value="产生" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="1788.5" y="618" width="70" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="00HsrrJPGPno6p5iz2iF-152" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;strokeColor=default;curved=0;endArrow=none;endFill=0;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-22" target="00HsrrJPGPno6p5iz2iF-9">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="00HsrrJPGPno6p5iz2iF-152" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;strokeColor=default;curved=0;endArrow=none;endFill=0;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-22">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2030" y="700" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-22" value="入场" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="1867" y="681" width="70" height="60" as="geometry" />
+          <mxGeometry x="1867" y="670" width="70" height="60" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-23" value="离场" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="1867" y="757" width="70" height="60" as="geometry" />
