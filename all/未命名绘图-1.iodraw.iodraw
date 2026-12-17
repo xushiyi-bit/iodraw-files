@@ -1614,7 +1614,7 @@
           <mxGeometry x="1979" y="480" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-44" value="事件编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1460" y="783" width="87" height="34" as="geometry" />
+          <mxGeometry x="1470" y="783" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-45" value="通行方向" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1560" y="817" width="87" height="34" as="geometry" />
