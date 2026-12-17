@@ -1423,6 +1423,11 @@
         <mxCell id="00HsrrJPGPno6p5iz2iF-125" value="" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;labelBackgroundColor=none;fontColor=default;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-5" target="00HsrrJPGPno6p5iz2iF-13">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="00HsrrJPGPno6p5iz2iF-183" value="n" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="00HsrrJPGPno6p5iz2iF-125">
+          <mxGeometry x="0.4979" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-128" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;endArrow=none;endFill=0;labelBackgroundColor=none;fontColor=default;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-5" target="00HsrrJPGPno6p5iz2iF-37">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
@@ -1523,7 +1528,7 @@
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-181" value="n" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="00HsrrJPGPno6p5iz2iF-127">
           <mxGeometry x="0.1293" y="-1" relative="1" as="geometry">
-            <mxPoint as="offset" />
+            <mxPoint x="-3" y="-7" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-14" value="获授" style="rhombus;strokeWidth=2;whiteSpace=wrap;fontSize=18;labelBackgroundColor=none;" vertex="1" parent="1">
@@ -1532,7 +1537,7 @@
         <mxCell id="00HsrrJPGPno6p5iz2iF-144" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;curved=0;endArrow=none;endFill=0;labelBackgroundColor=none;fontColor=default;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-15" target="00HsrrJPGPno6p5iz2iF-5">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="00HsrrJPGPno6p5iz2iF-182" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="00HsrrJPGPno6p5iz2iF-144">
+        <mxCell id="00HsrrJPGPno6p5iz2iF-182" value="n" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="00HsrrJPGPno6p5iz2iF-144">
           <mxGeometry x="0.0693" y="-1" relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
