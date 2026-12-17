@@ -1348,6 +1348,9 @@
         <mxCell id="00HsrrJPGPno6p5iz2iF-115" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-3" target="00HsrrJPGPno6p5iz2iF-19">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="00HsrrJPGPno6p5iz2iF-119" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-3" target="00HsrrJPGPno6p5iz2iF-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-3" value="车辆" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1600" y="290" width="92" height="49" as="geometry" />
         </mxCell>
