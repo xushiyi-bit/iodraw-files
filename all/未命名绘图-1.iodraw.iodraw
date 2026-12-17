@@ -1606,10 +1606,10 @@
           <mxGeometry x="1724.5" y="796" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-48" value="记录编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1850" y="951" width="87" height="34" as="geometry" />
+          <mxGeometry x="2031.5" y="783" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-49" value="入场时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="2135" y="951" width="87" height="34" as="geometry" />
+          <mxGeometry x="2110" y="840" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-50" value="离场时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="2273" y="951" width="87" height="34" as="geometry" />
