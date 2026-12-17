@@ -1410,7 +1410,7 @@
           <mxGeometry x="1858.5" y="543.5" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-8" value="车辆出入记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1568" y="653" width="156" height="49" as="geometry" />
+          <mxGeometry x="1577" y="658.5" width="156" height="49" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-9" value="停车记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="2117" y="806" width="124" height="49" as="geometry" />
