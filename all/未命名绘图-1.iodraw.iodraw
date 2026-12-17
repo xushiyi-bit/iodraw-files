@@ -1528,7 +1528,7 @@
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-181" value="n" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="00HsrrJPGPno6p5iz2iF-127">
           <mxGeometry x="0.1293" y="-1" relative="1" as="geometry">
-            <mxPoint x="-3" y="-7" as="offset" />
+            <mxPoint x="10" y="-7" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-14" value="获授" style="rhombus;strokeWidth=2;whiteSpace=wrap;fontSize=18;labelBackgroundColor=none;" vertex="1" parent="1">
