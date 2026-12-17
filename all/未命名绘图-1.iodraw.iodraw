@@ -1427,7 +1427,7 @@
           <mxGeometry x="20" y="1082" width="81" height="81" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-16" value="对应" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="2036" y="252.5" width="81" height="81" as="geometry" />
+          <mxGeometry x="2036" y="252.5" width="70" height="81" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-17" value="预留" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="478" y="840" width="81" height="81" as="geometry" />
