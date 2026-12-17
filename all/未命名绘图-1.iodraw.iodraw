@@ -1370,7 +1370,7 @@
           <mxGeometry x="391" y="960" width="92" height="49" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-5" value="停车授权" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1921" y="643" width="124" height="49" as="geometry" />
+          <mxGeometry x="2068" y="405" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-6" value="访客车位预约" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1490" y="1235" width="156" height="49" as="geometry" />
@@ -1400,10 +1400,10 @@
           <mxGeometry x="397" y="807" width="81" height="81" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-13" value="适用" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="1962" y="490" width="81" height="81" as="geometry" />
+          <mxGeometry x="2109" y="252" width="70" height="81" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-14" value="获授" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="2125" y="490" width="81" height="81" as="geometry" />
+          <mxGeometry x="2272" y="252" width="70" height="81" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-15" value="指定" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="20" y="1082" width="81" height="81" as="geometry" />
@@ -1478,13 +1478,13 @@
           <mxGeometry x="531" y="1105" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-35" value="授权编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1733" y="788" width="87" height="34" as="geometry" />
+          <mxGeometry x="1880" y="550" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-36" value="授权类型" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1870" y="788" width="87" height="34" as="geometry" />
+          <mxGeometry x="2017" y="550" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-37" value="授权状态" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="2008" y="788" width="87" height="34" as="geometry" />
+          <mxGeometry x="2155" y="550" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-38" value="预留编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1250" y="1380" width="87" height="34" as="geometry" />
@@ -1566,21 +1566,21 @@
         <mxCell id="00HsrrJPGPno6p5iz2iF-74" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.87;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-5" target="00HsrrJPGPno6p5iz2iF-35">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="1776" y="728" />
+              <mxPoint x="1923" y="490" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-75" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.27;exitY=0.99;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-5" target="00HsrrJPGPno6p5iz2iF-36">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="1914" y="728" />
+              <mxPoint x="2061" y="490" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-76" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.72;exitY=0.99;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-5" target="00HsrrJPGPno6p5iz2iF-37">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="2051" y="728" />
+              <mxPoint x="2198" y="490" />
             </Array>
           </mxGeometry>
         </mxCell>
