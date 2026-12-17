@@ -1401,7 +1401,7 @@
           <mxGeometry x="1858.5" y="543.5" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-8" value="车辆出入记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1568" y="543.5" width="156" height="49" as="geometry" />
+          <mxGeometry x="1568" y="581" width="156" height="49" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-9" value="停车记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="2066" y="1235" width="124" height="49" as="geometry" />
@@ -1459,7 +1459,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-19" value="通行" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="1611" y="420" width="70" height="60" as="geometry" />
+          <mxGeometry x="1611" y="457.5" width="70" height="60" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-20" value="占用" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="615" y="840" width="81" height="81" as="geometry" />
@@ -1552,16 +1552,16 @@
           <mxGeometry x="1965.5" y="792" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-44" value="事件编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1474" y="551" width="87" height="34" as="geometry" />
+          <mxGeometry x="1474" y="588.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-45" value="通行方向" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1520" y="630" width="87" height="34" as="geometry" />
+          <mxGeometry x="1430" y="647" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-46" value="通行时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1646" y="630" width="87" height="34" as="geometry" />
+          <mxGeometry x="1556" y="647" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-47" value="通行结果" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1740" y="613" width="87" height="34" as="geometry" />
+          <mxGeometry x="1650" y="630" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-48" value="记录编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1799" y="1380" width="87" height="34" as="geometry" />
