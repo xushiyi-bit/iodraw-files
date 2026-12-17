@@ -1353,8 +1353,7 @@
             <mxPoint x="1740" y="180" as="targetPoint" />
             <Array as="points">
               <mxPoint x="1682" y="250" />
-              <mxPoint x="1740" y="250" />
-              <mxPoint x="1740" y="159" />
+              <mxPoint x="1784" y="250" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -1386,7 +1385,7 @@
           <mxGeometry x="1606" y="180" width="80" height="60" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-11" value="档案关联" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="1748.5" y="98.5" width="70" height="60" as="geometry" />
+          <mxGeometry x="1740" y="98.5" width="70" height="60" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-12" value="设置" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="397" y="807" width="81" height="81" as="geometry" />
