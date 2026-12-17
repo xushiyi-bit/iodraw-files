@@ -1358,7 +1358,8 @@
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="1740" y="180" as="targetPoint" />
             <Array as="points">
-              <mxPoint x="1682" y="110" />
+              <mxPoint x="1710" y="290" />
+              <mxPoint x="1710" y="110" />
               <mxPoint x="1764" y="110" />
             </Array>
           </mxGeometry>
@@ -1515,7 +1516,7 @@
           <mxGeometry x="1877" y="198.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-38" value="预留编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1740" y="550.5" width="87" height="34" as="geometry" />
+          <mxGeometry x="1803" y="240" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-39" value="预留状态" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1877" y="550.5" width="87" height="34" as="geometry" />
