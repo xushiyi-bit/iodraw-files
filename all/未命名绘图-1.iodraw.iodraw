@@ -1358,7 +1358,7 @@
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-186" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="00HsrrJPGPno6p5iz2iF-145">
           <mxGeometry x="-0.5207" relative="1" as="geometry">
-            <mxPoint as="offset" />
+            <mxPoint x="-6" y="-10" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-2" value="小区" style="whiteSpace=wrap;strokeWidth=2;fontStyle=1;fontSize=19;labelBackgroundColor=none;" vertex="1" parent="1">
@@ -1513,7 +1513,7 @@
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-184" value="n" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="00HsrrJPGPno6p5iz2iF-120">
           <mxGeometry x="-0.015" y="1" relative="1" as="geometry">
-            <mxPoint as="offset" />
+            <mxPoint x="-1" y="-9" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-11" value="档案关联" style="rhombus;strokeWidth=2;whiteSpace=wrap;fontSize=14;labelBackgroundColor=none;" vertex="1" parent="1">
@@ -1559,6 +1559,11 @@
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-147" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;curved=0;endArrow=none;endFill=0;labelBackgroundColor=none;fontColor=default;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-15" target="00HsrrJPGPno6p5iz2iF-4">
           <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="00HsrrJPGPno6p5iz2iF-187" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="00HsrrJPGPno6p5iz2iF-147">
+          <mxGeometry x="0.4918" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-15" value="指定" style="rhombus;strokeWidth=2;whiteSpace=wrap;fontSize=18;labelBackgroundColor=none;" vertex="1" parent="1">
           <mxGeometry x="2042.5" y="146.5" width="70" height="60" as="geometry" />
