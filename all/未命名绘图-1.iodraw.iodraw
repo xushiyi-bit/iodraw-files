@@ -1490,7 +1490,7 @@
           <mxGeometry x="531" y="1105" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-35" value="授权编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1770" y="385" width="87" height="34" as="geometry" />
+          <mxGeometry x="1761" y="108.25" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-36" value="授权类型" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1907" y="385" width="87" height="34" as="geometry" />
