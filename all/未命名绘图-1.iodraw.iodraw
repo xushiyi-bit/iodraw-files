@@ -1399,8 +1399,11 @@
         <mxCell id="00HsrrJPGPno6p5iz2iF-18" value="关联" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="1119" y="1356" width="81" height="81" as="geometry" />
         </mxCell>
+        <mxCell id="00HsrrJPGPno6p5iz2iF-117" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="00HsrrJPGPno6p5iz2iF-19" target="00HsrrJPGPno6p5iz2iF-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-19" value="通行" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="1605.5" y="380" width="81" height="81" as="geometry" />
+          <mxGeometry x="1605.5" y="380" width="70" height="81" as="geometry" />
         </mxCell>
         <mxCell id="00HsrrJPGPno6p5iz2iF-20" value="占用" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="805" y="1082" width="81" height="81" as="geometry" />
