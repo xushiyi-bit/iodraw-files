@@ -2263,7 +2263,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-5" value="对话消息" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="291" y="643.25" width="124" height="49" as="geometry" />
+          <mxGeometry x="291" y="650" width="124" height="42.25" as="geometry" />
         </mxCell>
         <mxCell id="EhcDFymKn04SfxhXKMv5-34" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;endArrow=none;endFill=0;curved=0;" edge="1" parent="1" source="Nn3N4IVtivCYTUCbb_Xh-6" target="Nn3N4IVtivCYTUCbb_Xh-31">
           <mxGeometry relative="1" as="geometry" />
