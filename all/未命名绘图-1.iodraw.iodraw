@@ -2755,7 +2755,7 @@
           <mxGeometry x="10" y="259.5" width="68.51043643263758" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-24" value="发送时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="107.88425047438331" y="265" width="68.51043643263758" height="34" as="geometry" />
+          <mxGeometry x="107.4942504743833" y="250" width="68.51043643263758" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-35" value="文档编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="653.6053130929791" y="95.5" width="68.51043643263758" height="34" as="geometry" />
