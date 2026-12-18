@@ -2231,7 +2231,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-3" value="小区" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="935" y="378" width="92" height="49" as="geometry" />
+          <mxGeometry x="946" y="392" width="92" height="49" as="geometry" />
         </mxCell>
         <mxCell id="EhcDFymKn04SfxhXKMv5-29" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.898;exitY=-0.036;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitPerimeter=0;endArrow=none;endFill=0;curved=0;" edge="1" parent="1" source="Nn3N4IVtivCYTUCbb_Xh-4" target="Nn3N4IVtivCYTUCbb_Xh-11">
           <mxGeometry relative="1" as="geometry">
@@ -2386,10 +2386,10 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-22" value="小区编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="869" y="306" width="87" height="34" as="geometry" />
+          <mxGeometry x="880" y="320" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-23" value="小区名称" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1006" y="306" width="87" height="34" as="geometry" />
+          <mxGeometry x="1017" y="320" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-24" value="记录编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="545" y="670" width="87" height="34" as="geometry" />
