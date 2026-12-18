@@ -2527,7 +2527,7 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="v8IX042lcL0m-cph0QqG-4" value="Agent 运行记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="249.61" y="364" width="171" height="49" as="geometry" />
+          <mxGeometry x="241.4" y="443.5" width="171" height="49" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-5" value="工具调用记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1560" y="928" width="156" height="49" as="geometry" />
@@ -2551,22 +2551,22 @@
           <mxGeometry x="743.1500000000001" y="320" width="45" height="44" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-25" value="运行编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="-121.38999999999999" y="509" width="87" height="34" as="geometry" />
+          <mxGeometry x="-129.6" y="588.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-26" value="运行状态" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="16.610000000000014" y="509" width="87" height="34" as="geometry" />
+          <mxGeometry x="8.400000000000013" y="588.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-27" value="用户问题" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="153.61" y="509" width="87" height="34" as="geometry" />
+          <mxGeometry x="145.4" y="588.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-28" value="模型回答" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="291.61" y="509" width="87" height="34" as="geometry" />
+          <mxGeometry x="283.40000000000003" y="588.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-29" value="所用模型" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="428.61" y="509" width="88" height="34" as="geometry" />
+          <mxGeometry x="420.40000000000003" y="588.5" width="88" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-30" value="响应耗时" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="566.61" y="509" width="87" height="34" as="geometry" />
+          <mxGeometry x="558.4" y="588.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-31" value="调用编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1388" y="1026" width="87" height="34" as="geometry" />
@@ -2624,6 +2624,11 @@
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-1" value="用户账号" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="475" y="171.5" width="97.6470588235294" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="v8IX042lcL0m-cph0QqG-86" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="v8IX042lcL0m-cph0QqG-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="330.38461538461524" y="320" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-2" value="对话会话" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="257" y="171.5" width="97.6470588235294" height="49" as="geometry" />
