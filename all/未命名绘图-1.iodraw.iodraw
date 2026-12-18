@@ -1846,34 +1846,34 @@
           <mxGeometry x="2399" y="733" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-10" value="所属" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="764" y="249" width="70" height="81" as="geometry" />
+          <mxGeometry x="764" y="249" width="70" height="60" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-11" value="提交" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="50" y="249" width="70" height="81" as="geometry" />
+          <mxGeometry x="50" y="249" width="70" height="60" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-12" value="担任联系人" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="482" y="225" width="70" height="129" as="geometry" />
+          <mxGeometry x="482" y="225" width="70" height="60" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-13" value="配备" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="1266" y="249" width="70" height="81" as="geometry" />
+          <mxGeometry x="1266" y="249" width="70" height="60" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-14" value="产生" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="1519" y="564" width="70" height="81" as="geometry" />
+          <mxGeometry x="1519" y="564" width="70" height="60" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-15" value="执行巡检" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="126" y="548" width="70" height="113" as="geometry" />
+          <mxGeometry x="126" y="548" width="70" height="60" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-16" value="产生" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="1740" y="564" width="70" height="81" as="geometry" />
+          <mxGeometry x="1740" y="564" width="70" height="60" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-17" value="关联" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="839" y="564" width="70" height="81" as="geometry" />
+          <mxGeometry x="839" y="564" width="70" height="60" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-18" value="发布" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="2149" y="249" width="70" height="81" as="geometry" />
+          <mxGeometry x="2149" y="249" width="70" height="60" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-19" value="包含" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="2421" y="564" width="70" height="81" as="geometry" />
+          <mxGeometry x="2421" y="564" width="70" height="60" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-20" value="小区编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="744" y="20" width="87" height="34" as="geometry" />
