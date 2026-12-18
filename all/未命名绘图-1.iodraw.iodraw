@@ -2302,13 +2302,13 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-9" value="创建" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="460" y="500" width="60" height="55" as="geometry" />
+          <mxGeometry x="402" y="500" width="60" height="55" as="geometry" />
         </mxCell>
         <mxCell id="EhcDFymKn04SfxhXKMv5-19" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="Nn3N4IVtivCYTUCbb_Xh-10" target="Nn3N4IVtivCYTUCbb_Xh-4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-10" value="复核" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="450" y="570" width="60" height="55" as="geometry" />
+          <mxGeometry x="402" y="567" width="60" height="55" as="geometry" />
         </mxCell>
         <mxCell id="EhcDFymKn04SfxhXKMv5-30" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;curved=0;" edge="1" parent="1" source="Nn3N4IVtivCYTUCbb_Xh-11" target="Nn3N4IVtivCYTUCbb_Xh-3">
           <mxGeometry relative="1" as="geometry" />
@@ -2326,9 +2326,8 @@
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="600" y="610" as="targetPoint" />
             <Array as="points">
-              <mxPoint x="520" y="687" />
+              <mxPoint x="520" y="672" />
               <mxPoint x="520" y="610" />
-              <mxPoint x="600" y="610" />
             </Array>
           </mxGeometry>
         </mxCell>
