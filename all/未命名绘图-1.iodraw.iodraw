@@ -1840,7 +1840,7 @@
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-168" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="wKVHVKMar2TbvxMb7EcN-123">
           <mxGeometry x="-0.2684" y="2" relative="1" as="geometry">
-            <mxPoint as="offset" />
+            <mxPoint x="-7" y="-10" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-2" value="用户账号" style="whiteSpace=wrap;strokeWidth=2;fontStyle=1;fontSize=19;" vertex="1" parent="1">
@@ -1971,7 +1971,7 @@
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-167" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="wKVHVKMar2TbvxMb7EcN-102">
           <mxGeometry x="-0.3593" y="1" relative="1" as="geometry">
-            <mxPoint x="15" y="6" as="offset" />
+            <mxPoint x="-15" y="6" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-11" value="提交" style="rhombus;strokeWidth=2;whiteSpace=wrap;fontSize=15;" vertex="1" parent="1">
