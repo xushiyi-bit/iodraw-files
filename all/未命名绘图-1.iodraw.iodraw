@@ -3687,7 +3687,7 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram id="I1XCeAjtv1wEPeMYs7WE" name="第 12 页">
+  <diagram id="I1XCeAjtv1wEPeMYs7WE" name="4-8">
     <mxGraphModel dx="1058" dy="1114" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
@@ -3708,7 +3708,7 @@
           <mxGeometry x="305.1020179372197" y="662" width="197.30941704035874" height="101" as="geometry" />
         </mxCell>
         <mxCell id="vwcHkfggO_rOS1dEJ4mz-9" value="若附件名非空&#xa;        按该名称查找截图" style="whiteSpace=wrap;strokeWidth=2;fontSize=16;" vertex="1" parent="1">
-          <mxGeometry x="283.0582959641256" y="780" width="197.30941704035874" height="66" as="geometry" />
+          <mxGeometry x="305.0982959641256" y="780" width="197.30941704035874" height="66" as="geometry" />
         </mxCell>
         <mxCell id="vwcHkfggO_rOS1dEJ4mz-10" value="tasks/{任务编号}/&#xa;        可见光图像 rgb.png&#xa;        红外图像 infrared.png&#xa;        融合图像以 result_filename 为准" style="whiteSpace=wrap;strokeWidth=2;fontSize=16;" vertex="1" parent="1">
           <mxGeometry x="586.1973094170404" y="525" width="227.80269058295966" height="119" as="geometry" />
