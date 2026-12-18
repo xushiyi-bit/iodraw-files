@@ -2530,7 +2530,7 @@
           <mxGeometry x="1232" y="104" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-2" value="对话会话" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="786" y="183" width="124" height="49" as="geometry" />
+          <mxGeometry x="500" y="200" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-3" value="对话消息" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="170" y="200" width="124" height="49" as="geometry" />
