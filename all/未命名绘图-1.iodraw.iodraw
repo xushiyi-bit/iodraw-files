@@ -2216,7 +2216,7 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-1" value="用户账号" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="211" y="104" width="124" height="49" as="geometry" />
+          <mxGeometry x="260" y="380" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-2" value="融合任务" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="600" y="380" width="124" height="49" as="geometry" />
