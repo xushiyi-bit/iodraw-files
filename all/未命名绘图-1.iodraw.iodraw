@@ -1958,7 +1958,7 @@
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-155" value="n" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="wKVHVKMar2TbvxMb7EcN-127">
           <mxGeometry x="-0.0055" relative="1" as="geometry">
-            <mxPoint x="-1" y="-5" as="offset" />
+            <mxPoint x="-1" y="-20" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-13" value="配备" style="rhombus;strokeWidth=2;whiteSpace=wrap;fontSize=15;" vertex="1" parent="1">
