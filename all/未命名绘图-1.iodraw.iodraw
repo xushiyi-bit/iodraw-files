@@ -2234,7 +2234,7 @@
           <mxGeometry x="341" y="860" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-6" value="分析步骤" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="766" y="928" width="124" height="49" as="geometry" />
+          <mxGeometry x="1262" y="620" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="EhcDFymKn04SfxhXKMv5-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="Nn3N4IVtivCYTUCbb_Xh-7" target="Nn3N4IVtivCYTUCbb_Xh-2">
           <mxGeometry relative="1" as="geometry" />
@@ -2336,19 +2336,19 @@
           <mxGeometry x="990.5" y="850" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-28" value="步骤编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="494" y="1026" width="87" height="34" as="geometry" />
+          <mxGeometry x="990" y="718" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-29" value="步骤序号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="632" y="1026" width="87" height="34" as="geometry" />
+          <mxGeometry x="1128" y="718" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-30" value="步骤名称" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="769" y="1026" width="87" height="34" as="geometry" />
+          <mxGeometry x="1265" y="718" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-31" value="执行状态" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="906" y="1026" width="87" height="34" as="geometry" />
+          <mxGeometry x="1402" y="718" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-32" value="执行耗时" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1044" y="1026" width="87" height="34" as="geometry" />
+          <mxGeometry x="1540" y="718" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-33" value="消息编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="153" y="958" width="87" height="34" as="geometry" />
@@ -2357,10 +2357,10 @@
           <mxGeometry x="291" y="958" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-35" value="消息内容" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="428" y="958" width="87" height="34" as="geometry" />
+          <mxGeometry x="150" y="1030" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-36" value="发送时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="565" y="958" width="87" height="34" as="geometry" />
+          <mxGeometry x="287" y="1030" width="87" height="34" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
