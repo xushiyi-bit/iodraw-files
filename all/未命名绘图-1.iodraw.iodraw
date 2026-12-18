@@ -1869,6 +1869,11 @@
             </Array>
           </mxGeometry>
         </mxCell>
+        <mxCell id="wKVHVKMar2TbvxMb7EcN-170" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="wKVHVKMar2TbvxMb7EcN-121">
+          <mxGeometry x="-0.5818" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-4" value="服务工单" style="whiteSpace=wrap;strokeWidth=2;fontStyle=1;fontSize=19;" vertex="1" parent="1">
           <mxGeometry x="-147.5" y="335" width="124" height="49" as="geometry" />
         </mxCell>
@@ -1979,6 +1984,11 @@
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-100" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-12" target="wKVHVKMar2TbvxMb7EcN-4">
           <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wKVHVKMar2TbvxMb7EcN-169" value="n" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="wKVHVKMar2TbvxMb7EcN-100">
+          <mxGeometry x="0.446" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-12" value="担任联系人" style="rhombus;strokeWidth=2;whiteSpace=wrap;fontSize=15;" vertex="1" parent="1">
           <mxGeometry x="-138.25" y="175.5" width="105.5" height="60" as="geometry" />
