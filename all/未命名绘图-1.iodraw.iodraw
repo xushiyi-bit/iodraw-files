@@ -2542,7 +2542,7 @@
           <mxGeometry x="1560" y="928" width="156" height="49" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-6" value="知识文档" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1641" y="378" width="124" height="49" as="geometry" />
+          <mxGeometry x="1124" y="273" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-7" value="知识片段" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1859" y="653" width="124" height="49" as="geometry" />
@@ -2557,13 +2557,13 @@
           <mxGeometry x="837" y="500" width="81" height="81" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-11" value="发起" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="1334" y="500" width="81" height="81" as="geometry" />
+          <mxGeometry x="1210" y="503" width="81" height="81" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-12" value="记录" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="1598" y="774" width="81" height="81" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-13" value="上传" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="1662" y="225" width="81" height="81" as="geometry" />
+          <mxGeometry x="1145" y="120" width="81" height="81" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-14" value="拆分" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="1881" y="500" width="81" height="81" as="geometry" />
@@ -2629,13 +2629,13 @@
           <mxGeometry x="1800" y="1026" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-35" value="文档编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1469" y="523" width="87" height="34" as="geometry" />
+          <mxGeometry x="952" y="418" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-36" value="文档标题" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1606" y="523" width="87" height="34" as="geometry" />
+          <mxGeometry x="1089" y="418" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-37" value="来源类型" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1744" y="523" width="87" height="34" as="geometry" />
+          <mxGeometry x="1227" y="418" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-38" value="片段编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1728" y="798" width="87" height="34" as="geometry" />
