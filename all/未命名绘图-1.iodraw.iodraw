@@ -2533,7 +2533,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-11" value="发起" style="rhombus;strokeWidth=2;whiteSpace=wrap;fontSize=16;" vertex="1" parent="1">
-          <mxGeometry x="380.00140957349555" y="290" width="47" height="45" as="geometry" />
+          <mxGeometry x="380" y="290" width="50" height="45" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-14" value="拆分" style="rhombus;strokeWidth=2;whiteSpace=wrap;fontSize=16;" vertex="1" parent="1">
           <mxGeometry x="734.2086428406003" y="320" width="47" height="45" as="geometry" />
