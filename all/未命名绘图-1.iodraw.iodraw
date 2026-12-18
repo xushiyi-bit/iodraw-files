@@ -3692,14 +3692,11 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="vwcHkfggO_rOS1dEJ4mz-1" value="服务器本地文件" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="667" y="20" width="308" height="457" as="geometry" />
-        </mxCell>
         <mxCell id="vwcHkfggO_rOS1dEJ4mz-4" value="融合任务表 tasks&#xa;        任务编号 id&#xa;        rgb_filename&#xa;        infrared_filename&#xa;        result_filename" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="56" y="55" width="189" height="119" as="geometry" />
         </mxCell>
         <mxCell id="vwcHkfggO_rOS1dEJ4mz-5" value="知识文档表 agent_documents&#xa;        id、suffix&#xa;        仅限用户上传的文档" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="48" y="224" width="205" height="101" as="geometry" />
+          <mxGeometry x="48" y="224" width="189" height="101" as="geometry" />
         </mxCell>
         <mxCell id="vwcHkfggO_rOS1dEJ4mz-6" value="用户反馈表 feedback&#xa;        attachment_name" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="45" y="376" width="211" height="66" as="geometry" />
