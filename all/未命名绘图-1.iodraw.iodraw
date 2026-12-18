@@ -3753,7 +3753,7 @@
           <mxGeometry x="56" y="-20" width="189" height="59" as="geometry" />
         </mxCell>
         <mxCell id="vwcHkfggO_rOS1dEJ4mz-21" value="后端文件定位规则" style="whiteSpace=wrap;strokeWidth=2;fontSize=16;" vertex="1" parent="1">
-          <mxGeometry x="356" y="-29" width="220" height="84" as="geometry" />
+          <mxGeometry x="356" y="-29" width="219" height="70" as="geometry" />
         </mxCell>
         <mxCell id="vwcHkfggO_rOS1dEJ4mz-22" value="服务器本地文件" style="whiteSpace=wrap;strokeWidth=2;fontSize=16;" vertex="1" parent="1">
           <mxGeometry x="690" y="-30" width="254" height="70" as="geometry" />
