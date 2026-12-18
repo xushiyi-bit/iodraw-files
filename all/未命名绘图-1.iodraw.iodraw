@@ -2258,10 +2258,10 @@
           <mxGeometry x="1391" y="774" width="60" height="55" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-14" value="账号编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="100" y="306" width="87" height="34" as="geometry" />
+          <mxGeometry x="160" y="320" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-15" value="用户名" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="237" y="306" width="71" height="34" as="geometry" />
+          <mxGeometry x="270" y="272" width="71" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-16" value="角色" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="359" y="306" width="55" height="34" as="geometry" />
