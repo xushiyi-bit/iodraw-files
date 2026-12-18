@@ -3463,10 +3463,10 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-138" value="对话会话 agent_conversations" style="shape=table;startSize=25;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=1;fontStyle=1;align=center;resizeLast=1;" vertex="1" parent="1">
-          <mxGeometry x="1210" y="428" width="161" height="88" as="geometry" />
+          <mxGeometry x="1180" y="428" width="200" height="88" as="geometry" />
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-139" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="Sod35uCHHm5Qk_fa1b_8-138">
-          <mxGeometry y="25" width="161" height="21" as="geometry" />
+          <mxGeometry y="25" width="200" height="21" as="geometry" />
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-140" value="char" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=2;overflow=hidden;fontSize=11;" vertex="1" parent="Sod35uCHHm5Qk_fa1b_8-139">
           <mxGeometry width="42" height="21" as="geometry">
@@ -3479,12 +3479,12 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-142" value="PK" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=2;overflow=hidden;fontSize=11;" vertex="1" parent="Sod35uCHHm5Qk_fa1b_8-139">
-          <mxGeometry x="118" width="43" height="21" as="geometry">
-            <mxRectangle width="43" height="21" as="alternateBounds" />
+          <mxGeometry x="118" width="82" height="21" as="geometry">
+            <mxRectangle width="82" height="21" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-143" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="Sod35uCHHm5Qk_fa1b_8-138">
-          <mxGeometry y="46" width="161" height="21" as="geometry" />
+          <mxGeometry y="46" width="200" height="21" as="geometry" />
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-144" value="bigint" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=2;overflow=hidden;fontSize=11;" vertex="1" parent="Sod35uCHHm5Qk_fa1b_8-143">
           <mxGeometry width="42" height="21" as="geometry">
@@ -3497,12 +3497,12 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-146" value="FK" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=2;overflow=hidden;fontSize=11;" vertex="1" parent="Sod35uCHHm5Qk_fa1b_8-143">
-          <mxGeometry x="118" width="43" height="21" as="geometry">
-            <mxRectangle width="43" height="21" as="alternateBounds" />
+          <mxGeometry x="118" width="82" height="21" as="geometry">
+            <mxRectangle width="82" height="21" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-147" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="Sod35uCHHm5Qk_fa1b_8-138">
-          <mxGeometry y="67" width="161" height="21" as="geometry" />
+          <mxGeometry y="67" width="200" height="21" as="geometry" />
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-148" value="varchar" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=2;overflow=hidden;fontSize=11;" vertex="1" parent="Sod35uCHHm5Qk_fa1b_8-147">
           <mxGeometry width="42" height="21" as="geometry">
@@ -3515,8 +3515,8 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-150" value="" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=2;overflow=hidden;fontSize=11;" vertex="1" parent="Sod35uCHHm5Qk_fa1b_8-147">
-          <mxGeometry x="118" width="43" height="21" as="geometry">
-            <mxRectangle width="43" height="21" as="alternateBounds" />
+          <mxGeometry x="118" width="82" height="21" as="geometry">
+            <mxRectangle width="82" height="21" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-151" value="agent_messages" style="shape=table;startSize=25;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=1;fontStyle=1;align=center;resizeLast=1;" vertex="1" parent="1">
