@@ -3692,71 +3692,68 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="vwcHkfggO_rOS1dEJ4mz-19" value="" style="group" vertex="1" connectable="0" parent="1">
-          <mxGeometry x="20" y="20" width="955" height="457" as="geometry" />
+        <mxCell id="vwcHkfggO_rOS1dEJ4mz-1" value="服务器本地文件" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="667" y="20" width="308" height="457" as="geometry" />
         </mxCell>
-        <mxCell id="vwcHkfggO_rOS1dEJ4mz-1" value="服务器本地文件" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="vwcHkfggO_rOS1dEJ4mz-19">
-          <mxGeometry x="647" width="308" height="457" as="geometry" />
+        <mxCell id="vwcHkfggO_rOS1dEJ4mz-2" value="后端文件定位规则" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="331" y="38" width="286" height="439" as="geometry" />
         </mxCell>
-        <mxCell id="vwcHkfggO_rOS1dEJ4mz-2" value="后端文件定位规则" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="vwcHkfggO_rOS1dEJ4mz-19">
-          <mxGeometry x="311" y="18" width="286" height="439" as="geometry" />
+        <mxCell id="vwcHkfggO_rOS1dEJ4mz-3" value="MySQL 数据库记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="261" height="457" as="geometry" />
         </mxCell>
-        <mxCell id="vwcHkfggO_rOS1dEJ4mz-3" value="MySQL 数据库记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="vwcHkfggO_rOS1dEJ4mz-19">
-          <mxGeometry width="261" height="457" as="geometry" />
+        <mxCell id="vwcHkfggO_rOS1dEJ4mz-4" value="融合任务表 tasks&#xa;        任务编号 id&#xa;        rgb_filename&#xa;        infrared_filename&#xa;        result_filename" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="56" y="55" width="189" height="119" as="geometry" />
         </mxCell>
-        <mxCell id="vwcHkfggO_rOS1dEJ4mz-4" value="融合任务表 tasks&#xa;        任务编号 id&#xa;        rgb_filename&#xa;        infrared_filename&#xa;        result_filename" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="vwcHkfggO_rOS1dEJ4mz-19">
-          <mxGeometry x="36" y="35" width="189" height="119" as="geometry" />
+        <mxCell id="vwcHkfggO_rOS1dEJ4mz-5" value="知识文档表 agent_documents&#xa;        id、suffix&#xa;        仅限用户上传的文档" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="48" y="224" width="205" height="101" as="geometry" />
         </mxCell>
-        <mxCell id="vwcHkfggO_rOS1dEJ4mz-5" value="知识文档表 agent_documents&#xa;        id、suffix&#xa;        仅限用户上传的文档" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="vwcHkfggO_rOS1dEJ4mz-19">
-          <mxGeometry x="28" y="204" width="205" height="101" as="geometry" />
+        <mxCell id="vwcHkfggO_rOS1dEJ4mz-6" value="用户反馈表 feedback&#xa;        attachment_name" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="45" y="376" width="211" height="66" as="geometry" />
         </mxCell>
-        <mxCell id="vwcHkfggO_rOS1dEJ4mz-6" value="用户反馈表 feedback&#xa;        attachment_name" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="vwcHkfggO_rOS1dEJ4mz-19">
-          <mxGeometry x="25" y="356" width="211" height="66" as="geometry" />
+        <mxCell id="vwcHkfggO_rOS1dEJ4mz-7" value="以任务编号确定子目录&#xa;        按三个文件名字段&#xa;        分别读取原图和融合结果" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="356" y="73" width="236" height="84" as="geometry" />
         </mxCell>
-        <mxCell id="vwcHkfggO_rOS1dEJ4mz-7" value="以任务编号确定子目录&#xa;        按三个文件名字段&#xa;        分别读取原图和融合结果" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="vwcHkfggO_rOS1dEJ4mz-19">
-          <mxGeometry x="336" y="53" width="236" height="84" as="geometry" />
+        <mxCell id="vwcHkfggO_rOS1dEJ4mz-8" value="拼接文档编号和扩展名&#xa;        id + suffix" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="364" y="242" width="220" height="66" as="geometry" />
         </mxCell>
-        <mxCell id="vwcHkfggO_rOS1dEJ4mz-8" value="拼接文档编号和扩展名&#xa;        id + suffix" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="vwcHkfggO_rOS1dEJ4mz-19">
-          <mxGeometry x="344" y="222" width="220" height="66" as="geometry" />
+        <mxCell id="vwcHkfggO_rOS1dEJ4mz-9" value="若附件名非空&#xa;        按该名称查找截图" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="380" y="376" width="189" height="66" as="geometry" />
         </mxCell>
-        <mxCell id="vwcHkfggO_rOS1dEJ4mz-9" value="若附件名非空&#xa;        按该名称查找截图" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="vwcHkfggO_rOS1dEJ4mz-19">
-          <mxGeometry x="360" y="356" width="189" height="66" as="geometry" />
+        <mxCell id="vwcHkfggO_rOS1dEJ4mz-10" value="tasks/{任务编号}/&#xa;        可见光图像 rgb.png&#xa;        红外图像 infrared.png&#xa;        融合图像以 result_filename 为准" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="692" y="55" width="258" height="119" as="geometry" />
         </mxCell>
-        <mxCell id="vwcHkfggO_rOS1dEJ4mz-10" value="tasks/{任务编号}/&#xa;        可见光图像 rgb.png&#xa;        红外图像 infrared.png&#xa;        融合图像以 result_filename 为准" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="vwcHkfggO_rOS1dEJ4mz-19">
-          <mxGeometry x="672" y="35" width="258" height="119" as="geometry" />
+        <mxCell id="vwcHkfggO_rOS1dEJ4mz-11" value="agent-knowledge/uploads/&#xa;        {文档编号}{扩展名}" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="694" y="242" width="254" height="66" as="geometry" />
         </mxCell>
-        <mxCell id="vwcHkfggO_rOS1dEJ4mz-11" value="agent-knowledge/uploads/&#xa;        {文档编号}{扩展名}" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="vwcHkfggO_rOS1dEJ4mz-19">
-          <mxGeometry x="674" y="222" width="254" height="66" as="geometry" />
+        <mxCell id="vwcHkfggO_rOS1dEJ4mz-12" value="feedback/&#xa;        {attachment_name}" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="719" y="376" width="203" height="66" as="geometry" />
         </mxCell>
-        <mxCell id="vwcHkfggO_rOS1dEJ4mz-12" value="feedback/&#xa;        {attachment_name}" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="vwcHkfggO_rOS1dEJ4mz-19">
-          <mxGeometry x="699" y="356" width="203" height="66" as="geometry" />
-        </mxCell>
-        <mxCell id="vwcHkfggO_rOS1dEJ4mz-13" value="" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.49;rounded=0;" edge="1" parent="vwcHkfggO_rOS1dEJ4mz-19" source="vwcHkfggO_rOS1dEJ4mz-4" target="vwcHkfggO_rOS1dEJ4mz-7">
+        <mxCell id="vwcHkfggO_rOS1dEJ4mz-13" value="" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.49;rounded=0;" edge="1" parent="1" source="vwcHkfggO_rOS1dEJ4mz-4" target="vwcHkfggO_rOS1dEJ4mz-7">
           <mxGeometry relative="1" as="geometry">
             <Array as="points" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="vwcHkfggO_rOS1dEJ4mz-14" value="" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.49;entryX=0;entryY=0.5;rounded=0;" edge="1" parent="vwcHkfggO_rOS1dEJ4mz-19" source="vwcHkfggO_rOS1dEJ4mz-7" target="vwcHkfggO_rOS1dEJ4mz-10">
+        <mxCell id="vwcHkfggO_rOS1dEJ4mz-14" value="" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.49;entryX=0;entryY=0.5;rounded=0;" edge="1" parent="1" source="vwcHkfggO_rOS1dEJ4mz-7" target="vwcHkfggO_rOS1dEJ4mz-10">
           <mxGeometry relative="1" as="geometry">
             <Array as="points" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="vwcHkfggO_rOS1dEJ4mz-15" value="" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" edge="1" parent="vwcHkfggO_rOS1dEJ4mz-19" source="vwcHkfggO_rOS1dEJ4mz-5" target="vwcHkfggO_rOS1dEJ4mz-8">
+        <mxCell id="vwcHkfggO_rOS1dEJ4mz-15" value="" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" edge="1" parent="1" source="vwcHkfggO_rOS1dEJ4mz-5" target="vwcHkfggO_rOS1dEJ4mz-8">
           <mxGeometry relative="1" as="geometry">
             <Array as="points" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="vwcHkfggO_rOS1dEJ4mz-16" value="" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" edge="1" parent="vwcHkfggO_rOS1dEJ4mz-19" source="vwcHkfggO_rOS1dEJ4mz-8" target="vwcHkfggO_rOS1dEJ4mz-11">
+        <mxCell id="vwcHkfggO_rOS1dEJ4mz-16" value="" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" edge="1" parent="1" source="vwcHkfggO_rOS1dEJ4mz-8" target="vwcHkfggO_rOS1dEJ4mz-11">
           <mxGeometry relative="1" as="geometry">
             <Array as="points" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="vwcHkfggO_rOS1dEJ4mz-17" value="" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.49;entryX=0;entryY=0.49;rounded=0;" edge="1" parent="vwcHkfggO_rOS1dEJ4mz-19" source="vwcHkfggO_rOS1dEJ4mz-6" target="vwcHkfggO_rOS1dEJ4mz-9">
+        <mxCell id="vwcHkfggO_rOS1dEJ4mz-17" value="" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.49;entryX=0;entryY=0.49;rounded=0;" edge="1" parent="1" source="vwcHkfggO_rOS1dEJ4mz-6" target="vwcHkfggO_rOS1dEJ4mz-9">
           <mxGeometry relative="1" as="geometry">
             <Array as="points" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="vwcHkfggO_rOS1dEJ4mz-18" value="" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.49;entryX=0;entryY=0.49;rounded=0;" edge="1" parent="vwcHkfggO_rOS1dEJ4mz-19" source="vwcHkfggO_rOS1dEJ4mz-9" target="vwcHkfggO_rOS1dEJ4mz-12">
+        <mxCell id="vwcHkfggO_rOS1dEJ4mz-18" value="" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.49;entryX=0;entryY=0.49;rounded=0;" edge="1" parent="1" source="vwcHkfggO_rOS1dEJ4mz-9" target="vwcHkfggO_rOS1dEJ4mz-12">
           <mxGeometry relative="1" as="geometry">
             <Array as="points" />
           </mxGeometry>
