@@ -1814,7 +1814,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="6n_Ia1D2g2eq5xu0Jvfy" name="第 8 页">
-    <mxGraphModel dx="1577" dy="1859" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1335" dy="1636" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -2000,7 +2000,7 @@
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-165" value="n" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="wKVHVKMar2TbvxMb7EcN-133">
           <mxGeometry x="0.3553" relative="1" as="geometry">
-            <mxPoint x="12" y="-4" as="offset" />
+            <mxPoint x="12" y="-12" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-15" value="执行巡检" style="rhombus;strokeWidth=2;whiteSpace=wrap;fontSize=15;" vertex="1" parent="1">
