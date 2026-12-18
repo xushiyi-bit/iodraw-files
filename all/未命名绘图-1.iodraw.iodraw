@@ -1875,7 +1875,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-5" value="设备" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="422.5" y="235.5" width="92" height="49" as="geometry" />
+          <mxGeometry x="400" y="235.5" width="92" height="49" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-134" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-6" target="wKVHVKMar2TbvxMb7EcN-36">
           <mxGeometry relative="1" as="geometry" />
@@ -1947,7 +1947,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-13" value="配备" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="304" y="230" width="75" height="60" as="geometry" />
+          <mxGeometry x="282" y="230" width="75" height="60" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-125" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;endArrow=none;endFill=0;curved=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-14" target="wKVHVKMar2TbvxMb7EcN-5">
           <mxGeometry relative="1" as="geometry" />
@@ -2019,16 +2019,16 @@
           <mxGeometry x="-260" y="409.25" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-30" value="设备编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="560" y="173" width="87" height="34" as="geometry" />
+          <mxGeometry x="540" y="174.62" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-31" value="设备名称" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="560" y="219" width="87" height="34" as="geometry" />
+          <mxGeometry x="540" y="220.62" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-32" value="设备类型" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="560" y="264" width="87" height="34" as="geometry" />
+          <mxGeometry x="540" y="265.62" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-33" value="设备状态" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="560" y="309.75" width="87" height="34" as="geometry" />
+          <mxGeometry x="540" y="311.37" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-34" value="巡检编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="550" y="436.5" width="87" height="34" as="geometry" />
