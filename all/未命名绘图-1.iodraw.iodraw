@@ -2039,7 +2039,7 @@
         <mxCell id="wKVHVKMar2TbvxMb7EcN-39" value="维护时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="304" y="426" width="87" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="wKVHVKMar2TbvxMb7EcN-139" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-40" target="wKVHVKMar2TbvxMb7EcN-8">
+        <mxCell id="wKVHVKMar2TbvxMb7EcN-139" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-40" target="wKVHVKMar2TbvxMb7EcN-8">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-40" value="公告编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
@@ -2051,13 +2051,13 @@
         <mxCell id="wKVHVKMar2TbvxMb7EcN-41" value="公告标题" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="130" y="-10" width="87" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="wKVHVKMar2TbvxMb7EcN-140" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-42" target="wKVHVKMar2TbvxMb7EcN-8">
+        <mxCell id="wKVHVKMar2TbvxMb7EcN-140" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-42" target="wKVHVKMar2TbvxMb7EcN-8">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-42" value="公告类型" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry y="50" width="87" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="wKVHVKMar2TbvxMb7EcN-141" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-43" target="wKVHVKMar2TbvxMb7EcN-8">
+        <mxCell id="wKVHVKMar2TbvxMb7EcN-141" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-43" target="wKVHVKMar2TbvxMb7EcN-8">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-43" value="发布状态" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
