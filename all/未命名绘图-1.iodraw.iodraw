@@ -1983,10 +1983,10 @@
           <mxGeometry x="-260" y="409.25" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-30" value="设备编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="550" y="173" width="87" height="34" as="geometry" />
+          <mxGeometry x="560" y="173" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-31" value="设备名称" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="688" y="298" width="87" height="34" as="geometry" />
+          <mxGeometry x="560" y="241.75" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-32" value="设备类型" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="825" y="298" width="87" height="34" as="geometry" />
