@@ -1814,7 +1814,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="6n_Ia1D2g2eq5xu0Jvfy" name="第 8 页">
-    <mxGraphModel dx="1305" dy="1608" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1577" dy="1859" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -2190,13 +2190,13 @@
           <mxGeometry y="100.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-44" value="版本编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fontStyle=4;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="560" width="87" height="34" as="geometry" />
+          <mxGeometry x="540" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-45" value="版本号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="570" y="53.5" width="71" height="34" as="geometry" />
+          <mxGeometry x="550" y="53.5" width="71" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-46" value="公告正文" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="560" y="110" width="87" height="34" as="geometry" />
+          <mxGeometry x="540" y="110" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-126" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;curved=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-14" target="wKVHVKMar2TbvxMb7EcN-6">
           <mxGeometry relative="1" as="geometry">
