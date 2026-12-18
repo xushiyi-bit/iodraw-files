@@ -1896,6 +1896,9 @@
         <mxCell id="wKVHVKMar2TbvxMb7EcN-24" value="人员编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="-252" y="104" width="87" height="34" as="geometry" />
         </mxCell>
+        <mxCell id="wKVHVKMar2TbvxMb7EcN-98" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-25" target="wKVHVKMar2TbvxMb7EcN-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-25" value="姓名" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="-220" y="160" width="55" height="34" as="geometry" />
         </mxCell>
