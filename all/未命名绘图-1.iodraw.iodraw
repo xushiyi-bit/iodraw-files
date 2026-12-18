@@ -2650,6 +2650,9 @@
         <mxCell id="v8IX042lcL0m-cph0QqG-8" value="创建" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="394" y="174" width="45" height="44" as="geometry" />
         </mxCell>
+        <mxCell id="v8IX042lcL0m-cph0QqG-101" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="v8IX042lcL0m-cph0QqG-9" target="v8IX042lcL0m-cph0QqG-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-9" value="包含" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="176" y="174" width="45" height="44" as="geometry" />
         </mxCell>
