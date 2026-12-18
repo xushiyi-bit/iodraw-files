@@ -2527,7 +2527,7 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="v8IX042lcL0m-cph0QqG-1" value="用户账号" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="823" y="203" width="124" height="49" as="geometry" />
+          <mxGeometry x="815.5" y="206" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-2" value="对话会话" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="500" y="200" width="124" height="49" as="geometry" />
@@ -2575,7 +2575,7 @@
           <mxGeometry x="857" y="119" width="71" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-17" value="角色" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="978" y="119" width="55" height="34" as="geometry" />
+          <mxGeometry x="782" y="294" width="55" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-18" value="会话编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="450" y="119" width="87" height="34" as="geometry" />
