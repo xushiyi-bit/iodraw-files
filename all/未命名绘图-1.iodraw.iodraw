@@ -1822,7 +1822,7 @@
           <mxGeometry x="1260" y="104" width="92" height="49" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-2" value="用户账号" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="-140" y="560" width="124" height="49" as="geometry" />
+          <mxGeometry x="-156" y="560" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-96" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-3" target="wKVHVKMar2TbvxMb7EcN-12">
           <mxGeometry relative="1" as="geometry" />
@@ -1912,16 +1912,16 @@
           <mxGeometry x="-220" y="160" width="55" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-26" value="工单编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="-252" y="290" width="87" height="34" as="geometry" />
+          <mxGeometry x="-260" y="290" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-27" value="工单类型" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="-252" y="335" width="87" height="34" as="geometry" />
+          <mxGeometry x="-260" y="335" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-28" value="工单标题" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="-252" y="379" width="87" height="34" as="geometry" />
+          <mxGeometry x="-260" y="379" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-29" value="处理状态" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="-252" y="423.5" width="87" height="34" as="geometry" />
+          <mxGeometry x="-260" y="423.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-30" value="设备编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="969" y="587" width="87" height="34" as="geometry" />
