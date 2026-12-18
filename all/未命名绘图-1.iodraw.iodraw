@@ -2584,7 +2584,7 @@
           <mxGeometry x="587" y="119" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-20" value="创建时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="804" y="328" width="87" height="34" as="geometry" />
+          <mxGeometry x="450" y="294" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-21" value="消息编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="120" y="119" width="87" height="34" as="geometry" />
