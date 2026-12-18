@@ -2257,7 +2257,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-4" value="视觉记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="365.51697702539303" y="647.5" width="121.45102781136639" height="49" as="geometry" />
+          <mxGeometry x="352.776977025393" y="647.5" width="121.45102781136639" height="49" as="geometry" />
         </mxCell>
         <mxCell id="EhcDFymKn04SfxhXKMv5-24" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="Nn3N4IVtivCYTUCbb_Xh-5" target="Nn3N4IVtivCYTUCbb_Xh-13">
           <mxGeometry relative="1" as="geometry" />
