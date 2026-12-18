@@ -2139,7 +2139,7 @@
           <mxGeometry x="731.4205186020292" y="718.35" width="79.44757609921083" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-37" value="维护编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fontStyle=4;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="247.42953776775647" y="652.25" width="79.44757609921083" height="34" as="geometry" />
+          <mxGeometry x="277.56953776775646" y="652.25" width="79.44757609921083" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-38" value="维护内容" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="384.86471251409245" y="652.25" width="79.44757609921083" height="34" as="geometry" />
