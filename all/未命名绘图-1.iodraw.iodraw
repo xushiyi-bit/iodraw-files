@@ -2395,10 +2395,10 @@
           <mxGeometry x="693.5" y="425.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-24" value="记录编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="310" y="749.63" width="87" height="34" as="geometry" />
+          <mxGeometry x="309" y="720" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-25" value="事件标题" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="355" y="790.63" width="87" height="34" as="geometry" />
+          <mxGeometry x="355" y="783.63" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-26" value="风险等级" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="470" y="783.63" width="87" height="34" as="geometry" />
