@@ -2275,11 +2275,14 @@
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-19" value="任务状态" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="618" y="260" width="88" height="34" as="geometry" />
         </mxCell>
+        <mxCell id="EhcDFymKn04SfxhXKMv5-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Nn3N4IVtivCYTUCbb_Xh-20" target="Nn3N4IVtivCYTUCbb_Xh-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-20" value="任务进度" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="724" y="260" width="88" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-21" value="结果文件名" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="746" y="310" width="103" height="34" as="geometry" />
+          <mxGeometry x="761" y="320" width="103" height="34" as="geometry" />
         </mxCell>
         <mxCell id="EhcDFymKn04SfxhXKMv5-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="Nn3N4IVtivCYTUCbb_Xh-22" target="Nn3N4IVtivCYTUCbb_Xh-3">
           <mxGeometry relative="1" as="geometry" />
