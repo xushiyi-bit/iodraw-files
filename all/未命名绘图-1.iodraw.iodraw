@@ -1857,6 +1857,9 @@
         <mxCell id="wKVHVKMar2TbvxMb7EcN-6" value="设备巡检记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="743" y="733" width="156" height="49" as="geometry" />
         </mxCell>
+        <mxCell id="wKVHVKMar2TbvxMb7EcN-117" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-7" target="wKVHVKMar2TbvxMb7EcN-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-7" value="设备维护记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="130" y="335" width="156" height="49" as="geometry" />
         </mxCell>
@@ -1901,6 +1904,9 @@
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-16" value="产生" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="310" y="329.5" width="75" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wKVHVKMar2TbvxMb7EcN-115" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-17" target="wKVHVKMar2TbvxMb7EcN-7">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-17" value="关联" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="20" y="329.5" width="75" height="60" as="geometry" />
