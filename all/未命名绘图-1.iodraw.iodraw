@@ -2234,7 +2234,7 @@
           <mxGeometry x="291" y="693" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-6" value="分析步骤" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1033" y="705" width="124" height="49" as="geometry" />
+          <mxGeometry x="919" y="693" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="EhcDFymKn04SfxhXKMv5-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="Nn3N4IVtivCYTUCbb_Xh-7" target="Nn3N4IVtivCYTUCbb_Xh-2">
           <mxGeometry relative="1" as="geometry" />
@@ -2336,7 +2336,7 @@
           <mxGeometry x="740" y="780" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-28" value="步骤编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1181" y="640" width="87" height="34" as="geometry" />
+          <mxGeometry x="1080" y="650" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-29" value="步骤序号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="899" y="803" width="87" height="34" as="geometry" />
