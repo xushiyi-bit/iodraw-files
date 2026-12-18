@@ -2548,7 +2548,7 @@
           <mxGeometry x="1859" y="653" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-8" value="创建" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="674" y="190" width="60" height="60" as="geometry" />
+          <mxGeometry x="650" y="195.5" width="60" height="60" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-9" value="包含" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="354" y="194.5" width="60" height="60" as="geometry" />
