@@ -1969,7 +1969,7 @@
           <mxGeometry x="8" y="426" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-38" value="维护内容" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="240" y="575" width="87" height="34" as="geometry" />
+          <mxGeometry x="164.5" y="426" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-39" value="维护时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="519" y="575" width="87" height="34" as="geometry" />
