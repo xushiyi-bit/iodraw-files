@@ -2532,6 +2532,9 @@
         <mxCell id="v8IX042lcL0m-cph0QqG-92" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="v8IX042lcL0m-cph0QqG-5" target="v8IX042lcL0m-cph0QqG-12">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="v8IX042lcL0m-cph0QqG-116" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="v8IX042lcL0m-cph0QqG-5" target="v8IX042lcL0m-cph0QqG-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-5" value="工具调用记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="-31.3" y="440" width="156" height="49" as="geometry" />
         </mxCell>
@@ -2580,6 +2583,9 @@
         <mxCell id="v8IX042lcL0m-cph0QqG-30" value="响应耗时" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="460" y="529" width="87" height="34" as="geometry" />
         </mxCell>
+        <mxCell id="v8IX042lcL0m-cph0QqG-114" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="v8IX042lcL0m-cph0QqG-31" target="v8IX042lcL0m-cph0QqG-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-31" value="调用编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="-65.3" y="366" width="87" height="34" as="geometry" />
         </mxCell>
@@ -2588,6 +2594,9 @@
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-32" value="工具名称" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="71.7" y="366" width="87" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="v8IX042lcL0m-cph0QqG-115" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="v8IX042lcL0m-cph0QqG-33" target="v8IX042lcL0m-cph0QqG-5">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-33" value="调用状态" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="-68.13" y="529" width="87" height="34" as="geometry" />
