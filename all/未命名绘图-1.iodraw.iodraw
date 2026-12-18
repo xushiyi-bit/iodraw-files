@@ -2533,7 +2533,7 @@
           <mxGeometry x="464" y="201" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-3" value="对话消息" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="170" y="200" width="124" height="49" as="geometry" />
+          <mxGeometry x="180" y="201" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-4" value="Agent 运行记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1143" y="653" width="171" height="49" as="geometry" />
@@ -2548,7 +2548,7 @@
           <mxGeometry x="1859" y="653" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-8" value="创建" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="650" y="195.5" width="60" height="60" as="geometry" />
+          <mxGeometry x="638" y="196" width="60" height="60" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-9" value="包含" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="354" y="194.5" width="60" height="60" as="geometry" />
@@ -2587,16 +2587,16 @@
           <mxGeometry x="414" y="295" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-21" value="消息编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="120" y="119" width="87" height="34" as="geometry" />
+          <mxGeometry x="130" y="120" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-22" value="消息角色" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="257" y="119" width="87" height="34" as="geometry" />
+          <mxGeometry x="267" y="120" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-23" value="消息内容" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="120" y="294" width="87" height="34" as="geometry" />
+          <mxGeometry x="130" y="295" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-24" value="发送时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="257" y="294" width="87" height="34" as="geometry" />
+          <mxGeometry x="267" y="295" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-25" value="运行编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="772" y="798" width="87" height="34" as="geometry" />
