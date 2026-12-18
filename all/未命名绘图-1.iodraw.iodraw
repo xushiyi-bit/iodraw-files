@@ -2067,7 +2067,7 @@
           <mxGeometry x="566" y="-10" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-45" value="版本号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="566" y="44.5" width="71" height="34" as="geometry" />
+          <mxGeometry x="566" y="50" width="71" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-46" value="公告正文" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="566" y="110" width="87" height="34" as="geometry" />
