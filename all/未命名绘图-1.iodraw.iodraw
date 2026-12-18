@@ -1970,8 +1970,11 @@
         <mxCell id="wKVHVKMar2TbvxMb7EcN-18" value="发布" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="170.5" y="129" width="75" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="wKVHVKMar2TbvxMb7EcN-137" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-19" target="wKVHVKMar2TbvxMb7EcN-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-19" value="包含" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="320" y="40.5" width="75" height="60" as="geometry" />
+          <mxGeometry x="310" y="40.5" width="75" height="60" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-20" value="小区编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="70" y="173" width="87" height="34" as="geometry" />
@@ -2061,7 +2064,7 @@
           <mxGeometry x="304" y="-11" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-44" value="版本编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="620" y="-151" width="87" height="34" as="geometry" />
+          <mxGeometry x="560" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-45" value="版本号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="895" y="-151" width="71" height="34" as="geometry" />
