@@ -2379,13 +2379,13 @@
           <mxGeometry x="61.5" y="664.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-34" value="消息角色" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="199.5" y="664.5" width="87" height="34" as="geometry" />
+          <mxGeometry x="199.5" y="780" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-35" value="消息内容" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="58.5" y="736.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-36" value="发送时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="195.5" y="736.5" width="87" height="34" as="geometry" />
+          <mxGeometry x="343" y="800" width="87" height="34" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
