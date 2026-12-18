@@ -1863,10 +1863,10 @@
           <mxGeometry x="-156" y="335" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-5" value="设备" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1260" y="426" width="92" height="49" as="geometry" />
+          <mxGeometry x="933" y="-85.25" width="92" height="49" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-6" value="设备巡检记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="743" y="733" width="156" height="49" as="geometry" />
+          <mxGeometry x="416" y="221.75" width="156" height="49" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-117" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-7" target="wKVHVKMar2TbvxMb7EcN-16">
           <mxGeometry relative="1" as="geometry" />
@@ -1917,7 +1917,7 @@
           <mxGeometry x="310" y="230" width="75" height="60" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-14" value="产生" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="1519" y="564" width="75" height="60" as="geometry" />
+          <mxGeometry x="1192" y="52.75" width="75" height="60" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-15" value="执行巡检" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="170.5" y="509.5" width="75" height="60" as="geometry" />
@@ -1974,25 +1974,25 @@
           <mxGeometry x="-260" y="409.25" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-30" value="设备编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="969" y="587" width="87" height="34" as="geometry" />
+          <mxGeometry x="642" y="75.75" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-31" value="设备名称" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1107" y="587" width="87" height="34" as="geometry" />
+          <mxGeometry x="780" y="75.75" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-32" value="设备类型" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1244" y="587" width="87" height="34" as="geometry" />
+          <mxGeometry x="917" y="75.75" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-33" value="设备状态" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1382" y="587" width="87" height="34" as="geometry" />
+          <mxGeometry x="1055" y="75.75" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-34" value="巡检编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="690" y="832" width="87" height="34" as="geometry" />
+          <mxGeometry x="363" y="320.75" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-35" value="巡检结果" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="969" y="832" width="87" height="34" as="geometry" />
+          <mxGeometry x="642" y="320.75" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-36" value="巡检时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="827" y="832" width="87" height="34" as="geometry" />
+          <mxGeometry x="500" y="320.75" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-37" value="维护编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="14" y="426" width="87" height="34" as="geometry" />
@@ -2039,63 +2039,63 @@
         <mxCell id="wKVHVKMar2TbvxMb7EcN-65" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.7;entryX=0.51;entryY=0;rounded=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-5" target="wKVHVKMar2TbvxMb7EcN-30">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="1013" y="511" />
+              <mxPoint x="686" y="-0.25" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-66" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.87;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-5" target="wKVHVKMar2TbvxMb7EcN-31">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="1151" y="511" />
+              <mxPoint x="824" y="-0.25" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-67" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.42;exitY=1;entryX=0.51;entryY=0;rounded=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-5" target="wKVHVKMar2TbvxMb7EcN-32">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="1288" y="511" />
+              <mxPoint x="961" y="-0.25" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-68" value="" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.98;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-5" target="wKVHVKMar2TbvxMb7EcN-33">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="1425" y="511" />
+              <mxPoint x="1098" y="-0.25" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-69" value="1" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.73;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-5" target="wKVHVKMar2TbvxMb7EcN-14">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="1559" y="511" />
+              <mxPoint x="1232" y="-0.25" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-70" value="n" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=1;entryY=0.37;rounded=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-14" target="wKVHVKMar2TbvxMb7EcN-6">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="1559" y="697" />
+              <mxPoint x="1232" y="185.75" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-73" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.22;exitY=0.99;entryX=0.5;entryY=-0.01;rounded=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-6" target="wKVHVKMar2TbvxMb7EcN-34">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="734" y="807" />
+              <mxPoint x="407" y="295.75" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-74" value="" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.9;entryX=0.51;entryY=-0.01;rounded=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-6" target="wKVHVKMar2TbvxMb7EcN-35">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="1013" y="807" />
+              <mxPoint x="686" y="295.75" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-75" value="" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.73;entryX=0.5;entryY=-0.01;rounded=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-6" target="wKVHVKMar2TbvxMb7EcN-36">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="1151" y="807" />
+              <mxPoint x="824" y="295.75" />
             </Array>
           </mxGeometry>
         </mxCell>
