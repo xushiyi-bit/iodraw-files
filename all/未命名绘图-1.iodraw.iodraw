@@ -3702,10 +3702,10 @@
           <mxGeometry x="14" y="780" width="189" height="66" as="geometry" />
         </mxCell>
         <mxCell id="vwcHkfggO_rOS1dEJ4mz-7" value="以任务编号确定子目录&#xa;        按三个文件名字段&#xa;        分别读取原图和融合结果" style="whiteSpace=wrap;strokeWidth=2;fontSize=16;" vertex="1" parent="1">
-          <mxGeometry x="284.8520179372197" y="525" width="197.30941704035874" height="119" as="geometry" />
+          <mxGeometry x="305.1020179372197" y="525" width="197.30941704035874" height="119" as="geometry" />
         </mxCell>
         <mxCell id="vwcHkfggO_rOS1dEJ4mz-8" value="拼接文档编号和扩展名&#xa;        id + suffix" style="whiteSpace=wrap;strokeWidth=2;fontSize=16;" vertex="1" parent="1">
-          <mxGeometry x="284.8520179372197" y="662" width="197.30941704035874" height="101" as="geometry" />
+          <mxGeometry x="305.1020179372197" y="662" width="197.30941704035874" height="101" as="geometry" />
         </mxCell>
         <mxCell id="vwcHkfggO_rOS1dEJ4mz-9" value="若附件名非空&#xa;        按该名称查找截图" style="whiteSpace=wrap;strokeWidth=2;fontSize=16;" vertex="1" parent="1">
           <mxGeometry x="283.0582959641256" y="780" width="197.30941704035874" height="66" as="geometry" />
