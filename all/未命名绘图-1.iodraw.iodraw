@@ -2554,16 +2554,16 @@
           <mxGeometry x="354" y="194.5" width="60" height="60" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-10" value="产生" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="837" y="500" width="81" height="81" as="geometry" />
+          <mxGeometry x="837" y="500" width="81" height="60" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-11" value="发起" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="1210" y="503" width="81" height="81" as="geometry" />
+          <mxGeometry x="1210" y="503" width="81" height="60" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-12" value="记录" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="1598" y="774" width="81" height="81" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-13" value="上传" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="1145" y="120" width="81" height="81" as="geometry" />
+          <mxGeometry x="1145" y="120" width="81" height="60" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-14" value="拆分" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="1881" y="500" width="81" height="81" as="geometry" />
