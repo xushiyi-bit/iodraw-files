@@ -2545,7 +2545,7 @@
           <mxGeometry x="1598" y="774" width="81" height="81" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-14" value="拆分" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="725.6500000000001" y="330" width="81" height="81" as="geometry" />
+          <mxGeometry x="725.6500000000001" y="330" width="45" height="81" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-25" value="运行编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="772" y="798" width="87" height="34" as="geometry" />
