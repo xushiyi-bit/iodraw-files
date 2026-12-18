@@ -1855,7 +1855,7 @@
           <mxGeometry x="743" y="733" width="156" height="49" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-7" value="设备维护记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="137" y="442" width="156" height="49" as="geometry" />
+          <mxGeometry x="130" y="335" width="156" height="49" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-103" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-8" target="wKVHVKMar2TbvxMb7EcN-18">
           <mxGeometry relative="1" as="geometry" />
@@ -1897,7 +1897,7 @@
           <mxGeometry x="702" y="527" width="75" height="60" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-16" value="产生" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="380" y="369" width="75" height="60" as="geometry" />
+          <mxGeometry x="310" y="329.5" width="75" height="60" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-17" value="关联" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="20" y="329.5" width="75" height="60" as="geometry" />
@@ -1966,7 +1966,7 @@
           <mxGeometry x="827" y="832" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-37" value="维护编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="84" y="541" width="87" height="34" as="geometry" />
+          <mxGeometry x="8" y="426" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-38" value="维护内容" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="240" y="575" width="87" height="34" as="geometry" />
