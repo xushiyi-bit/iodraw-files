@@ -2548,7 +2548,7 @@
           <mxGeometry x="1859" y="653" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-8" value="创建" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="807" y="30" width="81" height="81" as="geometry" />
+          <mxGeometry x="674" y="190" width="81" height="81" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-9" value="包含" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="360" y="184" width="81" height="81" as="geometry" />
@@ -2646,38 +2646,10 @@
         <mxCell id="v8IX042lcL0m-cph0QqG-40" value="片段内容" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="2003" y="798" width="87" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="v8IX042lcL0m-cph0QqG-41" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0.01;entryY=-0.01;rounded=0;" edge="1" parent="1" source="v8IX042lcL0m-cph0QqG-15" target="v8IX042lcL0m-cph0QqG-1">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1172" y="79" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="v8IX042lcL0m-cph0QqG-42" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0.53;entryY=-0.01;rounded=0;" edge="1" parent="1" source="v8IX042lcL0m-cph0QqG-16" target="v8IX042lcL0m-cph0QqG-1">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1302" y="79" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="v8IX042lcL0m-cph0QqG-43" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.51;exitY=0.99;entryX=0.98;entryY=-0.01;rounded=0;" edge="1" parent="1" source="v8IX042lcL0m-cph0QqG-17" target="v8IX042lcL0m-cph0QqG-1">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1415" y="79" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-56" value="n" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0;entryY=0.2;rounded=0;" edge="1" parent="1" source="v8IX042lcL0m-cph0QqG-10" target="v8IX042lcL0m-cph0QqG-4">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="877" y="617" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="v8IX042lcL0m-cph0QqG-57" value="1" style="curved=1;startArrow=none;endArrow=block;exitX=0.76;exitY=0.99;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="v8IX042lcL0m-cph0QqG-1" target="v8IX042lcL0m-cph0QqG-11">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1375" y="189" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -2765,13 +2737,6 @@
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="1844" y="1001" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="v8IX042lcL0m-cph0QqG-71" value="1" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.68;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="v8IX042lcL0m-cph0QqG-1" target="v8IX042lcL0m-cph0QqG-13">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1703" y="189" />
             </Array>
           </mxGeometry>
         </mxCell>
