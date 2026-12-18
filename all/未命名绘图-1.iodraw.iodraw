@@ -2022,10 +2022,10 @@
           <mxGeometry x="550" y="436.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-35" value="巡检结果" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="560" y="580" width="87" height="34" as="geometry" />
+          <mxGeometry x="550" y="535.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-36" value="巡检时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="560" y="522.5" width="87" height="34" as="geometry" />
+          <mxGeometry x="550" y="483.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-37" value="维护编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="14" y="426" width="87" height="34" as="geometry" />
