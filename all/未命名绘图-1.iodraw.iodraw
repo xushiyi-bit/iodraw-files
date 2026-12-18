@@ -2139,13 +2139,13 @@
           <mxGeometry x="731.4205186020292" y="718.35" width="79.44757609921083" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-37" value="维护编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fontStyle=4;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="293.5495377677565" y="652.25" width="79.44757609921083" height="34" as="geometry" />
+          <mxGeometry x="301.30953776775647" y="639.25" width="79.44757609921083" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-38" value="维护内容" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="401.29471251409245" y="652.25" width="79.44757609921083" height="34" as="geometry" />
+          <mxGeometry x="401.29471251409245" y="639.25" width="79.44757609921083" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-39" value="维护时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="512.2547914317926" y="652.25" width="79.44757609921083" height="34" as="geometry" />
+          <mxGeometry x="499.4747914317926" y="639.25" width="79.44757609921083" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-139" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-40" target="wKVHVKMar2TbvxMb7EcN-8">
           <mxGeometry relative="1" as="geometry" />
