@@ -2276,7 +2276,7 @@
           <mxGeometry x="618" y="260" width="88" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-20" value="任务进度" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="814" y="191" width="88" height="34" as="geometry" />
+          <mxGeometry x="724" y="260" width="88" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-21" value="结果文件名" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="952" y="191" width="103" height="34" as="geometry" />
