@@ -2257,7 +2257,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-4" value="视觉记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="366.496977025393" y="656.25" width="121.45102781136639" height="49" as="geometry" />
+          <mxGeometry x="353.046977025393" y="647" width="121.45102781136639" height="49" as="geometry" />
         </mxCell>
         <mxCell id="EhcDFymKn04SfxhXKMv5-24" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="Nn3N4IVtivCYTUCbb_Xh-5" target="Nn3N4IVtivCYTUCbb_Xh-13">
           <mxGeometry relative="1" as="geometry" />
@@ -2324,18 +2324,18 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-12" value="包含" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="520.2696493349456" y="653.25" width="58.76662636033857" height="55" as="geometry" />
+          <mxGeometry x="506.8196493349456" y="644" width="58.76662636033857" height="55" as="geometry" />
         </mxCell>
         <mxCell id="EhcDFymKn04SfxhXKMv5-20" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;endArrow=none;endFill=0;edgeStyle=orthogonalEdgeStyle;curved=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="Nn3N4IVtivCYTUCbb_Xh-13" target="Nn3N4IVtivCYTUCbb_Xh-4">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="408.61305925030234" y="630" as="targetPoint" />
+            <mxPoint x="395.16305925030235" y="620.75" as="targetPoint" />
             <Array as="points">
-              <mxPoint x="366.496977025393" y="681" />
+              <mxPoint x="353.046977025393" y="671.75" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-13" value="关联" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="273.4498186215236" y="653.75" width="58.76662636033857" height="55" as="geometry" />
+          <mxGeometry x="259.9998186215236" y="644.5" width="58.76662636033857" height="55" as="geometry" />
         </mxCell>
         <mxCell id="EhcDFymKn04SfxhXKMv5-8" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="Nn3N4IVtivCYTUCbb_Xh-14" target="Nn3N4IVtivCYTUCbb_Xh-1">
           <mxGeometry relative="1" as="geometry" />
@@ -2395,16 +2395,16 @@
           <mxGeometry x="688.2442563482467" y="435.5" width="85.21160822249092" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-24" value="记录编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="311.64812575574365" y="730" width="85.21160822249092" height="34" as="geometry" />
+          <mxGeometry x="298.19812575574366" y="720.75" width="85.21160822249092" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-25" value="事件标题" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="356.70253929866993" y="793.63" width="85.21160822249092" height="34" as="geometry" />
+          <mxGeometry x="343.25253929866994" y="784.38" width="85.21160822249092" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-26" value="风险等级" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="469.3385731559855" y="793.63" width="85.21160822249092" height="34" as="geometry" />
+          <mxGeometry x="455.8885731559855" y="784.38" width="85.21160822249092" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-27" value="记录状态" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="495.2938331318017" y="730" width="85.21160822249092" height="34" as="geometry" />
+          <mxGeometry x="481.8438331318017" y="720.75" width="85.21160822249092" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-28" value="步骤编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="733.788391777509" y="534.13" width="85.21160822249092" height="34" as="geometry" />
