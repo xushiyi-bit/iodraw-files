@@ -1830,8 +1830,11 @@
         <mxCell id="wKVHVKMar2TbvxMb7EcN-1" value="小区" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="162" y="235.5" width="92" height="49" as="geometry" />
         </mxCell>
+        <mxCell id="wKVHVKMar2TbvxMb7EcN-123" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-2" target="wKVHVKMar2TbvxMb7EcN-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-2" value="用户账号" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="-156" y="515" width="186" height="49" as="geometry" />
+          <mxGeometry x="-156" y="515" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-96" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-3" target="wKVHVKMar2TbvxMb7EcN-12">
           <mxGeometry relative="1" as="geometry" />
@@ -1917,7 +1920,7 @@
           <mxGeometry x="1519" y="564" width="75" height="60" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-15" value="执行巡检" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="170.5" y="511.85" width="75" height="60" as="geometry" />
+          <mxGeometry x="170.5" y="509.5" width="75" height="60" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-16" value="产生" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="320" y="329.5" width="75" height="60" as="geometry" />
