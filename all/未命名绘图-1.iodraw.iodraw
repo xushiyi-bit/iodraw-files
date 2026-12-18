@@ -2855,7 +2855,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="1sFqFGfPGDHinke5GwNS" name="第 11 页">
-    <mxGraphModel dx="764" dy="804" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1251" dy="1316" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -3238,7 +3238,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-87" value="用户账户 users" style="shape=table;startSize=25;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=1;fontStyle=1;align=center;resizeLast=1;" vertex="1" parent="1">
-          <mxGeometry x="1042" y="20" width="123" height="88" as="geometry" />
+          <mxGeometry x="504" y="540" width="123" height="88" as="geometry" />
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-88" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="Sod35uCHHm5Qk_fa1b_8-87">
           <mxGeometry y="25" width="123" height="21" as="geometry" />
@@ -3295,7 +3295,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-100" value="融合任务 tasks" style="shape=table;startSize=25;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=1;fontStyle=1;align=center;resizeLast=1;" vertex="1" parent="1">
-          <mxGeometry x="868" y="208" width="110" height="88" as="geometry" />
+          <mxGeometry x="330" y="728" width="110" height="88" as="geometry" />
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-101" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="Sod35uCHHm5Qk_fa1b_8-100">
           <mxGeometry y="25" width="110" height="21" as="geometry" />
@@ -3352,7 +3352,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-113" value="视觉记录 vision_events" style="shape=table;startSize=25;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=1;fontStyle=1;align=center;resizeLast=1;" vertex="1" parent="1">
-          <mxGeometry x="926" y="396" width="164" height="152" as="geometry" />
+          <mxGeometry x="388" y="916" width="164" height="152" as="geometry" />
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-114" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="Sod35uCHHm5Qk_fa1b_8-113">
           <mxGeometry y="25" width="164" height="21" as="geometry" />
@@ -3463,7 +3463,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-138" value="对话会话 agent_conversations" style="shape=table;startSize=25;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=1;fontStyle=1;align=center;resizeLast=1;" vertex="1" parent="1">
-          <mxGeometry x="1180" y="428" width="200" height="88" as="geometry" />
+          <mxGeometry x="642" y="948" width="200" height="88" as="geometry" />
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-139" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="Sod35uCHHm5Qk_fa1b_8-138">
           <mxGeometry y="25" width="200" height="21" as="geometry" />
@@ -3520,7 +3520,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-151" value="对话消息 agent_messages" style="shape=table;startSize=25;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=1;fontStyle=1;align=center;resizeLast=1;" vertex="1" parent="1">
-          <mxGeometry x="1047" y="648" width="160" height="109" as="geometry" />
+          <mxGeometry x="509" y="1168" width="160" height="109" as="geometry" />
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-152" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" vertex="1" parent="Sod35uCHHm5Qk_fa1b_8-151">
           <mxGeometry y="25" width="160" height="21" as="geometry" />
@@ -3618,7 +3618,7 @@
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-175" value="提交" style="curved=1;startArrow=ERmandOne;startSize=10;;endArrow=ERzeroToMany;endSize=10;;exitX=0;exitY=0.86;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="Sod35uCHHm5Qk_fa1b_8-87" target="Sod35uCHHm5Qk_fa1b_8-100">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="923" y="158" />
+              <mxPoint x="385" y="678" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -3628,44 +3628,44 @@
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-177" value="对应" style="curved=1;startArrow=ERmandOne;startSize=10;;endArrow=ERzeroToOne;endSize=10;;exitX=0.5;exitY=1;entryX=0.17;entryY=0;rounded=0;" edge="1" parent="1" source="Sod35uCHHm5Qk_fa1b_8-100" target="Sod35uCHHm5Qk_fa1b_8-113">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="923" y="346" />
+              <mxPoint x="385" y="866" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-178" value="创建" style="curved=1;startArrow=ERmandOne;startSize=10;;endArrow=ERzeroToMany;endSize=10;;exitX=0.4;exitY=1;entryX=0.74;entryY=0;rounded=0;" edge="1" parent="1" source="Sod35uCHHm5Qk_fa1b_8-87" target="Sod35uCHHm5Qk_fa1b_8-113">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="1078" y="158" />
-              <mxPoint x="1078" y="346" />
+              <mxPoint x="540" y="678" />
+              <mxPoint x="540" y="866" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-179" value="复核" style="curved=1;startArrow=ERzeroToOne;startSize=10;;endArrow=ERzeroToMany;endSize=10;;exitX=0.78;exitY=1;entryX=0.91;entryY=0.15;rounded=0;" edge="1" parent="1" source="Sod35uCHHm5Qk_fa1b_8-87" target="Sod35uCHHm5Qk_fa1b_8-113">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="1178" y="158" />
-              <mxPoint x="1178" y="346" />
+              <mxPoint x="640" y="678" />
+              <mxPoint x="640" y="866" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-180" value="创建会话" style="curved=1;startArrow=ERmandOne;startSize=10;;endArrow=ERzeroToMany;endSize=10;;exitX=1;exitY=0.83;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="Sod35uCHHm5Qk_fa1b_8-87" target="Sod35uCHHm5Qk_fa1b_8-138">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="1301" y="158" />
+              <mxPoint x="763" y="678" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-181" value="包含" style="curved=1;startArrow=ERmandOne;startSize=10;;endArrow=ERzeroToMany;endSize=10;;exitX=0.5;exitY=1;entryX=0.95;entryY=0.09;rounded=0;" edge="1" parent="1" source="Sod35uCHHm5Qk_fa1b_8-138" target="Sod35uCHHm5Qk_fa1b_8-151">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="1301" y="598" />
+              <mxPoint x="763" y="1118" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-182" value="关联" style="curved=1;startArrow=ERzeroToOne;startSize=10;;endArrow=ERzeroToMany;endSize=10;;exitX=0.46;exitY=1;entryX=0.08;entryY=0;rounded=0;" edge="1" parent="1" source="Sod35uCHHm5Qk_fa1b_8-113" target="Sod35uCHHm5Qk_fa1b_8-151">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="1001" y="598" />
+              <mxPoint x="463" y="1118" />
             </Array>
           </mxGeometry>
         </mxCell>
