@@ -1973,19 +1973,6 @@
         <mxCell id="wKVHVKMar2TbvxMb7EcN-9" value="公告版本" style="whiteSpace=wrap;strokeWidth=2;fontStyle=1;fontSize=19;" vertex="1" parent="wKVHVKMar2TbvxMb7EcN-174">
           <mxGeometry x="660" y="46" width="124" height="49" as="geometry" />
         </mxCell>
-        <mxCell id="wKVHVKMar2TbvxMb7EcN-110" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="wKVHVKMar2TbvxMb7EcN-174" source="wKVHVKMar2TbvxMb7EcN-10" target="wKVHVKMar2TbvxMb7EcN-1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="wKVHVKMar2TbvxMb7EcN-158" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="wKVHVKMar2TbvxMb7EcN-110">
-          <mxGeometry x="-0.1225" y="1" relative="1" as="geometry">
-            <mxPoint x="4" y="1161" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="wKVHVKMar2TbvxMb7EcN-161" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="wKVHVKMar2TbvxMb7EcN-110">
-          <mxGeometry x="-0.0996" relative="1" as="geometry">
-            <mxPoint y="-10" as="offset" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-10" value="所属" style="rhombus;strokeWidth=2;whiteSpace=wrap;fontSize=15;" vertex="1" parent="wKVHVKMar2TbvxMb7EcN-174">
           <mxGeometry x="266" y="230" width="75" height="60" as="geometry" />
         </mxCell>
@@ -2057,11 +2044,6 @@
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-115" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="wKVHVKMar2TbvxMb7EcN-174" source="wKVHVKMar2TbvxMb7EcN-17" target="wKVHVKMar2TbvxMb7EcN-7">
           <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="wKVHVKMar2TbvxMb7EcN-162" value="n" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="wKVHVKMar2TbvxMb7EcN-115">
-          <mxGeometry x="0.0414" y="1" relative="1" as="geometry">
-            <mxPoint y="1162" as="offset" />
-          </mxGeometry>
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-164" value="n" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="wKVHVKMar2TbvxMb7EcN-115">
           <mxGeometry x="0.094" y="2" relative="1" as="geometry">
