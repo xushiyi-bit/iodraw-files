@@ -2363,7 +2363,7 @@
         </mxCell>
         <mxCell id="EhcDFymKn04SfxhXKMv5-53" value="n" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="EhcDFymKn04SfxhXKMv5-19">
           <mxGeometry x="0.3448" y="-2" relative="1" as="geometry">
-            <mxPoint as="offset" />
+            <mxPoint x="-2" y="5" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-10" value="复核" style="rhombus;strokeWidth=2;whiteSpace=wrap;fontSize=17;" vertex="1" parent="1">
