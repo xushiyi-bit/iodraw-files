@@ -2252,13 +2252,13 @@
           <mxGeometry x="632" y="460" width="60" height="55" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-9" value="创建" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="643" y="529" width="60" height="55" as="geometry" />
+          <mxGeometry x="460" y="515" width="60" height="55" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-10" value="复核" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="464" y="630" width="60" height="55" as="geometry" />
+          <mxGeometry x="462" y="620" width="60" height="55" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-11" value="归属" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="464" y="529" width="60" height="55" as="geometry" />
+          <mxGeometry x="804" y="529" width="60" height="55" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-12" value="包含" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="788" y="774" width="60" height="55" as="geometry" />
