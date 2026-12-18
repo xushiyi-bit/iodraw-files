@@ -1876,7 +1876,7 @@
           <mxGeometry x="1519" y="564" width="75" height="60" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-15" value="执行巡检" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="210" y="511.85" width="75" height="60" as="geometry" />
+          <mxGeometry x="702" y="527" width="75" height="60" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-16" value="产生" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="1740" y="564" width="75" height="60" as="geometry" />
@@ -2045,14 +2045,6 @@
             <Array as="points">
               <mxPoint x="1559" y="697" />
             </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="wKVHVKMar2TbvxMb7EcN-72" value="n" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0;entryY=0.35;rounded=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-15">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="267" y="660.85" />
-            </Array>
-            <mxPoint x="827" y="714.0000000000001" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-73" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.22;exitY=0.99;entryX=0.5;entryY=-0.01;rounded=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-6" target="wKVHVKMar2TbvxMb7EcN-34">
