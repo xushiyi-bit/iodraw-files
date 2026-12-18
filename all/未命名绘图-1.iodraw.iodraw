@@ -3693,7 +3693,7 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="vwcHkfggO_rOS1dEJ4mz-23" value="" style="group" vertex="1" connectable="0" parent="1">
-          <mxGeometry x="10" y="70" width="800" height="406" as="geometry" />
+          <mxGeometry x="14" y="440" width="800" height="406" as="geometry" />
         </mxCell>
         <mxCell id="vwcHkfggO_rOS1dEJ4mz-4" value="融合任务表 tasks&#xa;        任务编号 id&#xa;        rgb_filename&#xa;        infrared_filename&#xa;        result_filename" style="whiteSpace=wrap;strokeWidth=2;fontSize=16;" vertex="1" parent="vwcHkfggO_rOS1dEJ4mz-23">
           <mxGeometry x="1.7937219730941705" y="85" width="169.5067264573991" height="119" as="geometry" />
@@ -3753,7 +3753,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="vwcHkfggO_rOS1dEJ4mz-20" value="MySQL 数据库记录" style="whiteSpace=wrap;strokeWidth=2;fontSize=20;fontStyle=1;fillColor=#dedede;" vertex="1" parent="vwcHkfggO_rOS1dEJ4mz-23">
-          <mxGeometry x="1.7937219730941705" width="169.5067264573991" height="68" as="geometry" />
+          <mxGeometry x="1.79" width="188.21" height="68" as="geometry" />
         </mxCell>
         <mxCell id="vwcHkfggO_rOS1dEJ4mz-21" value="后端文件定位规则" style="whiteSpace=wrap;strokeWidth=2;fontSize=20;fontStyle=1;fillColor=#dedede;" vertex="1" parent="vwcHkfggO_rOS1dEJ4mz-23">
           <mxGeometry x="270.8520179372197" width="196.41255605381167" height="68" as="geometry" />
