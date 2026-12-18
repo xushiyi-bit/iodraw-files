@@ -2272,6 +2272,11 @@
         <mxCell id="EhcDFymKn04SfxhXKMv5-24" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="Nn3N4IVtivCYTUCbb_Xh-5" target="Nn3N4IVtivCYTUCbb_Xh-13">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="EhcDFymKn04SfxhXKMv5-51" value="n" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="EhcDFymKn04SfxhXKMv5-24">
+          <mxGeometry x="0.2231" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-5" value="对话消息" style="whiteSpace=wrap;strokeWidth=2;fontStyle=1;fontSize=20;" vertex="1" parent="1">
           <mxGeometry x="117.71825876662636" y="650.37" width="116.55380894800484" height="42.25" as="geometry" />
         </mxCell>
