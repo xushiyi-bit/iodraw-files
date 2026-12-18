@@ -2539,10 +2539,10 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-10" value="产生" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="300" y="330" width="60" height="60" as="geometry" />
+          <mxGeometry x="300" y="330" width="45" height="60" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-11" value="发起" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="400" y="290" width="60" height="60" as="geometry" />
+          <mxGeometry x="400" y="290" width="45" height="60" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-12" value="记录" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="1598" y="774" width="81" height="81" as="geometry" />
