@@ -2375,17 +2375,23 @@
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-32" value="执行耗时" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="917" y="495.25" width="87" height="34" as="geometry" />
         </mxCell>
+        <mxCell id="EhcDFymKn04SfxhXKMv5-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Nn3N4IVtivCYTUCbb_Xh-33" target="Nn3N4IVtivCYTUCbb_Xh-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-33" value="消息编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="173" y="641.5" width="87" height="34" as="geometry" />
+          <mxGeometry x="180" y="637.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-34" value="消息角色" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="173" y="770" width="87" height="34" as="geometry" />
+          <mxGeometry x="180" y="766" width="87" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="EhcDFymKn04SfxhXKMv5-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="Nn3N4IVtivCYTUCbb_Xh-35" target="Nn3N4IVtivCYTUCbb_Xh-5">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-35" value="消息内容" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="173" y="708" width="87" height="34" as="geometry" />
+          <mxGeometry x="180" y="704" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-36" value="发送时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="343" y="800" width="87" height="34" as="geometry" />
+          <mxGeometry x="309.5" y="780" width="87" height="34" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
