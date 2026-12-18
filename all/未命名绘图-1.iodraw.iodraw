@@ -3702,7 +3702,7 @@
           <mxGeometry x="56" y="376" width="189" height="66" as="geometry" />
         </mxCell>
         <mxCell id="vwcHkfggO_rOS1dEJ4mz-7" value="以任务编号确定子目录&#xa;        按三个文件名字段&#xa;        分别读取原图和融合结果" style="whiteSpace=wrap;strokeWidth=2;fontSize=16;" vertex="1" parent="1">
-          <mxGeometry x="356" y="73" width="220" height="84" as="geometry" />
+          <mxGeometry x="356" y="73" width="220" height="119" as="geometry" />
         </mxCell>
         <mxCell id="vwcHkfggO_rOS1dEJ4mz-8" value="拼接文档编号和扩展名&#xa;        id + suffix" style="whiteSpace=wrap;strokeWidth=2;fontSize=16;" vertex="1" parent="1">
           <mxGeometry x="356" y="242" width="220" height="66" as="geometry" />
