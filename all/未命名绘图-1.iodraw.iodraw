@@ -1863,7 +1863,7 @@
           <mxGeometry x="-156" y="335" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-5" value="设备" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="430" y="335" width="92" height="49" as="geometry" />
+          <mxGeometry x="438.5" y="235.5" width="92" height="49" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-6" value="设备巡检记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="350" y="515" width="156" height="49" as="geometry" />
