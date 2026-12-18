@@ -2536,9 +2536,9 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="v8IX042lcL0m-cph0QqG-139" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="v8IX042lcL0m-cph0QqG-90">
+        <mxCell id="v8IX042lcL0m-cph0QqG-139" value="n" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="v8IX042lcL0m-cph0QqG-90">
           <mxGeometry x="0.3948" y="1" relative="1" as="geometry">
-            <mxPoint as="offset" />
+            <mxPoint x="7" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-11" value="发起" style="rhombus;strokeWidth=2;whiteSpace=wrap;fontSize=16;" vertex="1" parent="1">
@@ -2765,11 +2765,16 @@
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-138" value="n" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="v8IX042lcL0m-cph0QqG-88">
           <mxGeometry x="0.2809" y="-3" relative="1" as="geometry">
-            <mxPoint as="offset" />
+            <mxPoint x="-4" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-93" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;curved=0;endArrow=none;endFill=0;" edge="1" parent="1" source="v8IX042lcL0m-cph0QqG-12" target="v8IX042lcL0m-cph0QqG-4">
           <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v8IX042lcL0m-cph0QqG-140" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="v8IX042lcL0m-cph0QqG-93">
+          <mxGeometry x="0.0366" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-12" value="记录" style="rhombus;strokeWidth=2;whiteSpace=wrap;fontSize=16;" vertex="1" parent="1">
           <mxGeometry x="217.88469170410468" y="442.5" width="47" height="45" as="geometry" />
