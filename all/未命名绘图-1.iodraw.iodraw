@@ -2257,7 +2257,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-4" value="视觉记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="352.776977025393" y="647.5" width="121.45102781136639" height="49" as="geometry" />
+          <mxGeometry x="360.396977025393" y="650" width="121.45102781136639" height="49" as="geometry" />
         </mxCell>
         <mxCell id="EhcDFymKn04SfxhXKMv5-24" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="Nn3N4IVtivCYTUCbb_Xh-5" target="Nn3N4IVtivCYTUCbb_Xh-13">
           <mxGeometry relative="1" as="geometry" />
@@ -2298,7 +2298,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-8" value="对应" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="384.1197339782346" y="489.63" width="58.76662636033857" height="55" as="geometry" />
+          <mxGeometry x="391.7397339782346" y="489.63" width="58.76662636033857" height="55" as="geometry" />
         </mxCell>
         <mxCell id="EhcDFymKn04SfxhXKMv5-18" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;edgeStyle=orthogonalEdgeStyle;curved=0;" edge="1" parent="1" source="Nn3N4IVtivCYTUCbb_Xh-9" target="Nn3N4IVtivCYTUCbb_Xh-4">
           <mxGeometry relative="1" as="geometry" />
@@ -2371,7 +2371,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-19" value="任务状态" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="383.14752116082224" y="280" width="86.19105199516324" height="34" as="geometry" />
+          <mxGeometry x="378.02752116082223" y="280" width="86.19105199516324" height="34" as="geometry" />
         </mxCell>
         <mxCell id="EhcDFymKn04SfxhXKMv5-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="Nn3N4IVtivCYTUCbb_Xh-20" target="Nn3N4IVtivCYTUCbb_Xh-2">
           <mxGeometry relative="1" as="geometry" />
