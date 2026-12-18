@@ -2231,7 +2231,7 @@
           <mxGeometry x="834" y="653" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-5" value="对话消息" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1369" y="928" width="124" height="49" as="geometry" />
+          <mxGeometry x="341" y="860" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-6" value="分析步骤" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="766" y="928" width="124" height="49" as="geometry" />
@@ -2351,16 +2351,16 @@
           <mxGeometry x="1044" y="1026" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-33" value="消息编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1181" y="1026" width="87" height="34" as="geometry" />
+          <mxGeometry x="153" y="958" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-34" value="消息角色" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1319" y="1026" width="87" height="34" as="geometry" />
+          <mxGeometry x="291" y="958" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-35" value="消息内容" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1456" y="1026" width="87" height="34" as="geometry" />
+          <mxGeometry x="428" y="958" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-36" value="发送时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="1593" y="1026" width="87" height="34" as="geometry" />
+          <mxGeometry x="565" y="958" width="87" height="34" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
