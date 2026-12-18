@@ -1937,7 +1937,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-7" value="设备维护记录" style="whiteSpace=wrap;strokeWidth=2;fontStyle=1;fontSize=19;" vertex="1" parent="1">
-          <mxGeometry x="357.01240135287486" y="565" width="142.4577226606539" height="49" as="geometry" />
+          <mxGeometry x="369.79240135287483" y="565" width="142.4577226606539" height="49" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-103" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-8" target="wKVHVKMar2TbvxMb7EcN-18">
           <mxGeometry relative="1" as="geometry" />
@@ -2037,7 +2037,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-16" value="产生" style="rhombus;strokeWidth=2;whiteSpace=wrap;fontSize=15;" vertex="1" parent="1">
-          <mxGeometry x="530.5186020293123" y="559.5" width="68.489289740699" height="60" as="geometry" />
+          <mxGeometry x="539.9986020293123" y="559.5" width="68.489289740699" height="60" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-115" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-17" target="wKVHVKMar2TbvxMb7EcN-7">
           <mxGeometry relative="1" as="geometry" />
@@ -2048,7 +2048,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-17" value="关联" style="rhombus;strokeWidth=2;whiteSpace=wrap;fontSize=15;" vertex="1" parent="1">
-          <mxGeometry x="252.90868094701244" y="559.5" width="68.489289740699" height="60" as="geometry" />
+          <mxGeometry x="269.9986809470124" y="559.5" width="68.489289740699" height="60" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-109" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-18" target="wKVHVKMar2TbvxMb7EcN-1">
           <mxGeometry relative="1" as="geometry" />
