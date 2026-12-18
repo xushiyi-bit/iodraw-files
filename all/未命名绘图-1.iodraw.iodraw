@@ -3669,7 +3669,12 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="Sod35uCHHm5Qk_fa1b_8-182" value="关联" style="startArrow=ERzeroToOne;startSize=10;;endArrow=ERzeroToMany;endSize=10;;exitX=0.926;exitY=1.125;entryX=0.989;entryY=0.326;rounded=1;edgeStyle=orthogonalEdgeStyle;curved=0;entryDx=0;entryDy=0;entryPerimeter=0;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="Sod35uCHHm5Qk_fa1b_8-134" target="Sod35uCHHm5Qk_fa1b_8-156">
-          <mxGeometry relative="1" as="geometry" />
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="670" y="734" />
+              <mxPoint x="670" y="843" />
+            </Array>
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
