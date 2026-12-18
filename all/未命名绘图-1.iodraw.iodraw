@@ -2324,10 +2324,10 @@
           <mxGeometry x="1006" y="306" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-24" value="记录编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="578.5" y="850" width="87" height="34" as="geometry" />
+          <mxGeometry x="490" y="770.5" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-25" value="事件标题" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="715.5" y="850" width="87" height="34" as="geometry" />
+          <mxGeometry x="545" y="840" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-26" value="风险等级" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="853.5" y="850" width="87" height="34" as="geometry" />
