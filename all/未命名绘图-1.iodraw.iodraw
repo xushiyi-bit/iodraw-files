@@ -2629,7 +2629,7 @@
           <mxGeometry x="620.0000000000001" y="380" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-39" value="片段序号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="620.0000000000001" y="516" width="87" height="34" as="geometry" />
+          <mxGeometry x="594.7000000000002" y="500" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-40" value="片段内容" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="730.0000000000001" y="516" width="87" height="34" as="geometry" />
