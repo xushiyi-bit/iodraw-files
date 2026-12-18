@@ -2678,7 +2678,7 @@
           <mxGeometry x="331.527514231499" y="90" width="68.51043643263758" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-20" value="创建时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="223.64326375711576" y="265" width="68.51043643263758" height="34" as="geometry" />
+          <mxGeometry x="223.64326375711576" y="256" width="68.51043643263758" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-21" value="消息编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="9.61" y="90" width="68.51043643263758" height="34" as="geometry" />
@@ -2687,10 +2687,10 @@
           <mxGeometry x="107.4942504743833" y="90" width="68.51043643263758" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-23" value="消息内容" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="9.61" y="265" width="68.51043643263758" height="34" as="geometry" />
+          <mxGeometry x="9.61" y="256" width="68.51043643263758" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-24" value="发送时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="107.1042504743833" y="265" width="68.51043643263758" height="34" as="geometry" />
+          <mxGeometry x="107.1042504743833" y="256" width="68.51043643263758" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-35" value="文档编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="653.6053130929791" y="95.5" width="68.51043643263758" height="34" as="geometry" />
