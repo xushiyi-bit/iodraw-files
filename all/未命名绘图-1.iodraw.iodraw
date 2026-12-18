@@ -2261,7 +2261,7 @@
           <mxGeometry x="804" y="529" width="60" height="55" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-12" value="包含" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="788" y="774" width="60" height="55" as="geometry" />
+          <mxGeometry x="793.5" y="702" width="60" height="55" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-13" value="关联" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="465" y="702" width="60" height="55" as="geometry" />
