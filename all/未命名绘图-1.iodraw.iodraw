@@ -2330,10 +2330,10 @@
           <mxGeometry x="545" y="840" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-26" value="风险等级" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="660" y="840" width="87" height="34" as="geometry" />
+          <mxGeometry x="674" y="830" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-27" value="记录状态" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="990.5" y="850" width="87" height="34" as="geometry" />
+          <mxGeometry x="740" y="780" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-28" value="步骤编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="1181" y="640" width="87" height="34" as="geometry" />
