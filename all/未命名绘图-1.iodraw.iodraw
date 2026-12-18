@@ -1825,7 +1825,7 @@
           <mxGeometry x="-94" y="714" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-3" value="人员" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="500" y="104" width="92" height="49" as="geometry" />
+          <mxGeometry x="-119" y="128" width="92" height="49" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-4" value="服务工单" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="495" y="426" width="124" height="49" as="geometry" />
@@ -1852,7 +1852,7 @@
           <mxGeometry x="-110" y="859" width="75" height="60" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-12" value="担任联系人" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="482" y="225" width="75" height="60" as="geometry" />
+          <mxGeometry x="-137" y="249" width="75" height="60" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-13" value="配备" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="1266" y="249" width="75" height="60" as="geometry" />
@@ -1888,7 +1888,7 @@
           <mxGeometry x="-3" y="630" width="71" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-24" value="人员编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="279" y="20" width="87" height="34" as="geometry" />
+          <mxGeometry x="-340" y="44" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-25" value="姓名" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="639" y="20" width="55" height="34" as="geometry" />
