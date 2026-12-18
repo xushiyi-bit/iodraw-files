@@ -2228,7 +2228,7 @@
           <mxGeometry x="935" y="378" width="92" height="49" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-4" value="视觉记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="834" y="653" width="124" height="49" as="geometry" />
+          <mxGeometry x="608" y="705" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-5" value="对话消息" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="341" y="860" width="124" height="49" as="geometry" />
@@ -2252,10 +2252,10 @@
           <mxGeometry x="632" y="460" width="60" height="55" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-9" value="创建" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="460" y="515" width="60" height="55" as="geometry" />
+          <mxGeometry x="460" y="500" width="60" height="55" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-10" value="复核" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="462" y="620" width="60" height="55" as="geometry" />
+          <mxGeometry x="462" y="585" width="60" height="55" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-11" value="归属" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="804" y="529" width="60" height="55" as="geometry" />
