@@ -2551,7 +2551,7 @@
           <mxGeometry x="807" y="30" width="81" height="81" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-9" value="包含" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="432" y="500" width="81" height="81" as="geometry" />
+          <mxGeometry x="360" y="184" width="81" height="81" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-10" value="产生" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="837" y="500" width="81" height="81" as="geometry" />
@@ -2587,16 +2587,16 @@
           <mxGeometry x="804" y="328" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-21" value="消息编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="223" y="798" width="87" height="34" as="geometry" />
+          <mxGeometry x="70" y="100" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-22" value="消息角色" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="360" y="798" width="87" height="34" as="geometry" />
+          <mxGeometry x="207" y="100" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-23" value="消息内容" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="498" y="798" width="87" height="34" as="geometry" />
+          <mxGeometry x="120" y="294" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-24" value="发送时间" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="635" y="798" width="87" height="34" as="geometry" />
+          <mxGeometry x="257" y="294" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-25" value="运行编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="772" y="798" width="87" height="34" as="geometry" />
