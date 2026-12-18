@@ -2081,8 +2081,10 @@
         <mxCell id="wKVHVKMar2TbvxMb7EcN-46" value="公告正文" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="566" y="110" width="87" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="wKVHVKMar2TbvxMb7EcN-126" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;curved=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-14" target="wKVHVKMar2TbvxMb7EcN-6">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="wKVHVKMar2TbvxMb7EcN-126" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;curved=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-14" target="wKVHVKMar2TbvxMb7EcN-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="470" y="517" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
