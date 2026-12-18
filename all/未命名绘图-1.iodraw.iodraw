@@ -1831,7 +1831,7 @@
           <mxGeometry x="162" y="235.5" width="92" height="49" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-2" value="用户账号" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="-156" y="548.15" width="124" height="49" as="geometry" />
+          <mxGeometry x="-156" y="522.85" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-96" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-3" target="wKVHVKMar2TbvxMb7EcN-12">
           <mxGeometry relative="1" as="geometry" />
