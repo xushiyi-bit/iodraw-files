@@ -2231,7 +2231,7 @@
           <mxGeometry x="608" y="705" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-5" value="对话消息" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="341" y="860" width="124" height="49" as="geometry" />
+          <mxGeometry x="291" y="880" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-6" value="分析步骤" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="262" y="702" width="124" height="49" as="geometry" />
