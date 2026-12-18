@@ -2326,7 +2326,8 @@
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="520" y="687" />
-              <mxPoint x="520" y="637" />
+              <mxPoint x="520" y="610" />
+              <mxPoint x="600" y="610" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -2412,7 +2413,7 @@
           <mxGeometry x="1027" y="644" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-31" value="执行状态" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="919" y="690" width="87" height="34" as="geometry" />
+          <mxGeometry x="919" y="678" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="EhcDFymKn04SfxhXKMv5-33" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;curved=0;" edge="1" parent="1" source="Nn3N4IVtivCYTUCbb_Xh-32" target="Nn3N4IVtivCYTUCbb_Xh-6">
           <mxGeometry relative="1" as="geometry" />
