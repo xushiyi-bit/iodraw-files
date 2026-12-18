@@ -3635,6 +3635,7 @@
             <Array as="points">
               <mxPoint x="81" y="699" />
               <mxPoint x="90" y="699" />
+              <mxPoint x="78" y="700" />
             </Array>
           </mxGeometry>
         </mxCell>
