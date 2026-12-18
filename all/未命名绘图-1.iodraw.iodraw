@@ -1947,10 +1947,10 @@
           <mxGeometry x="276" y="173" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-22" value="账号编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="-260" y="524.85" width="87" height="34" as="geometry" />
+          <mxGeometry x="-260" y="483.35" width="87" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-23" value="用户名" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="-244" y="577" width="71" height="34" as="geometry" />
+          <mxGeometry x="-244" y="535.5" width="71" height="34" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-24" value="人员编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="-252" y="104" width="87" height="34" as="geometry" />
