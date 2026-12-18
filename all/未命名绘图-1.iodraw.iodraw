@@ -2225,7 +2225,7 @@
           <mxGeometry x="75.60217654171706" y="400" width="121.45102781136639" height="49" as="geometry" />
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-2" value="融合任务" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="352.7775332527207" y="400" width="121.45102781136639" height="49" as="geometry" />
+          <mxGeometry x="360.3975332527207" y="400" width="121.45102781136639" height="49" as="geometry" />
         </mxCell>
         <mxCell id="EhcDFymKn04SfxhXKMv5-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="Nn3N4IVtivCYTUCbb_Xh-3" target="Nn3N4IVtivCYTUCbb_Xh-23">
           <mxGeometry relative="1" as="geometry" />
