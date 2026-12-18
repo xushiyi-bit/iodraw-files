@@ -3753,7 +3753,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="vwcHkfggO_rOS1dEJ4mz-20" value="MySQL 数据库记录" style="whiteSpace=wrap;strokeWidth=2;fontSize=20;fontStyle=1;fillColor=#dedede;" vertex="1" parent="vwcHkfggO_rOS1dEJ4mz-23">
-          <mxGeometry x="1.79" width="188.21" height="68" as="geometry" />
+          <mxGeometry x="1.79" width="189" height="68" as="geometry" />
         </mxCell>
         <mxCell id="vwcHkfggO_rOS1dEJ4mz-21" value="后端文件定位规则" style="whiteSpace=wrap;strokeWidth=2;fontSize=20;fontStyle=1;fillColor=#dedede;" vertex="1" parent="vwcHkfggO_rOS1dEJ4mz-23">
           <mxGeometry x="270.8520179372197" width="196.41255605381167" height="68" as="geometry" />
