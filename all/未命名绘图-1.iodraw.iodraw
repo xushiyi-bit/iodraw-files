@@ -2219,7 +2219,12 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="EhcDFymKn04SfxhXKMv5-16" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;edgeStyle=orthogonalEdgeStyle;curved=0;" edge="1" parent="1" source="Nn3N4IVtivCYTUCbb_Xh-1" target="Nn3N4IVtivCYTUCbb_Xh-10">
-          <mxGeometry relative="1" as="geometry" />
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="322" y="600" />
+              <mxPoint x="462" y="600" />
+            </Array>
+          </mxGeometry>
         </mxCell>
         <mxCell id="Nn3N4IVtivCYTUCbb_Xh-1" value="用户账号" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="260" y="380" width="124" height="49" as="geometry" />
