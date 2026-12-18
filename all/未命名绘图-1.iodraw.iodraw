@@ -2632,6 +2632,12 @@
         <mxCell id="v8IX042lcL0m-cph0QqG-94" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="v8IX042lcL0m-cph0QqG-6" target="v8IX042lcL0m-cph0QqG-37">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="v8IX042lcL0m-cph0QqG-95" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="v8IX042lcL0m-cph0QqG-6" target="v8IX042lcL0m-cph0QqG-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v8IX042lcL0m-cph0QqG-96" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="v8IX042lcL0m-cph0QqG-6" target="v8IX042lcL0m-cph0QqG-36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-6" value="知识文档" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="692.9791271347249" y="171.5" width="97.6470588235294" height="49" as="geometry" />
         </mxCell>
@@ -2640,6 +2646,9 @@
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-9" value="包含" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="176" y="174" width="45" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="v8IX042lcL0m-cph0QqG-97" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="v8IX042lcL0m-cph0QqG-13" target="v8IX042lcL0m-cph0QqG-6">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-13" value="上传" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="611" y="174" width="45" height="44" as="geometry" />
