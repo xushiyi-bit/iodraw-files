@@ -2707,25 +2707,25 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-1" value="用户账号" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="483.5104364326376" y="171.5" width="97.6470588235294" height="49" as="geometry" />
+          <mxGeometry x="475" y="171.5" width="97.6470588235294" height="49" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-2" value="对话会话" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="483.5104364326376" y="171" width="97.6470588235294" height="49" as="geometry" />
+          <mxGeometry x="257" y="171.5" width="97.6470588235294" height="49" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-3" value="对话消息" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="483.5104364326376" y="171" width="97.6470588235294" height="49" as="geometry" />
+          <mxGeometry x="39.37381404174573" y="171.5" width="97.6470588235294" height="49" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-6" value="知识文档" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="483.5104364326376" y="177" width="97.6470588235294" height="49" as="geometry" />
+          <mxGeometry x="692.9791271347249" y="171.5" width="97.6470588235294" height="49" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-8" value="创建" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="510.8339658444023" y="177.75" width="43" height="44" as="geometry" />
+          <mxGeometry x="394" y="174" width="43" height="44" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-9" value="包含" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="510.8339658444023" y="176.25" width="43" height="44" as="geometry" />
+          <mxGeometry x="176" y="174" width="43" height="44" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-13" value="上传" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="510.8339658444023" y="176" width="43" height="44" as="geometry" />
+          <mxGeometry x="611" y="174" width="43" height="44" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-15" value="账号编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="450.43643263757116" y="95.5" width="68.51043643263758" height="34" as="geometry" />
