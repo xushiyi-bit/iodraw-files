@@ -1971,7 +1971,7 @@
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-167" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="wKVHVKMar2TbvxMb7EcN-102">
           <mxGeometry x="-0.3593" y="1" relative="1" as="geometry">
-            <mxPoint as="offset" />
+            <mxPoint x="15" y="6" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-11" value="提交" style="rhombus;strokeWidth=2;whiteSpace=wrap;fontSize=15;" vertex="1" parent="1">
