@@ -3749,7 +3749,7 @@
             <Array as="points" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="vwcHkfggO_rOS1dEJ4mz-20" value="融合任务表 tasks&#xa;        任务编号 id&#xa;        rgb_filename&#xa;        infrared_filename&#xa;        result_filename" style="whiteSpace=wrap;strokeWidth=2;fontSize=16;" vertex="1" parent="1">
+        <mxCell id="vwcHkfggO_rOS1dEJ4mz-20" value="MySQL 数据库记录" style="whiteSpace=wrap;strokeWidth=2;fontSize=16;" vertex="1" parent="1">
           <mxGeometry x="56" y="-20" width="189" height="59" as="geometry" />
         </mxCell>
       </root>
