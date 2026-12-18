@@ -2530,7 +2530,7 @@
           <mxGeometry x="244.5" y="440" width="171" height="49" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-5" value="工具调用记录" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="102" y="717" width="156" height="49" as="geometry" />
+          <mxGeometry x="-40" y="440" width="156" height="49" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-7" value="知识片段" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="681.6999999999999" y="440" width="120.2" height="49" as="geometry" />
@@ -2548,7 +2548,7 @@
           <mxGeometry x="400" y="290" width="45" height="44" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-12" value="记录" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="154" y="445" width="45" height="44" as="geometry" />
+          <mxGeometry x="154" y="442.5" width="45" height="44" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-85" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="v8IX042lcL0m-cph0QqG-14" target="v8IX042lcL0m-cph0QqG-7">
           <mxGeometry relative="1" as="geometry">
