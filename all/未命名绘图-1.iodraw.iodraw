@@ -2734,7 +2734,7 @@
           <mxGeometry x="558.3206831119545" y="95.5" width="55.91081593927894" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-17" value="角色" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="475.6356736242884" y="265" width="43.311195445920305" height="34" as="geometry" />
+          <mxGeometry x="474.99567362428843" y="265" width="43.311195445920305" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-18" value="会话编号" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="223.64326375711576" y="90" width="68.51043643263758" height="34" as="geometry" />
@@ -2764,7 +2764,7 @@
           <mxGeometry x="761.4895635673624" y="95.5" width="68.51043643263758" height="34" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-37" value="来源类型" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="653.6053130929791" y="270.5" width="68.51043643263758" height="34" as="geometry" />
+          <mxGeometry x="653.6053130929791" y="265" width="68.51043643263758" height="34" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
