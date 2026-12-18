@@ -1923,7 +1923,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-9" value="公告版本" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="422.5" y="46" width="124" height="49" as="geometry" />
+          <mxGeometry x="414" y="50" width="124" height="49" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-110" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-10" target="wKVHVKMar2TbvxMb7EcN-1">
           <mxGeometry relative="1" as="geometry" />
@@ -1953,7 +1953,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-14" value="产生" style="rhombus;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="447" y="396.25" width="75" height="60" as="geometry" />
+          <mxGeometry x="438.5" y="396.25" width="75" height="60" as="geometry" />
         </mxCell>
         <mxCell id="wKVHVKMar2TbvxMb7EcN-133" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="wKVHVKMar2TbvxMb7EcN-15" target="wKVHVKMar2TbvxMb7EcN-6">
           <mxGeometry relative="1" as="geometry" />
