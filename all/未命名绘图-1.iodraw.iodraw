@@ -2533,7 +2533,7 @@
           <mxGeometry x="1560" y="928" width="156" height="49" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-7" value="知识片段" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="703.0000000000001" y="440" width="124" height="49" as="geometry" />
+          <mxGeometry x="679.8" y="440" width="120.2" height="49" as="geometry" />
         </mxCell>
         <mxCell id="v8IX042lcL0m-cph0QqG-88" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="v8IX042lcL0m-cph0QqG-10" target="v8IX042lcL0m-cph0QqG-4">
           <mxGeometry relative="1" as="geometry" />
