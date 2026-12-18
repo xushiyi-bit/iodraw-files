@@ -3714,10 +3714,10 @@
           <mxGeometry x="692" y="55" width="254" height="119" as="geometry" />
         </mxCell>
         <mxCell id="vwcHkfggO_rOS1dEJ4mz-11" value="agent-knowledge/uploads/&#xa;        {文档编号}{扩展名}" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="694" y="242" width="254" height="66" as="geometry" />
+          <mxGeometry x="692" y="242" width="254" height="66" as="geometry" />
         </mxCell>
         <mxCell id="vwcHkfggO_rOS1dEJ4mz-12" value="feedback/&#xa;        {attachment_name}" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="719" y="376" width="203" height="66" as="geometry" />
+          <mxGeometry x="692" y="376" width="254" height="66" as="geometry" />
         </mxCell>
         <mxCell id="vwcHkfggO_rOS1dEJ4mz-13" value="" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.49;rounded=0;" edge="1" parent="1" source="vwcHkfggO_rOS1dEJ4mz-4" target="vwcHkfggO_rOS1dEJ4mz-7">
           <mxGeometry relative="1" as="geometry">
